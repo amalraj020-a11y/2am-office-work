@@ -1,0 +1,21 @@
+name: Hackarang free AI provider probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Probe pinned free models
+        env:
+          MUSE_API_KEY: ${{ secrets.MUSE }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA }}
+          FLINT_API_KEY: ${{ secrets.FLINT }}
+        run: python automation/scheduler/probe_providers.py

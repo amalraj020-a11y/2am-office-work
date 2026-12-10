@@ -8,11 +8,11 @@ Hackarang AI is configured for daily practice sessions at 02:00 and 14:00 Asia/K
 
 The repository is now named [2am-office-work](https://github.com/amalraj020-a11y/2am-office-work). The earlier Hackerrang-ai URL redirects to it.
 
-- Required GitHub Actions secrets: `GEMINI` and `GROQ`. The workflow also accepts their `GEMINI_API_KEY` and `GROQ_API_KEY` aliases.
-- Optional `DEEPSEEK`/`DEEPSEEK_API_KEY`: used only when the balance check finds free grant credit and zero topped-up balance.
+- Optional provider secrets: `GEMINI`, `GROQ`, `DEEPSEEK`, `MUSE`, `NVIDIA`, and `FLINT`. OpenRouter keys are sent only to pinned `:free` models; DeepSeek is called only when its balance check finds free grant credit and zero topped-up balance.
 - Manual runs: **Actions → Hackarang daily practice → Run workflow**.
+- Check the three OpenRouter keys without creating a challenge: **Actions → Hackarang free AI provider probe → Run workflow**. It makes one small request per key and reports status without committing anything.
 - Docker runs on GitHub's hosted Ubuntu runner; it does not need to be installed on your PC.
-- Google and Groq are tried within their available quotas. Provider outages and 429 limits can block a session. There is no paid fallback.
+- Providers are tried within their available quotas. Free tier limits and outages can still block a session. There is no paid fallback.
 
 See [API setup](docs/api-setup.md) and [current status](docs/status.md).
 

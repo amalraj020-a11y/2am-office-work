@@ -57,6 +57,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEEK }}
+          # These are OpenRouter keys created under the labels shown in the account.
+          # The code pins each to a :free model ID; paid model routing is not used.
+          MUSE_API_KEY: ${{ secrets.MUSE }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA }}
+          FLINT_API_KEY: ${{ secrets.FLINT }}
           GEMINI_MODEL: gemini-3.8-flash
           GROQ_MODEL: openai/gpt-oss-20b
           DEEPSEEK_MODEL: deepseek-flash

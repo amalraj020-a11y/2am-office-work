@@ -34,6 +34,11 @@ GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 GEMINI_FALLBACK_MODEL = os.getenv("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash-lite")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
 DEEPSEEK_MODEL = os.getenv("DEEPSEEK_MODEL", "deepseek-flash")
+OPENROUTER_MODELS = {
+    "MUSE": os.getenv("MUSE_MODEL", "meta/muse-ember-1.1:free"),
+    "NVIDIA": os.getenv("NVIDIA_MODEL", "nvidia/nemotron-3-ultra-550b-a55b:free"),
+    "FLINT": os.getenv("FLINT_MODEL", "recursive/flint-v1.1:free"),
+}
 MAX_BODY_BYTES = 2_000_000
 
 
@@ -209,21 +214,63 @@ def groq_review(api_key: str, prompt: str) -> tuple[str, dict]:
     return text, result.get("usage", {})
 
 
-def independent_review(groq_key: str, gemini_key: str, prompt: str) -> tuple[str, dict, dict]:
+def openrouter_generate(api_key: str, prompt: str, model: str, *, review: bool = False) -> tuple[str, dict]:
+    """Call a pinned OpenRouter :free model; never route to a paid variant."""
+    system = (
+        "You are an independent programming reviewer. Return exactly one JSON object. "
+        "Do not execute code or claim tests were run."
+        if review else
+        "Generate an original programming problem and solution in the required JSON schema. Return JSON only."
+    )
+    result = _post_json("https://openrouter.ai/api/v1/chat/completions", {
+        "model": model,
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}],
+        "temperature": 0.2,
+        "max_tokens": 8192,
+    }, {"Authorization": f"Bearer {api_key}", "HTTP-Referer": "https://github.com/amalraj020-a11y/2am-office-work", "X-Title": "Hackarang AI"})
     try:
-        text, usage = groq_review(groq_key, prompt)
-        parse_json_object(text)
-        return text, usage, {"name": "Groq", "model": GROQ_MODEL}
-    except (ProviderError, ValueError) as groq_error:
+        text = result["choices"][0]["message"]["content"]
+    except (KeyError, IndexError, TypeError):
+        raise ProviderError(f"OpenRouter {model} returned no generated content") from None
+    if not isinstance(text, str) or not text.strip():
+        raise ProviderError(f"OpenRouter {model} returned empty content")
+    return text, result.get("usage", {})
+
+
+def _openrouter_candidates() -> list[tuple[str, str, str]]:
+    return [(label.title(), OPENROUTER_MODELS[label], os.getenv(f"{label}_API_KEY", ""))
+            for label in ("MUSE", "NVIDIA", "FLINT") if os.getenv(f"{label}_API_KEY")]
+
+
+def _generate_with(provider: dict, prompt: str) -> tuple[str, dict]:
+    name = provider["name"]
+    if name == "Google AI Studio":
+        return gemini_generate(os.environ["GEMINI_API_KEY"], prompt, model=provider["model"])
+    if name == "Groq":
+        return groq_generate(os.environ["GROQ_API_KEY"], prompt)
+    if name == "DeepSeek":
+        return deepseek_generate(os.environ["DEEPSEEK_API_KEY"], prompt)
+    label = provider["key_label"]
+    return openrouter_generate(os.environ[f"{label}_API_KEY"], prompt, provider["model"])
+
+
+def independent_review(groq_key: str, gemini_key: str, prompt: str) -> tuple[str, dict, dict]:
+    errors = []
+    candidates = []
+    if groq_key:
+        candidates.append(("Groq", GROQ_MODEL, lambda: groq_review(groq_key, prompt)))
+    if gemini_key:
+        candidates.append(("Google AI Studio", GEMINI_FALLBACK_MODEL, lambda: gemini_generate(gemini_key, prompt, model=GEMINI_FALLBACK_MODEL)))
+    candidates.extend((name, model, lambda key=key, model=model: openrouter_generate(key, prompt, model, review=True))
+                      for name, model, key in _openrouter_candidates())
+    for name, model, call in candidates:
         try:
-            text, usage = gemini_generate(gemini_key, prompt, model=GEMINI_FALLBACK_MODEL)
+            text, usage = call()
             parse_json_object(text)
-            return text, usage, {"name": "Google AI Studio", "model": GEMINI_FALLBACK_MODEL}
-        except (ProviderError, ValueError) as gemini_error:
-            raise ProviderError(
-                "Independent review returned an error or invalid JSON on free providers "
-                f"(Groq: {groq_error}; Gemini fallback: {gemini_error}); no paid fallback used"
-            ) from None
+            return text, usage, {"name": name, "model": model}
+        except (ProviderError, ValueError) as error:
+            errors.append(f"{name}: {error}")
+    raise ProviderError("No free provider returned a valid independent review (" + "; ".join(errors) + ")")
 
 
 def deepseek_has_free_grant(api_key: str) -> bool:
@@ -369,11 +416,6 @@ def main(argv: list[str] | None = None) -> int:
     if report_path.exists():
         _summary(f"## Hackarang session skipped\n\n`{session_id}` already has a report; duplicate run prevented.")
         return 0
-    missing = [name for name in ("GEMINI_API_KEY", "GROQ_API_KEY") if not os.getenv(name)]
-    if missing:
-        _summary("## Hackarang session blocked\n\nMissing repository Actions secrets: " + ", ".join(f"`{name}`" for name in missing) + ". No model calls or commit were made.")
-        return 0
-
     track = selected_track(now, args.session)
     prior = _prior_problems()
     args.workdir.mkdir(parents=True, exist_ok=True)
@@ -384,22 +426,41 @@ def main(argv: list[str] | None = None) -> int:
     try:
         generated_with_deepseek = False
         generated_with_groq = False
-        try:
-            raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt)
-            generator_provider = {"name": "Google AI Studio", "model": GEMINI_MODEL, "usage": generation_usage}
-        except ProviderError:
+        generator_options = []
+        gemini_key = os.getenv("GEMINI_API_KEY", "")
+        groq_key = os.getenv("GROQ_API_KEY", "")
+        if gemini_key:
+            generator_options.extend([
+                {"name": "Google AI Studio", "model": GEMINI_MODEL},
+                {"name": "Google AI Studio", "model": GEMINI_FALLBACK_MODEL},
+            ])
+        if deepseek_key and deepseek_has_free_grant(deepseek_key):
+            generator_options.append({"name": "DeepSeek", "model": DEEPSEEK_MODEL})
+        if groq_key:
+            generator_options.append({"name": "Groq", "model": GROQ_MODEL})
+        generator_options.extend({"name": name + " (OpenRouter)", "model": model, "key_label": name.upper()}
+                                for name, model, _key in _openrouter_candidates())
+        generator_errors = []
+        raw = ""
+        generator_provider = None
+        for option in generator_options:
             try:
-                raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt, model=GEMINI_FALLBACK_MODEL)
-                generator_provider = {"name": "Google AI Studio", "model": GEMINI_FALLBACK_MODEL, "usage": generation_usage}
-            except ProviderError:
-                if deepseek_key and deepseek_has_free_grant(deepseek_key):
+                if option["name"] == "Google AI Studio":
+                    raw, generation_usage = gemini_generate(gemini_key, prompt, model=option["model"])
+                elif option["name"] == "DeepSeek":
                     raw, generation_usage = deepseek_generate(deepseek_key, prompt)
                     generated_with_deepseek = True
-                    generator_provider = {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "usage": generation_usage}
-                else:
-                    raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], prompt)
+                elif option["name"] == "Groq":
+                    raw, generation_usage = groq_generate(groq_key, prompt)
                     generated_with_groq = True
-                    generator_provider = {"name": "Groq", "model": GROQ_MODEL, "usage": generation_usage}
+                else:
+                    raw, generation_usage = openrouter_generate(os.environ[f"{option['key_label']}_API_KEY"], prompt, option["model"])
+                generator_provider = {**option, "usage": generation_usage}
+                break
+            except ProviderError as error:
+                generator_errors.append(f"{option['name']} {option['model']}: {error}")
+        if generator_provider is None:
+            raise ProviderError("All configured free generation providers failed: " + "; ".join(generator_errors))
         generated = None
         for attempt in range(3):
             try:
@@ -416,12 +477,7 @@ def main(argv: list[str] | None = None) -> int:
                     + "All required fields must be present and nonempty; use the exact requested category, language, and difficulty. "
                     + "Previous response:\n" + raw[:24000]
                 )
-                if generator_provider["name"] == "Google AI Studio":
-                    raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], repair_prompt)
-                elif generator_provider["name"] == "DeepSeek":
-                    raw, generation_usage = deepseek_generate(deepseek_key, repair_prompt)
-                else:
-                    raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], repair_prompt)
+                raw, generation_usage = _generate_with(generator_provider, repair_prompt)
         if generated is None:
             raise ValueError("Model did not produce a valid challenge")
         if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
@@ -431,14 +487,14 @@ def main(argv: list[str] | None = None) -> int:
         review_usage = {}
         for review_attempt in range(2):
             review_prompt = _review_prompt(generated)
-            review_raw, review_usage, review_provider = independent_review(os.environ["GROQ_API_KEY"], os.environ["GEMINI_API_KEY"], review_prompt)
+            review_raw, review_usage, review_provider = independent_review(groq_key, gemini_key, review_prompt)
             for parse_attempt in range(2):
                 try:
                     review = parse_json_object(review_raw)
                     break
                 except ValueError as error:
                     if parse_attempt == 1:
-                        raise ValueError(f"Groq review returned invalid JSON after one repair: {error}") from None
+                        raise ValueError(f"Independent review returned invalid JSON after one repair: {error}") from None
                     review_repair_prompt = (
                         review_prompt
                         + "\\nYour previous response was not valid JSON: " + str(error)
@@ -446,7 +502,7 @@ def main(argv: list[str] | None = None) -> int:
                         + "Do not change the review verdict or analysis; correct only the JSON formatting."
                         + "\\nPrevious response:\\n" + review_raw[:12000]
                     )
-                    review_raw, review_usage, review_provider = independent_review(os.environ["GROQ_API_KEY"], os.environ["GEMINI_API_KEY"], review_repair_prompt)
+                    review_raw, review_usage, review_provider = independent_review(groq_key, gemini_key, review_repair_prompt)
             if review.get("verdict") == "approve":
                 break
             issues = review.get("issues", [])
@@ -462,12 +518,7 @@ def main(argv: list[str] | None = None) -> int:
                 + "Return a complete replacement JSON object in the required schema."
                 + "\nPrevious candidate:\n" + json.dumps(generated, ensure_ascii=False)[:24000]
             )
-            if generator_provider["name"] == "Google AI Studio":
-                raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], repair_prompt)
-            elif generator_provider["name"] == "DeepSeek":
-                raw, generation_usage = deepseek_generate(deepseek_key, repair_prompt)
-            else:
-                raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], repair_prompt)
+            raw, generation_usage = _generate_with(generator_provider, repair_prompt)
             generated = parse_json_object(raw)
             _validate_generated(generated, track)
             if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
