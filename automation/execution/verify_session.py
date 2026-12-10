@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import selectors
 import shutil
 import subprocess
@@ -17,7 +18,7 @@ IMAGES = {
     "python": ("python:3.12-alpine", ["python", "-I", "/code/solution.py"]),
     "javascript": ("node:22-alpine", ["node", "/code/solution.js"]),
     "cpp": ("gcc:14", ["sh", "-c", "g++ -std=c++20 -O2 -pipe /code/solution.cpp -o /tmp/main && /tmp/main"]),
-    "java": ("eclipse-temurin:21-jdk-alpine", ["sh", "-c", "mkdir -p /tmp/classes && javac -d /tmp/classes /code/Main.java && java -cp /tmp/classes Main"]),
+    "java": ("eclipse-temurin:21-jdk-alpine", []),
     "sql": ("python:3.12-alpine", ["python", "-I", "-c", "import json,sqlite3,sys; d=json.load(sys.stdin); c=sqlite3.connect(':memory:'); c.enable_load_extension(False); c.executescript(d['setup_sql']); s=open('/code/solution.sql',encoding='utf-8').read(); c.set_authorizer(lambda a,x,y,z,t: sqlite3.SQLITE_OK if a in (sqlite3.SQLITE_SELECT,sqlite3.SQLITE_READ,sqlite3.SQLITE_FUNCTION,sqlite3.SQLITE_RECURSIVE) else sqlite3.SQLITE_DENY); r=c.execute(s).fetchall(); print(json.dumps([list(x) for x in r],ensure_ascii=False,separators=(',',':')))"]),
 }
 MAX_OUTPUT = 64 * 1024
@@ -99,7 +100,14 @@ def run_case(language: str, source: str, test: dict) -> str:
         root = Path(temp)
         os.chmod(root, 0o755)
         suffix = {"python": "py", "javascript": "js", "cpp": "cpp", "java": "java", "sql": "sql"}[language]
-        filename = "Main.java" if language == "java" else f"solution.{suffix}"
+        if language == "java":
+            public_class = re.search(r"\bpublic\s+(?:(?:final|abstract)\s+)?class\s+([A-Za-z_$][\w$]*)", source)
+            any_class = re.search(r"\bclass\s+([A-Za-z_$][\w$]*)", source)
+            class_name = public_class.group(1) if public_class else (any_class.group(1) if any_class else "Main")
+            filename = f"{class_name}.java"
+            command = ["sh", "-c", f"mkdir -p /tmp/classes && javac -d /tmp/classes /code/{filename} && java -cp /tmp/classes {class_name}"]
+        else:
+            filename = f"solution.{suffix}"
         (root / filename).write_text(source, encoding="utf-8")
         os.chmod(root / filename, 0o644)
         create = [
