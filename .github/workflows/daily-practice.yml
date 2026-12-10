@@ -102,6 +102,7 @@ jobs:
             cp incoming/primary/bundle.json verification/bundle.json
           else
             echo "## AI candidate failed verification; checking the curated offline fallback" >> "$GITHUB_STEP_SUMMARY"
+            python -c 'import json; b=json.load(open("incoming/fallback/fallback-bundle.json", encoding="utf-8")); print("Offline challenge:", b["problem"]["title"], b["problem"]["language"]); print("Offline first test input:", repr(b["tests"][0].get("input"))); print("Offline candidate code:\\n" + b["solution"]["code"])'
             python automation/execution/verify_session.py --bundle incoming/fallback/fallback-bundle.json --output verification/verification.json
             cp incoming/fallback/fallback-bundle.json verification/bundle.json
             echo "The offline fallback passed; the verified fallback bundle will be published." >> "$GITHUB_STEP_SUMMARY"
