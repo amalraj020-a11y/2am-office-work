@@ -1,1 +1,108 @@
-{"updated_at":"","attempted":0,"verified":0,"failed_executions":null,"failed_executions_note":"Unpublished failed sessions remain in GitHub Actions run logs; they are not counted as solutions.","by_language":{},"by_difficulty":{},"daily_sessions":0,"ai_models":[],"github_sync":"No verified sessions published yet","hackerrank":{"profile_url":"https://www.hackerrank.com/profile/amalaraj020","activity":"not verified; manual/public evidence only","verified_submissions":[]},"latest":null,"reports":[]}
+{
+  "updated_at": "2026-12-10T20:28:28.349753+00:00",
+  "attempted": 1,
+  "verified": 1,
+  "failed_executions": null,
+  "failed_executions_note": "Unpublished failed sessions remain in GitHub Actions run logs; they are not counted as solutions.",
+  "by_language": {
+    "java": 1
+  },
+  "by_difficulty": {
+    "easy": 1
+  },
+  "daily_sessions": 1,
+  "ai_models": [
+    "hackarang-v1",
+    "offline-v1"
+  ],
+  "github_sync": "verified on main for each listed solution commit",
+  "hackerrank": {
+    "profile_url": "https://www.hackerrank.com/profile/amalaraj020",
+    "activity": "not verified; manual/public evidence only",
+    "verified_submissions": []
+  },
+  "latest": {
+    "session_id": "2026-12-11-morning",
+    "session": "morning",
+    "completed_at": "2026-12-11T01:57:36.971853+05:30",
+    "problem_slug": "2026-12-11-morning-count-multiples-of-376",
+    "title": "Count multiples of 376",
+    "category": "mathematics and number theory",
+    "difficulty": "easy",
+    "language": "java",
+    "verified": true,
+    "tests_passed": 4,
+    "independent_solution_tests_passed": 4,
+    "complexity": {
+      "time": "O(n)",
+      "space": "O(1) auxiliary space"
+    },
+    "models": [
+      "hackarang-v1",
+      "offline-v1"
+    ],
+    "provider_usage": {
+      "generator": {
+        "name": "Offline curated challenge",
+        "model": "hackarang-v1",
+        "reason": "ProviderError: Provider quota/rate limit reached (HTTP 429); no paid fallback used"
+      },
+      "reviewer": {
+        "name": "Local reference verifier",
+        "model": "offline-v1",
+        "usage": {}
+      },
+      "additional_reviewer": {
+        "name": "DeepSeek",
+        "model": "deepseek-flash",
+        "status": "skipped",
+        "usage": {}
+      }
+    },
+    "github_commit_identity": "Raj-max-pixal",
+    "hacker_rank_submission": "not submitted; local practice only"
+  },
+  "reports": [
+    {
+      "session_id": "2026-12-11-morning",
+      "session": "morning",
+      "completed_at": "2026-12-11T01:57:36.971853+05:30",
+      "problem_slug": "2026-12-11-morning-count-multiples-of-376",
+      "title": "Count multiples of 376",
+      "category": "mathematics and number theory",
+      "difficulty": "easy",
+      "language": "java",
+      "verified": true,
+      "tests_passed": 4,
+      "independent_solution_tests_passed": 4,
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1) auxiliary space"
+      },
+      "models": [
+        "hackarang-v1",
+        "offline-v1"
+      ],
+      "provider_usage": {
+        "generator": {
+          "name": "Offline curated challenge",
+          "model": "hackarang-v1",
+          "reason": "ProviderError: Provider quota/rate limit reached (HTTP 429); no paid fallback used"
+        },
+        "reviewer": {
+          "name": "Local reference verifier",
+          "model": "offline-v1",
+          "usage": {}
+        },
+        "additional_reviewer": {
+          "name": "DeepSeek",
+          "model": "deepseek-flash",
+          "status": "skipped",
+          "usage": {}
+        }
+      },
+      "github_commit_identity": "Raj-max-pixal",
+      "hacker_rank_submission": "not submitted; local practice only"
+    }
+  ]
+}
