@@ -1,23 +1,21 @@
 # Hackerrang-ai
 
-2am work
-
 ## Project
 
-Hackarang AI is a coding practice lab planned for two daily sessions at 02:00 and 14:00 Asia/Kolkata. It will generate practice solutions, obtain independent AI review, run local tests, document verified results, and sync real project changes to GitHub.
+Hackarang AI practices one original programming challenge at 02:00 and 14:00 Asia/Kolkata, gets an independent AI review, verifies both implementations in an isolated test sandbox, records evidence, and synchronizes only verified work to GitHub. The GitHub Actions workflow is configured in `.github/workflows/daily-practice.yml`.
 
-## Accounts
+## Setup
 
-- GitHub: [amalraj020-a11y/Hackerrang-ai](https://github.com/amalraj020-a11y/Hackerrang-ai)
-- Project commit author: `Raj-max-pixal`, configured repository-locally.
-- HackerRank practice profile: [amalaraj020](https://www.hackerrank.com/profile/amalaraj020)
+1. Add repository Actions secrets `GEMINI_API_KEY` and `GROQ_API_KEY` as described in [API setup](docs/api-setup.md).
+2. Use **Actions → Hackarang daily practice → Run workflow** to try a session, or wait for the next scheduled run.
+3. Check run summaries and verified outputs in `solutions/`, `daily-reports/`, and [the dashboard](dashboard/index.html).
 
-HackerRank activity remains manual or publicly verifiable. The system will not automate login protections, CAPTCHA, assessments, competitions, or submissions.
+The first scheduled run can be delayed by GitHub. Each provider has its own free quota; no paid fallback is configured. A run skips generation if either key is missing or a provider refuses a request. See [current status](docs/status.md).
 
-## Current status
+## HackerRank
 
-`Raj-max-pixal` has push permission, and the Codex GitHub App is installed for `amalraj020-a11y` with access to `Hackerrang-ai`. This commit syncs the project scaffold; the daily system is not operational yet. AI providers, local execution, dashboard, AWS/OpenClaw scheduling, and HackerRank activity tracking are also not operational. See [implementation plan](docs/implementation-plan.md), [status](docs/status.md), and [OpenClaw integration](docs/openclaw-integration.md).
+Solutions are original local practice work. This system does not log in, submit, or claim a HackerRank streak. Activity and streak status are recorded only when manually checked or publicly verifiable; the profile reference is in `config/accounts.yaml`.
 
-No paid services are enabled. Free quotas are not an availability guarantee.
+## Commit identity
 
-
+Automation commits as `Raj-max-pixal` using a GitHub no-reply address. No account password or API key is stored in this repository.

@@ -1,29 +1,25 @@
 # Status — 2026-12-10 (Asia/Kolkata)
 
-## Completed
+## Implemented
 
-- Inspected installed tools: OpenClaw 2026.7.1-2, AWS CLI, GitHub CLI, Git, Python, Node, and Ollama.
-- Added the project to OpenClaw workspace at `C:\Users\SARANYA\.openclaw\workspace\hackerrang-ai`, without changing global OpenClaw config or schedules.
-- Recorded the 02:00/14:00 IST schedule contract and the HackerRank profile reference.
-- Verified GitHub user permission for `Raj-max-pixal` is now `push: true`.
-- Added a repository-local Git identity helper for `Raj-max-pixal`; it does not modify global Git configuration.
+- Project exists in the OpenClaw workspace and this GitHub repository.
+- GitHub Actions workflow schedules independent runs at 02:00 and 14:00 IST, with a manual dispatch option and non-canceling concurrency guard.
+- Gemini generates a new original challenge and candidate solution; Groq supplies an independent solution and review.
+- Candidate and independent code run in a separate no-network, resource-limited Docker job. Publishing happens in a third job that does not execute generated code.
+- Verified problem, solutions, tests, AI review, session report, and dashboard data publish with the requested `Raj-max-pixal` identity.
+- Dashboard page, API secret instructions, duplicate checks, and five local unit tests are present.
 
-- Synchronized the initial project scaffold into `amalraj020-a11y/Hackerrang-ai` in commit `595c9e7813fa5c8dd67987ad84e2a1689f32f141`; GitHub confirms author `Raj-max-pixal`, main points to the commit, and LICENSE is preserved.
+## Validated locally
 
-## Pending
+- All five scheduler unit tests pass.
+- Python files pass syntax compilation without writing bytecode.
+- Docker is unavailable on this Windows machine, so the sandbox execution job has not been exercised locally; GitHub's Ubuntu runner must perform that part.
 
+## Needs account setup / first run
 
-- AWS credentials/console access to inspect existing jobs and cost safeguards; AWS CLI currently reports no credentials.
-- Provider keys must be stored in the selected secret store; none were available to this session.
-- Ollama's local API is down; no model calls were attempted.
-- HackerRank profile data was not reachable from this environment; the given profile link is recorded but no streak/submission is verified.
-- Implement the runner, review adapters, isolated tests, reporting dashboard, and schedule only after access and free quotas are confirmed.
+- Add `GEMINI_API_KEY` and `GROQ_API_KEY` as repository Actions secrets. Until then the scheduled workflow intentionally skips the AI session.
+- Run or wait for the first workflow and confirm the Actions jobs complete. The project is configured but not yet proven operational end-to-end.
+- HackerRank login, submissions, and streak remain manual and unverified; no automatic submission is performed.
+- AWS credentials are unavailable here. Existing AWS schedules have not been inspected or changed. This automation uses GitHub Actions instead.
 
-## Not yet operational
-
-No AI coding session, solution test, HackerRank submission, streak update, AWS change, deployed dashboard, or scheduled run has occurred. This repository sync contains project setup files only. No paid service was enabled.
-
-
-
-
-
+No paid service is enabled. Provider free quotas and GitHub schedule timing are subject to their current limits.

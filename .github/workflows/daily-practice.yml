@@ -1,0 +1,120 @@
+name: Hackarang daily practice
+
+on:
+  schedule:
+    - cron: '30 20 * * *' # 02:00 Asia/Kolkata
+    - cron: '30 8 * * *'  # 14:00 Asia/Kolkata
+  workflow_dispatch:
+    inputs:
+      session:
+        description: Which IST session to run
+        type: choice
+        options: [morning, afternoon]
+        required: true
+        default: morning
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hackarang-daily-practice
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.generate.outputs.ready }}
+      session_id: ${{ steps.generate.outputs.session_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: select
+        name: Select local session
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          REQUESTED_SESSION: ${{ inputs.session }}
+        run: |
+          if [[ "$EVENT_NAME" == "schedule" ]]; then
+            if [[ "$SCHEDULE" == '30 20 * * *' ]]; then SESSION=morning; else SESSION=afternoon; fi
+          else
+            SESSION="$REQUESTED_SESSION"
+          fi
+          echo "session=$SESSION" >> "$GITHUB_OUTPUT"
+      - id: generate
+        name: Generate and independently review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_MODEL: gemini-3.7-flash
+          GROQ_MODEL: openai/gpt-oss-20b
+        run: python automation/scheduler/run_session.py --session "${{ steps.select.outputs.session }}" --workdir .hackarang-work
+      - uses: actions/upload-artifact@v4
+        if: steps.generate.outputs.ready == 'true'
+        with:
+          name: session-bundle
+          path: .hackarang-work/bundle.json
+          retention-days: 3
+          if-no-files-found: error
+
+  verify:
+    needs: generate
+    if: needs.generate.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: session-bundle
+          path: incoming
+      - name: Run both implementations in isolated containers
+        run: python automation/execution/verify_session.py --bundle incoming/bundle.json --output verification/verification.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-result
+          path: verification/verification.json
+          retention-days: 3
+          if-no-files-found: error
+
+  publish:
+    needs: [generate, verify]
+    if: needs.generate.outputs.ready == 'true' && needs.verify.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      # This job only handles text/JSON artifacts. It never executes model-generated solution code.
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: session-bundle
+          path: incoming/bundle
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-result
+          path: incoming/verification
+      - name: Publish verified artifacts
+        run: python automation/github-sync/publish.py --bundle incoming/bundle/bundle.json --verification incoming/verification/verification.json --repo .
+      - name: Commit and sync verified work as Raj-max-pixal
+        shell: bash
+        run: |
+          git config --local user.name 'Raj-max-pixal'
+          git config --local user.email '256284238+Raj-max-pixal@users.noreply.github.com'
+          git add -- problems solutions test-cases ai-reviews daily-reports dashboard/data.json
+          if git diff --cached --quiet; then
+            echo 'No new verified files; nothing to commit.'
+            exit 0
+          fi
+          session_id="${{ needs.generate.outputs.session_id }}"
+          git commit -m "Publish verified Hackarang practice for ${session_id}"
+          git push origin HEAD:main
