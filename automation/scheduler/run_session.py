@@ -43,6 +43,8 @@ class ProviderError(RuntimeError):
 
 def selected_track(now: dt.datetime, session: str) -> tuple[str, str, str]:
     """Deterministically rotate through category, language, and difficulty."""
+    if session == "validation":
+        return "arrays and strings", "python", "easy"
     day = now.astimezone(TZ).date().toordinal()
     slot = 0 if session == "morning" else 1
     turn = day * 2 + slot
