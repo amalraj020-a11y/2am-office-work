@@ -26,6 +26,7 @@ CATEGORIES = [
 LANGUAGES = ["python", "java", "cpp", "javascript", "sql"]
 DIFFICULTIES = ["easy", "medium", "hard"]
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+GEMINI_FALLBACK_MODEL = os.getenv("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash-lite")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
 DEEPSEEK_MODEL = os.getenv("DEEPSEEK_MODEL", "deepseek-flash")
 MAX_BODY_BYTES = 2_000_000
@@ -151,8 +152,9 @@ def _post_json(url: str, payload: dict, headers: dict[str, str], retries: int = 
     raise ProviderError("Provider retry limit reached")
 
 
-def gemini_generate(api_key: str, prompt: str) -> tuple[str, dict]:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+def gemini_generate(api_key: str, prompt: str, model: str | None = None) -> tuple[str, dict]:
+    model_name = model or GEMINI_MODEL
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
     result = _post_json(url, {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2, "maxOutputTokens": 8192},
@@ -200,6 +202,21 @@ def groq_review(api_key: str, prompt: str) -> tuple[str, dict]:
     except (KeyError, IndexError, TypeError):
         raise ProviderError("Groq returned no review text") from None
     return text, result.get("usage", {})
+
+
+def independent_review(groq_key: str, gemini_key: str, prompt: str) -> tuple[str, dict, dict]:
+    try:
+        text, usage = groq_review(groq_key, prompt)
+        return text, usage, {"name": "Groq", "model": GROQ_MODEL}
+    except ProviderError as groq_error:
+        try:
+            text, usage = gemini_generate(gemini_key, prompt, model=GEMINI_FALLBACK_MODEL)
+            return text, usage, {"name": "Google AI Studio", "model": GEMINI_FALLBACK_MODEL}
+        except ProviderError as gemini_error:
+            raise ProviderError(
+                "Independent review unavailable on free providers "
+                f"(Groq: {groq_error}; Gemini fallback: {gemini_error}); no paid fallback used"
+            ) from None
 
 
 def deepseek_has_free_grant(api_key: str) -> bool:
@@ -362,14 +379,18 @@ def main(argv: list[str] | None = None) -> int:
         raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt)
         generator_provider = {"name": "Google AI Studio", "model": GEMINI_MODEL, "usage": generation_usage}
     except ProviderError:
-        if deepseek_key and deepseek_has_free_grant(deepseek_key):
-            raw, generation_usage = deepseek_generate(deepseek_key, prompt)
-            generated_with_deepseek = True
-            generator_provider = {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "usage": generation_usage}
-        else:
-            raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], prompt)
-            generated_with_groq = True
-            generator_provider = {"name": "Groq", "model": GROQ_MODEL, "usage": generation_usage}
+        try:
+            raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt, model=GEMINI_FALLBACK_MODEL)
+            generator_provider = {"name": "Google AI Studio", "model": GEMINI_FALLBACK_MODEL, "usage": generation_usage}
+        except ProviderError:
+            if deepseek_key and deepseek_has_free_grant(deepseek_key):
+                raw, generation_usage = deepseek_generate(deepseek_key, prompt)
+                generated_with_deepseek = True
+                generator_provider = {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "usage": generation_usage}
+            else:
+                raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], prompt)
+                generated_with_groq = True
+                generator_provider = {"name": "Groq", "model": GROQ_MODEL, "usage": generation_usage}
     generated = None
     for attempt in range(3):
         try:
@@ -401,7 +422,7 @@ def main(argv: list[str] | None = None) -> int:
     review_usage = {}
     for review_attempt in range(2):
         review_prompt = _review_prompt(generated)
-        review_raw, review_usage = groq_review(os.environ["GROQ_API_KEY"], review_prompt)
+        review_raw, review_usage, review_provider = independent_review(os.environ["GROQ_API_KEY"], os.environ["GEMINI_API_KEY"], review_prompt)
         for parse_attempt in range(2):
             try:
                 review = parse_json_object(review_raw)
@@ -416,7 +437,7 @@ def main(argv: list[str] | None = None) -> int:
                     + "Do not change the review verdict or analysis; correct only the JSON formatting."
                     + "\\nPrevious response:\\n" + review_raw[:12000]
                 )
-                review_raw, review_usage = groq_review(os.environ["GROQ_API_KEY"], review_repair_prompt)
+                review_raw, review_usage, review_provider = independent_review(os.environ["GROQ_API_KEY"], os.environ["GEMINI_API_KEY"], review_repair_prompt)
         if review.get("verdict") == "approve":
             break
         issues = review.get("issues", [])
@@ -449,7 +470,7 @@ def main(argv: list[str] | None = None) -> int:
 
     deepseek_review_record = {"status": "skipped", "reason": "DeepSeek key not configured"}
     if generated_with_deepseek:
-        deepseek_review_record = {"status": "skipped", "reason": "DeepSeek generated the candidate; Groq supplied the independent review"}
+        deepseek_review_record = {"status": "skipped", "reason": f"DeepSeek generated the candidate; {review_provider['name']} supplied the independent review"}
     elif deepseek_key:
         if deepseek_has_free_grant(deepseek_key):
             deep_raw, deep_usage = deepseek_review(deepseek_key, review_prompt)
@@ -475,8 +496,8 @@ def main(argv: list[str] | None = None) -> int:
         "solution": generated["solution"],
         "tests": generated["tests"],
         "review": {
-            "provider": "Groq",
-            "model": GROQ_MODEL,
+            "provider": review_provider["name"],
+            "model": review_provider["model"],
             "verdict": review["verdict"],
             "issues": review.get("issues", []),
             "edge_cases_checked": review.get("edge_cases_checked", []),
@@ -486,14 +507,14 @@ def main(argv: list[str] | None = None) -> int:
         },
         "providers": {
             "generator": generator_provider,
-            "reviewer": {"name": "Groq", "model": GROQ_MODEL, "usage": review_usage},
+            "reviewer": {**review_provider, "usage": review_usage},
             "additional_reviewer": {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "status": deepseek_review_record["status"], "usage": deepseek_review_record.get("usage", {})},
         },
     }
     bundle_path = args.workdir / "bundle.json"
     bundle_path.write_text(json.dumps(bundle, ensure_ascii=False, indent=2), encoding="utf-8")
     _github_output(True, session_id)
-    _summary(f"## Hackarang generation complete\n\n- Session: `{session_id}`\n- Challenge: {generated['problem']['title']}\n- Track: {track[0]} / {track[1]} / {track[2]}\n- Independent review: **approved**\n- DeepSeek review: **{deepseek_review_record['status']}**\n- Local isolated execution and publication are pending.")
+    _summary(f"## Hackarang generation complete\n\n- Session: `{session_id}`\n- Challenge: {generated['problem']['title']}\n- Track: {track[0]} / {track[1]} / {track[2]}\n- Independent review: **approved by {review_provider['name']}**\n- DeepSeek review: **{deepseek_review_record['status']}**\n- Local isolated execution and publication are pending.")
     return 0
 
 
