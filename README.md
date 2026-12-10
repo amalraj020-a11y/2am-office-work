@@ -20,6 +20,8 @@ See [API setup](docs/api-setup.md) and [current status](docs/status.md).
 
 The workflow creates original local challenges. It does not log in or submit to HackerRank, and local practice does not count toward a HackerRank streak. Activity is recorded only when manually checked or publicly verifiable.
 
+Manual practice record: on 2026-12-11, account `amalaraj020` solved [Solve Me First](https://www.hackerrank.com/challenges/solve-me-first/problem) in C++11. HackerRank displayed the solved confirmation and awarded 1 point. This confirms a successful challenge submission; it does not verify an ongoing streak. See the [solution](solutions/cpp/2026-12-11-hackerrank-solve-me-first.cpp) and [session report](daily-reports/2026-12-11-hackerrank-solve-me-first.json).
+
 ## Commit identity
 
 Automation commits as `Raj-max-pixal`. No account password or API key is stored in this repository.

@@ -1,0 +1,17 @@
+{
+  "title": "Solve Me First",
+  "source": "HackerRank",
+  "source_url": "https://www.hackerrank.com/challenges/solve-me-first/problem",
+  "description": "Read two integers and return their sum.",
+  "difficulty": "easy",
+  "category": "warmup / arithmetic",
+  "language": "C++11",
+  "solution": "../solutions/cpp/2026-12-11-hackerrank-solve-me-first.cpp",
+  "approach": "Read the two integers and output their sum. The sum is computed in constant time.",
+  "time_complexity": "O(1)",
+  "space_complexity": "O(1)",
+  "completion_date": "2026-12-11",
+  "platform_result": "Solved; HackerRank displayed the congratulations result and awarded 1 point.",
+  "sample_result": "Passed both displayed sample test cases.",
+  "hacker_rank_streak": "Not verified; no streak status was displayed."
+}

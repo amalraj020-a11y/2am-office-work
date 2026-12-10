@@ -1,0 +1,7 @@
+{
+  "source": "HackerRank displayed sample cases",
+  "visible_sample_input": "2\n3\n",
+  "visible_sample_expected_output": "5\n",
+  "result": "HackerRank displayed both sample test cases as passed.",
+  "note": "Only the first sample case values were visible in the result panel; no values are invented for the second case."
+}

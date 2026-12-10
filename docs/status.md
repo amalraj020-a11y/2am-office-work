@@ -16,10 +16,11 @@
 - GitHub commit [7f718e0](https://github.com/amalraj020-a11y/2am-office-work/commit/7f718e0b85dfcaeb4ba232d0c9c4733812f052c9) contains the problem, candidate and independent solutions, tests, AI/review record, daily report, and dashboard update. Commit author: `Raj-max-pixal`.
 - Root cause fixed: Docker containers were created without interactive stdin, so test input never reached the programs. The verifier now creates containers with stdin enabled.
 - Publishing initially omitted the verified bundle from its artifact; the workflow now uploads and downloads both the verification report and selected bundle.
+- On 2026-12-11, a manual C++11 submission for HackerRank's [Solve Me First](https://www.hackerrank.com/challenges/solve-me-first/problem) challenge displayed the solved confirmation and earned 1 point. The source, result record, and session report are in this repo. A HackerRank streak was not displayed and is not claimed.
 - Earlier runs correctly rejected incorrect or timed-out AI-generated solutions. They were not published.
 ## Current limitations
 
 - When the free AI providers are rate-limited, the workflow can complete with a clearly labeled offline challenge; that path uses a local reference verifier rather than claiming an AI review.
 - DeepSeek calls remain disabled unless the balance check confirms grant credits and zero topped-up balance.
-- HackerRank account submissions and streaks are not automated or verified. Local practice does not count toward a HackerRank streak.
+- HackerRank submissions are not automated. One manual submission is recorded from the signed-in browser result; no streak status was visible, and local practice does not count toward a HackerRank streak.
 - No paid API or cloud service was enabled.
