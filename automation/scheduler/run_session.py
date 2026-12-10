@@ -313,7 +313,7 @@ The task seed is {session_id}; use it to create a fresh, distinct challenge. Do 
 Required category: {category}. Required difficulty: {difficulty}. Required language: {language}.
 Language must be exactly the requested value. The solution must be a standalone program that reads the documented stdin and writes the documented stdout.
 For SQL, write one read-only SQLite SELECT/WITH query, include schema/input through per-test setup_sql, and provide expected_rows.
-Create 4-8 concrete edge-aware tests. Expected results must follow the problem statement exactly. Keep constraints realistic and the solution deterministic.
+Create 4-8 concrete edge-aware tests. Expected results must follow the problem statement exactly. Keep constraints realistic, inputs within the 20-second single-CPU sandbox limit, and the solution deterministic.
 Avoid these existing titles/problems: {json.dumps(prior[-80:], ensure_ascii=False)}
 Return this JSON shape only:
 {{"problem":{{"title":"...","category":"{category}","difficulty":"{difficulty}","language":"{language}","statement":"...","input_format":"...","output_format":"...","constraints":"..."}},"solution":{{"code":"...","approach":"...","time_complexity":"...","space_complexity":"..."}},"tests":[{{"name":"...","input":"...","expected":"..."}}]}}
@@ -353,7 +353,8 @@ def main(argv: list[str] | None = None) -> int:
     track = selected_track(now, args.session)
     prior = _prior_problems()
     args.workdir.mkdir(parents=True, exist_ok=True)
-    prompt = _generation_prompt(track, prior, session_id)
+    generation_seed = f"{session_id}-run-{os.getenv('GITHUB_RUN_ID', 'local')}"
+    prompt = _generation_prompt(track, prior, generation_seed)
     deepseek_key = os.getenv("DEEPSEEK_API_KEY")
     generated_with_deepseek = False
     generated_with_groq = False
