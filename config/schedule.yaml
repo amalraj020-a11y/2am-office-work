@@ -1,0 +1,19 @@
+timezone: Asia/Kolkata
+sessions:
+  - id: morning
+    local_time: '02:00'
+    cron_utc: '30 20 * * *' # previous UTC date
+  - id: afternoon
+    local_time: '14:00'
+    cron_utc: '30 8 * * *'
+concurrency:
+  group: hackarang-daily-session
+  cancel_in_progress: false
+  duplicate_policy: skip-if-active-or-already-completed-for-local-date-and-session
+cost_policy:
+  max_spend_inr: 0
+  paid_fallback: false
+  on_quota_exhausted: record-skip-and-preserve-run-state
+hacker_rank:
+  mode: local-practice-and-manual-evidence-only
+  automated_submission: false

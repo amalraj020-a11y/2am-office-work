@@ -1,0 +1,13 @@
+# Public account references and safe commit defaults. No credentials belong here.
+github:
+  repository: 'amalraj020-a11y/Hackerrang-ai'
+  author_name: 'Raj-max-pixal'
+  author_email: '256284238+Raj-max-pixal@users.noreply.github.com'
+  identity_scope: repository-local
+  user_push_permission_verified: true
+  codex_app_installation_verified: true
+hackerrank:
+  username: 'amalaraj020'
+  profile_url: 'https://www.hackerrank.com/profile/amalaraj020'
+  activity_verification: manual-or-publicly-verifiable-only
+
