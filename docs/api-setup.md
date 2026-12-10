@@ -2,18 +2,20 @@
 
 ## Required free-tier secrets
 
-Add these two repository Actions secrets before AI sessions can run:
+Add the following repository Actions secrets. Gemini and Groq are required; DeepSeek is optional and runs only on grant credits with no topped-up balance:
 
-- `GEMINI_API_KEY` from Google AI Studio. The workflow uses `gemini-3.7-flash` for challenge and solution generation.
-- `GROQ_API_KEY` from Groq. The workflow uses `openai/gpt-oss-20b` for independent review and a second implementation.
+- `GEMINI` (or `GEMINI_API_KEY`) from Google AI Studio. The workflow uses `gemini-3.7-flash` for challenge and solution generation.
+- `GROQ` (or `GROQ_API_KEY`) from Groq. The workflow uses `openai/gpt-oss-20b` for independent review and a second implementation.
 
-In GitHub, open **Settings → Secrets and variables → Actions → New repository secret** for each name. Use free-tier accounts only. Do not enable billing, attach a payment method, or upgrade. If a key or free quota is unavailable, the run stops without publishing; it has no paid fallback.
+`DEEPSEEK` (or `DEEPSEEK_API_KEY`) from DeepSeek. Its model API is usage-priced. The workflow first checks the balance and calls it only when grant balance is positive and topped-up balance is zero; otherwise it skips DeepSeek to protect the ₹0 budget.
+
+In GitHub, open **Settings → Secrets and variables → Actions → New repository secret** for each secret you intend to use. Use free-tier accounts only. Do not enable billing, attach a payment method, or upgrade. If a key or free quota is unavailable, the run stops without publishing; it has no paid fallback.
 
 ## Schedule and workflow
 
 The public repository's standard hosted Actions runner is scheduled for `30 20 * * *` UTC (02:00 Asia/Kolkata) and `30 8 * * *` UTC (14:00 Asia/Kolkata). The runner is independent of the local computer. Scheduled starts can be delayed by GitHub load. Use **Actions → Hackarang daily practice → Run workflow** to start a manual morning/afternoon run after adding the secrets.
 
-Generation/review and execution/publication run in separate jobs. The two generated implementations are tested in Docker with networking disabled, a read-only source mount, memory/PID limits, and an 8-second process timeout. Only a reviewed bundle whose candidate and independent implementation both pass every test is committed.
+Generation/review and execution/publication run in separate jobs. The GitHub-hosted Ubuntu runner provides Docker, so you do not need Docker installed on your PC. The two generated implementations are tested in Docker with networking disabled, a read-only source mount, memory/PID limits, and an 8-second process timeout. Only a reviewed bundle whose candidate and independent implementation both pass every test is committed.
 
 ## HackerRank
 
