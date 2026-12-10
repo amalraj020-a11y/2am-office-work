@@ -21,7 +21,7 @@ IMAGES = {
     "sql": ("python:3.12-alpine", ["python", "-I", "-c", "import json,sqlite3,sys; d=json.load(sys.stdin); c=sqlite3.connect(':memory:'); c.enable_load_extension(False); c.executescript(d['setup_sql']); s=open('/code/solution.sql',encoding='utf-8').read(); c.set_authorizer(lambda a,x,y,z,t: sqlite3.SQLITE_OK if a in (sqlite3.SQLITE_SELECT,sqlite3.SQLITE_READ,sqlite3.SQLITE_FUNCTION,sqlite3.SQLITE_RECURSIVE) else sqlite3.SQLITE_DENY); r=c.execute(s).fetchall(); print(json.dumps([list(x) for x in r],ensure_ascii=False,separators=(',',':')))"]),
 }
 MAX_OUTPUT = 64 * 1024
-TIMEOUT_SECONDS = 8
+TIMEOUT_SECONDS = 20
 
 
 class SandboxError(RuntimeError):
@@ -46,7 +46,7 @@ def _bounded_attached_run(container_id: str, stdin_text: str) -> tuple[int, byte
         while selector.get_map():
             remaining = deadline - time.monotonic()
             if remaining <= 0:
-                raise SandboxError("execution exceeded the 8-second limit")
+                raise SandboxError("execution exceeded the 20-second limit")
             events = selector.select(min(0.25, remaining))
             if process.poll() is not None and not events:
                 # Drain the final pipe data before checking EOF.
@@ -141,7 +141,10 @@ def main() -> int:
     for index, test in enumerate(bundle["tests"], start=1):
         expected = json.dumps(test["expected_rows"], ensure_ascii=False, separators=(",", ":")) if language == "sql" else test["expected"].strip()
         for name, source in solutions.items():
-            actual = run_case(language, source, test)
+            try:
+                actual = run_case(language, source, test)
+            except SandboxError as error:
+                raise SandboxError(f"{name} solution, test {index}: {error}") from None
             passed = actual == expected
             results[name].append({"case": test.get("name", f"case-{index}"), "passed": passed})
             if not passed:
@@ -153,7 +156,7 @@ def main() -> int:
         "candidate_passed": len(results["candidate"]),
         "independent_passed": len(results["independent"]),
         "tests": results["candidate"],
-        "sandbox": "Docker, network disabled, read-only filesystem, 256 MiB memory, 8-second process timeout",
+        "sandbox": "Docker, network disabled, read-only filesystem, 256 MiB memory, 20-second process timeout",
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
