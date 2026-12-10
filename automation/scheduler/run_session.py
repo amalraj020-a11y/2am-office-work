@@ -27,6 +27,7 @@ LANGUAGES = ["python", "java", "cpp", "javascript", "sql"]
 DIFFICULTIES = ["easy", "medium", "hard"]
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.7-flash")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
+DEEPSEEK_MODEL = os.getenv("DEEPSEEK_MODEL", "deepseek-flash")
 MAX_BODY_BYTES = 2_000_000
 
 
@@ -146,6 +147,41 @@ def groq_review(api_key: str, prompt: str) -> tuple[str, dict]:
     return text, result.get("usage", {})
 
 
+def deepseek_has_free_grant(api_key: str) -> bool:
+    """Only call DeepSeek when it has grant credits and no topped-up balance."""
+    request = urllib.request.Request(
+        "https://api.deepseek.com/user/balance",
+        headers={"Authorization": f"Bearer {api_key}"},
+        method="GET",
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            data = json.loads(response.read(65537).decode("utf-8"))
+        grants = sum(float(item.get("granted_balance", "0")) for item in data.get("balance_infos", []))
+        topped_up = sum(float(item.get("topped_up_balance", "0")) for item in data.get("balance_infos", []))
+        return bool(data.get("is_available")) and grants > 0 and topped_up == 0
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, TypeError, ValueError):
+        return False
+
+
+def deepseek_review(api_key: str, prompt: str) -> tuple[str, dict]:
+    result = _post_json("https://api.deepseek.com/chat/completions", {
+        "model": DEEPSEEK_MODEL,
+        "messages": [
+            {"role": "system", "content": "You are an independent programming reviewer. Return only one JSON object. Do not execute code or claim tests were run."},
+            {"role": "user", "content": prompt},
+        ],
+        "response_format": {"type": "json_object"},
+        "temperature": 0.1,
+        "max_tokens": 8192,
+    }, {"Authorization": f"Bearer {api_key}"})
+    try:
+        text = result["choices"][0]["message"]["content"]
+    except (KeyError, IndexError, TypeError):
+        raise ProviderError("DeepSeek returned no review text") from None
+    return text, result.get("usage", {})
+
+
 def _validate_generated(data: dict, track: tuple[str, str, str]) -> None:
     category, language, difficulty = track
     required = {"problem": dict, "solution": dict, "tests": list}
@@ -261,6 +297,22 @@ def main(argv: list[str] | None = None) -> int:
     if not isinstance(independent, str) or not independent.strip() or len(independent) > 30000:
         raise ValueError("Reviewer did not provide an independent solution for cross-checking")
 
+    deepseek_review_record = {"status": "skipped", "reason": "DeepSeek key not configured"}
+    deepseek_key = os.getenv("DEEPSEEK_API_KEY")
+    if deepseek_key:
+        if deepseek_has_free_grant(deepseek_key):
+            deep_raw, deep_usage = deepseek_review(deepseek_key, review_prompt)
+            deep_review = parse_json_object(deep_raw)
+            if deep_review.get("verdict") != "approve":
+                raise ValueError("DeepSeek independently rejected or could not verify the solution: " + json.dumps(deep_review.get("issues", []))[:1000])
+            deepseek_review_record = {
+                "status": "approved", "provider": "DeepSeek", "model": DEEPSEEK_MODEL,
+                "verdict": deep_review["verdict"], "issues": deep_review.get("issues", []),
+                "edge_cases_checked": deep_review.get("edge_cases_checked", []), "usage": deep_usage,
+            }
+        else:
+            deepseek_review_record = {"status": "skipped", "reason": "No free granted balance with zero topped-up balance"}
+
     slug_title = re.sub(r"[^a-z0-9]+", "-", generated["problem"]["title"].lower()).strip("-")[:48].strip("-") or "challenge"
     slug = f"{session_id}-{slug_title}"
     bundle = {
@@ -279,16 +331,18 @@ def main(argv: list[str] | None = None) -> int:
             "edge_cases_checked": review.get("edge_cases_checked", []),
             "independent_approach": review.get("independent_approach", ""),
             "independent_solution_code": independent,
+            "additional_review": deepseek_review_record,
         },
         "providers": {
             "generator": {"name": "Google AI Studio", "model": GEMINI_MODEL, "usage": generation_usage},
             "reviewer": {"name": "Groq", "model": GROQ_MODEL, "usage": review_usage},
+            "additional_reviewer": {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "status": deepseek_review_record["status"], "usage": deepseek_review_record.get("usage", {})},
         },
     }
     bundle_path = args.workdir / "bundle.json"
     bundle_path.write_text(json.dumps(bundle, ensure_ascii=False, indent=2), encoding="utf-8")
     _github_output(True, session_id)
-    _summary(f"## Hackarang generation complete\n\n- Session: `{session_id}`\n- Challenge: {generated['problem']['title']}\n- Track: {track[0]} / {track[1]} / {track[2]}\n- Independent review: **approved**\n- Local isolated execution and publication are pending.")
+    _summary(f"## Hackarang generation complete\n\n- Session: `{session_id}`\n- Challenge: {generated['problem']['title']}\n- Track: {track[0]} / {track[1]} / {track[2]}\n- Independent review: **approved**\n- DeepSeek review: **{deepseek_review_record['status']}**\n- Local isolated execution and publication are pending.")
     return 0
 
 
