@@ -254,15 +254,15 @@ def _generate_with(provider: dict, prompt: str) -> tuple[str, dict]:
     return openrouter_generate(os.environ[f"{label}_API_KEY"], prompt, provider["model"])
 
 
-def independent_review(groq_key: str, gemini_key: str, prompt: str) -> tuple[str, dict, dict]:
+def independent_review(groq_key: str, gemini_key: str, prompt: str, *, exclude_model: str = "") -> tuple[str, dict, dict]:
     errors = []
     candidates = []
-    if groq_key:
+    if groq_key and GROQ_MODEL != exclude_model:
         candidates.append(("Groq", GROQ_MODEL, lambda: groq_review(groq_key, prompt)))
     if gemini_key:
         candidates.append(("Google AI Studio", GEMINI_FALLBACK_MODEL, lambda: gemini_generate(gemini_key, prompt, model=GEMINI_FALLBACK_MODEL)))
     candidates.extend((name, model, lambda key=key, model=model: openrouter_generate(key, prompt, model, review=True))
-                      for name, model, key in _openrouter_candidates())
+                      for name, model, key in _openrouter_candidates() if model != exclude_model)
     for name, model, call in candidates:
         try:
             text, usage = call()
@@ -427,6 +427,11 @@ def main(argv: list[str] | None = None) -> int:
         generated_with_deepseek = False
         generated_with_groq = False
         generator_options = []
+        openrouter_candidates = _openrouter_candidates()
+        muse_candidate = next((candidate for candidate in openrouter_candidates if candidate[0] == "Muse"), None)
+        if muse_candidate:
+            name, model, _key = muse_candidate
+            generator_options.append({"name": name + " (OpenRouter)", "model": model, "key_label": name.upper()})
         gemini_key = os.getenv("GEMINI_API_KEY", "")
         groq_key = os.getenv("GROQ_API_KEY", "")
         if gemini_key:
@@ -439,7 +444,8 @@ def main(argv: list[str] | None = None) -> int:
         if groq_key:
             generator_options.append({"name": "Groq", "model": GROQ_MODEL})
         generator_options.extend({"name": name + " (OpenRouter)", "model": model, "key_label": name.upper()}
-                                for name, model, _key in _openrouter_candidates())
+                                for name, model, _key in openrouter_candidates
+                                if not (muse_candidate and name == muse_candidate[0]))
         generator_errors = []
         raw = ""
         generator_provider = None
@@ -487,7 +493,8 @@ def main(argv: list[str] | None = None) -> int:
         review_usage = {}
         for review_attempt in range(2):
             review_prompt = _review_prompt(generated)
-            review_raw, review_usage, review_provider = independent_review(groq_key, gemini_key, review_prompt)
+            review_raw, review_usage, review_provider = independent_review(
+                groq_key, gemini_key, review_prompt, exclude_model=generator_provider["model"])
             for parse_attempt in range(2):
                 try:
                     review = parse_json_object(review_raw)
@@ -502,7 +509,8 @@ def main(argv: list[str] | None = None) -> int:
                         + "Do not change the review verdict or analysis; correct only the JSON formatting."
                         + "\\nPrevious response:\\n" + review_raw[:12000]
                     )
-                    review_raw, review_usage, review_provider = independent_review(groq_key, gemini_key, review_repair_prompt)
+                    review_raw, review_usage, review_provider = independent_review(
+                        groq_key, gemini_key, review_repair_prompt, exclude_model=generator_provider["model"])
             if review.get("verdict") == "approve":
                 break
             issues = review.get("issues", [])
