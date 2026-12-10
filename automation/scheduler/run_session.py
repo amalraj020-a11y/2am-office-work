@@ -511,7 +511,7 @@ def main(argv: list[str] | None = None) -> int:
     
         review = None
         review_usage = {}
-        for review_attempt in range(2):
+        for review_attempt in range(3):
             review_prompt = _review_prompt(generated)
             review_raw, review_usage, review_provider = independent_review(
                 groq_key, gemini_key, review_prompt, exclude_model=generator_provider["model"])
@@ -538,7 +538,7 @@ def main(argv: list[str] | None = None) -> int:
             if review.get("verdict") == "approve":
                 break
             issues = review.get("issues", [])
-            if review_attempt == 1:
+            if review_attempt == 2:
                 raise ValueError("Independent model rejected or could not verify the repaired solution: " + json.dumps(issues)[:1000])
     
             repair_prompt = (
