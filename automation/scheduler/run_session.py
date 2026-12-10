@@ -78,7 +78,7 @@ def parse_json_object(text: str) -> dict:
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.IGNORECASE)
     start, end = text.find("{"), text.rfind("}")
     if start < 0 or end < start:
-        raise ValueError("Model response did not contain a JSON object")
+        raise ValueError("Model response did not contain a JSON object: " + repr(text[:400]))
     raw = text[start:end + 1]
     try:
         value = json.loads(raw)
