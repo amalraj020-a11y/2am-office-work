@@ -22,7 +22,9 @@ def probe(name: str, key_name: str, model: str) -> tuple[bool, str]:
     payload = json.dumps({
         "model": model,
         "messages": [{"role": "user", "content": "Reply with exactly: PROBE_OK"}],
-        "max_tokens": 12,
+        # Reasoning models can spend a tiny token budget on internal reasoning
+        # and return no visible answer, so allow a modest free response budget.
+        "max_tokens": 512,
         "temperature": 0,
     }).encode("utf-8")
     request = urllib.request.Request(
@@ -35,9 +37,13 @@ def probe(name: str, key_name: str, model: str) -> tuple[bool, str]:
     try:
         with urllib.request.urlopen(request, timeout=60) as response:
             data = json.loads(response.read(65537).decode("utf-8"))
-        message = data["choices"][0]["message"]["content"]
+        choice = data["choices"][0]
+        message = choice["message"].get("content")
+        if isinstance(message, list):
+            message = "".join(part.get("text", "") for part in message if isinstance(part, dict))
         if not isinstance(message, str) or not message.strip():
-            return False, "empty response"
+            fields = ",".join(sorted(choice.get("message", {}).keys()))[:120]
+            return False, f"HTTP 200 but no text (message fields: {fields or 'none'}; finish: {choice.get('finish_reason', 'unknown')})"
         return True, f"HTTP 200, {time.monotonic() - started:.1f}s"
     except urllib.error.HTTPError as error:
         # Never print provider bodies or authorization headers to the Actions log.
