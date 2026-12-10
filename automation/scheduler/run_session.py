@@ -83,8 +83,34 @@ def parse_json_object(text: str) -> dict:
     try:
         value = json.loads(raw)
     except json.JSONDecodeError:
-        # Models sometimes leave regex/code backslashes unescaped inside JSON strings.
-        repaired = re.sub(r'\\(?!["\\/bfnrtu])|\\u(?![0-9a-fA-F]{4})', r'\\\\', raw)
+        # Repair only invalid escapes inside strings; preserve valid escaped backslashes.
+        repaired_parts = []
+        in_string = False
+        index = 0
+        while index < len(raw):
+            char = raw[index]
+            if in_string and char == "\\":
+                next_char = raw[index + 1] if index + 1 < len(raw) else ""
+                if next_char == "u" and index + 5 < len(raw) and re.fullmatch(r"[0-9a-fA-F]{4}", raw[index + 2:index + 6]):
+                    repaired_parts.append(raw[index:index + 6])
+                    index += 6
+                    continue
+                if next_char in '"\\/bfnrt':
+                    repaired_parts.append(raw[index:index + 2])
+                    index += 2
+                    continue
+                repaired_parts.append("\\\\")
+                index += 1
+                continue
+            if in_string and char in "\r\n\t":
+                repaired_parts.append({"\\r": r"\r", "\\n": r"\n", "\\t": r"\t"}[char])
+                index += 1
+                continue
+            repaired_parts.append(char)
+            if char == '"':
+                in_string = not in_string
+            index += 1
+        repaired = "".join(repaired_parts)
         if repaired == raw:
             raise
         value = json.loads(repaired)
