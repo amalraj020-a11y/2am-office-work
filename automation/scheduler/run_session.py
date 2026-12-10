@@ -429,7 +429,10 @@ def _test_output_audit_issues(problem: dict, tests: list[dict], review: dict) ->
 
 
 def _session_id(session: str, now: dt.datetime) -> str:
-    return f"{now.astimezone(TZ).date().isoformat()}-{session}"
+    local_now = now.astimezone(TZ)
+    if session == "validation":
+        return f"{local_now.date().isoformat()}-validation-{local_now:%H%M%S}"
+    return f"{local_now.date().isoformat()}-{session}"
 
 
 def main(argv: list[str] | None = None) -> int:
