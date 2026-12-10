@@ -541,6 +541,39 @@ def main(argv: list[str] | None = None) -> int:
     }
     bundle_path = args.workdir / "bundle.json"
     bundle_path.write_text(json.dumps(bundle, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    offline = build_offline_challenge(session_id, track)
+    offline_problem = offline["generated"]["problem"]
+    offline_slug = re.sub(r"[^a-z0-9]+", "-", offline_problem["title"].lower()).strip("-")[:48].strip("-") or "offline-challenge"
+    offline_review = offline["review"]
+    offline_bundle = {
+        "session_id": session_id,
+        "session": args.session,
+        "completed_at": now.isoformat(),
+        "problem_slug": f"{session_id}-{offline_slug}",
+        "problem": offline_problem,
+        "solution": offline["generated"]["solution"],
+        "tests": offline["generated"]["tests"],
+        "review": {
+            "provider": "Local reference verifier",
+            "model": "offline-v1",
+            "verdict": offline_review["verdict"],
+            "issues": offline_review["issues"],
+            "edge_cases_checked": offline_review["edge_cases_checked"],
+            "independent_approach": offline_review["independent_approach"],
+            "independent_solution_code": offline_review["independent_solution_code"],
+            "review_note": offline_review["review_note"],
+            "additional_review": {"status": "skipped", "reason": "Curated offline fallback; no AI review was claimed"},
+        },
+        "providers": {
+            "generator": {"name": "Offline curated challenge", "model": "offline-v1", "usage": {}},
+            "reviewer": {"name": "Local reference verifier", "model": "offline-v1", "usage": {}},
+            "additional_reviewer": {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "status": "skipped", "usage": {}},
+        },
+    }
+    (args.workdir / "fallback-bundle.json").write_text(
+        json.dumps(offline_bundle, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
     _github_output(True, session_id)
     _summary(f"## Hackarang generation complete\n\n- Session: `{session_id}`\n- Challenge: {generated['problem']['title']}\n- Mode: **{'offline fallback' if offline_fallback_used else 'AI-assisted'}**\n- Track: {generated['problem']['category']} / {generated['problem']['language']} / {generated['problem']['difficulty']}\n- Independent review: **approved by {review_provider['name']}**\n- DeepSeek review: **{deepseek_review_record['status']}**\n- Local isolated execution and publication are pending.")
     return 0
