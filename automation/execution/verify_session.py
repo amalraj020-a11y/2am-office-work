@@ -148,7 +148,7 @@ def main() -> int:
             passed = actual == expected
             results[name].append({"case": test.get("name", f"case-{index}"), "passed": passed})
             if not passed:
-                raise SandboxError(f"{name} solution failed test {index}: expected {expected[:500]!r}, got {actual[:500]!r}")
+                raise SandboxError(f"{name} solution failed test {index}: expected {expected[:500]!r}, got {actual[:500]!r}; input={test.get('input', '')[:500]!r}")
     report = {
         "session_id": bundle["session_id"],
         "verified": True,
