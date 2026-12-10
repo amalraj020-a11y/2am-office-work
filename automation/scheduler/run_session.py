@@ -79,7 +79,15 @@ def parse_json_object(text: str) -> dict:
     start, end = text.find("{"), text.rfind("}")
     if start < 0 or end < start:
         raise ValueError("Model response did not contain a JSON object")
-    value = json.loads(text[start:end + 1])
+    raw = text[start:end + 1]
+    try:
+        value = json.loads(raw)
+    except json.JSONDecodeError:
+        # Models sometimes leave regex/code backslashes unescaped inside JSON strings.
+        repaired = re.sub(r'\\(?!["\\/bfnrtu])|\\u(?![0-9a-fA-F]{4})', r'\\\\', raw)
+        if repaired == raw:
+            raise
+        value = json.loads(repaired)
     if not isinstance(value, dict):
         raise ValueError("Model response must be a JSON object")
     return value
