@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:59:52.362328+00:00",
+  "updated_at": "2026-12-11",
   "attempted": 2,
   "verified": 2,
   "failed_executions": null,
@@ -18,8 +18,17 @@
   "github_sync": "verified on main for each listed solution commit",
   "hackerrank": {
     "profile_url": "https://www.hackerrank.com/profile/amalaraj020",
-    "activity": "not verified; manual/public evidence only",
-    "verified_submissions": []
+    "activity": "1 manually observed solved challenge on 2026-12-11; streak not verified",
+    "verified_submissions": [
+      {
+        "title": "Solve Me First",
+        "url": "https://www.hackerrank.com/challenges/solve-me-first/problem",
+        "date": "2026-12-11",
+        "language": "C++11",
+        "result": "HackerRank displayed solved confirmation and awarded 1 point",
+        "streak": "not verified"
+      }
+    ]
   },
   "latest": {
     "session_id": "2026-12-11-morning",
