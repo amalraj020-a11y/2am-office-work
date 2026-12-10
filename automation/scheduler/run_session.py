@@ -261,7 +261,13 @@ def independent_review(groq_key: str, gemini_key: str, prompt: str, *, exclude_m
     for name, model, call in candidates:
         try:
             text, usage = call()
-            parse_json_object(text)
+            review = parse_json_object(text)
+            if review.get("verdict") not in ("approve", "reject"):
+                raise ValueError("Review JSON must include verdict approve or reject")
+            if not isinstance(review.get("issues"), list) or not isinstance(review.get("edge_cases_checked"), list):
+                raise ValueError("Review JSON must include issues and edge_cases_checked lists")
+            if not isinstance(review.get("independent_solution_code"), str) or not review["independent_solution_code"].strip():
+                raise ValueError("Review JSON must include an independent solution")
             return text, usage, {"name": name, "model": model}
         except (ProviderError, ValueError) as error:
             errors.append(f"{name}: {error}")
@@ -379,7 +385,7 @@ The task seed is {session_id}; use it to create a fresh, distinct challenge. Do 
 Required category: {category}. Required difficulty: {difficulty}. Required language: {language}.
 Language must be exactly the requested value. The solution must be a standalone program that reads the documented stdin and writes the documented stdout.
 For SQL, write one read-only SQLite SELECT/WITH query, include schema/input through per-test setup_sql, and provide expected_rows.
-Create 4-8 concrete edge-aware tests. Expected results must follow the problem statement exactly. Keep each test compact (no more than 100 list, tree, or graph elements and no more than 100 queries; integer magnitudes at most 1000000). Tests should check logic rather than stress runtime. Require an efficient algorithm for the stated constraints that should finish each test well under 20 seconds on one CPU; for Java, use buffered input rather than Scanner for nontrivial input sizes. Keep the challenge conceptually appropriate for its requested difficulty and the solution deterministic.
+Create exactly 4 concise edge-aware tests. Expected results must follow the problem statement exactly. Keep the statement and explanation concise, and keep code under 10000 characters. Keep each test compact (no more than 100 list, tree, or graph elements and no more than 100 queries; integer magnitudes at most 1000000). Tests should check logic rather than stress runtime. Require an efficient algorithm for the stated constraints that should finish each test well under 20 seconds on one CPU; for Java, use buffered input rather than Scanner for nontrivial input sizes. Keep the challenge conceptually appropriate for its requested difficulty and the solution deterministic.
 Avoid these existing titles/problems: {json.dumps(prior[-80:], ensure_ascii=False)}
 Return this JSON shape only:
 {{"problem":{{"title":"...","category":"{category}","difficulty":"{difficulty}","language":"{language}","statement":"...","input_format":"...","output_format":"...","constraints":"..."}},"solution":{{"code":"...","approach":"...","time_complexity":"...","space_complexity":"..."}},"tests":[{{"name":"...","input":"...","expected":"..."}}]}}
@@ -419,7 +425,6 @@ def main(argv: list[str] | None = None) -> int:
     deepseek_key = os.getenv("DEEPSEEK_API_KEY")
     try:
         generated_with_deepseek = False
-        generated_with_groq = False
         generator_options = []
         openrouter_candidates = _openrouter_candidates()
         muse_candidate = next((candidate for candidate in openrouter_candidates if candidate[0] == "Muse"), None)
@@ -441,43 +446,37 @@ def main(argv: list[str] | None = None) -> int:
                                 for name, model, _key in openrouter_candidates
                                 if not (muse_candidate and name == muse_candidate[0]))
         generator_errors = []
-        raw = ""
         generator_provider = None
+        generated = None
         for option in generator_options:
             try:
-                if option["name"] == "Google AI Studio":
-                    raw, generation_usage = gemini_generate(gemini_key, prompt, model=option["model"])
-                elif option["name"] == "DeepSeek":
-                    raw, generation_usage = deepseek_generate(deepseek_key, prompt)
-                    generated_with_deepseek = True
-                elif option["name"] == "Groq":
-                    raw, generation_usage = groq_generate(groq_key, prompt)
-                    generated_with_groq = True
-                else:
-                    raw, generation_usage = openrouter_generate(os.environ[f"{option['key_label']}_API_KEY"], prompt, option["model"])
-                generator_provider = {**option, "usage": generation_usage}
-                break
+                raw, generation_usage = _generate_with(option, prompt)
+                for attempt in range(2):
+                    try:
+                        candidate = parse_json_object(raw)
+                        _validate_generated(candidate, track)
+                        generated = candidate
+                        break
+                    except ValueError as error:
+                        if attempt == 1:
+                            raise ProviderError(f"{option['name']} {option['model']} returned invalid challenge JSON: {error}") from None
+                        repair_prompt = (
+                            prompt
+                            + "\nYour previous response was invalid: " + str(error)
+                            + "\nReturn one compact, complete, valid JSON object in the required schema. "
+                            + "Keep the solution code under 10000 characters and include exactly 4 concise tests. "
+                            + "Previous response (repair this response, do not truncate):\n" + raw[:24000]
+                        )
+                        raw, generation_usage = _generate_with(option, repair_prompt)
+                if generated is not None:
+                    generator_provider = {**option, "usage": generation_usage}
+                    generated_with_deepseek = option["name"] == "DeepSeek"
+                    break
             except ProviderError as error:
                 generator_errors.append(f"{option['name']} {option['model']}: {error}")
-        if generator_provider is None:
-            raise ProviderError("All configured free generation providers failed: " + "; ".join(generator_errors))
-        generated = None
-        for attempt in range(3):
-            try:
-                generated = parse_json_object(raw)
-                _validate_generated(generated, track)
-                break
-            except ValueError as error:
-                if attempt == 2:
-                    raise ValueError(f"Generated challenge remained invalid after format repairs: {error}") from None
-                repair_prompt = (
-                    prompt
-                    + "\nThe previous JSON failed validation: " + str(error)
-                    + "\nCorrect and return the full JSON object, preserving the problem semantics and solution. "
-                    + "All required fields must be present and nonempty; use the exact requested category, language, and difficulty. "
-                    + "Previous response:\n" + raw[:24000]
-                )
-                raw, generation_usage = _generate_with(generator_provider, repair_prompt)
+                generated = None
+        if generator_provider is None or generated is None:
+            raise ProviderError("All configured free AI generators failed: " + "; ".join(generator_errors))
         if generated is None:
             raise ValueError("Model did not produce a valid challenge")
         if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
@@ -498,10 +497,10 @@ def main(argv: list[str] | None = None) -> int:
                         raise ValueError(f"Independent review returned invalid JSON after one repair: {error}") from None
                     review_repair_prompt = (
                         review_prompt
-                        + "\\nYour previous response was not valid JSON: " + str(error)
-                        + "\\nReturn the same review as exactly one valid JSON object using the required fields. "
+                        + "\nYour previous response was not valid JSON: " + str(error)
+                        + "\nReturn the same review as exactly one valid JSON object using the required fields. "
                         + "Do not change the review verdict or analysis; correct only the JSON formatting."
-                        + "\\nPrevious response:\\n" + review_raw[:12000]
+                        + "\nPrevious response:\n" + review_raw[:12000]
                     )
                     review_raw, review_usage, review_provider = independent_review(
                         groq_key, gemini_key, review_repair_prompt, exclude_model=generator_provider["model"])
