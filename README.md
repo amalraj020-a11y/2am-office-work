@@ -12,7 +12,7 @@ The repository is now named [2am-office-work](https://github.com/amalraj020-a11y
 - Manual runs: **Actions → Hackarang daily practice → Run workflow**.
 - Check the three OpenRouter keys without creating a challenge: **Actions → Hackarang free AI provider probe → Run workflow**. It makes one small request per key and reports status without committing anything.
 - Docker runs on GitHub's hosted Ubuntu runner; it does not need to be installed on your PC.
-- Providers are tried within their available quotas. Free tier limits and outages can still block a session. There is no paid fallback.
+- A challenge must be generated and independently reviewed by AI models, then pass isolated execution. If providers or verification fail, the session fails and nothing is published; there is no offline or paid fallback.
 
 See [API setup](docs/api-setup.md) and [current status](docs/status.md).
 

@@ -73,13 +73,6 @@ jobs:
           path: .hackarang-work/bundle.json
           retention-days: 3
           if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        if: steps.generate.outputs.ready == 'true'
-        with:
-          name: fallback-bundle
-          path: .hackarang-work/fallback-bundle.json
-          retention-days: 3
-          if-no-files-found: error
 
   verify:
     needs: generate
@@ -95,22 +88,10 @@ jobs:
         with:
           name: session-bundle
           path: incoming/primary
-      - uses: actions/download-artifact@v4
-        with:
-          name: fallback-bundle
-          path: incoming/fallback
-      - name: Verify AI candidate, then offline fallback if needed
-        shell: bash
-        run: |
-          mkdir -p verification
-          if python automation/execution/verify_session.py --bundle incoming/primary/bundle.json --output verification/verification.json; then
-            cp incoming/primary/bundle.json verification/bundle.json
-          else
-            echo "## AI candidate failed verification; checking the curated offline fallback" >> "$GITHUB_STEP_SUMMARY"
-            python automation/execution/verify_session.py --bundle incoming/fallback/fallback-bundle.json --output verification/verification.json
-            cp incoming/fallback/fallback-bundle.json verification/bundle.json
-            echo "The offline fallback passed; the verified fallback bundle will be published." >> "$GITHUB_STEP_SUMMARY"
-          fi
+      - name: Verify AI-generated solution and independent AI implementation
+        run: python automation/execution/verify_session.py --bundle incoming/primary/bundle.json --output verification/verification.json
+      - name: Select AI-generated bundle for publication
+        run: cp incoming/primary/bundle.json verification/bundle.json
       - uses: actions/upload-artifact@v4
         with:
           name: verified-result

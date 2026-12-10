@@ -15,11 +15,6 @@ import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-try:
-    from .offline_fallback import build_offline_challenge
-except ImportError:
-    from offline_fallback import build_offline_challenge
-
 ROOT = Path(__file__).resolve().parents[2]
 TZ = ZoneInfo("Asia/Kolkata")
 CATEGORIES = [
@@ -422,7 +417,6 @@ def main(argv: list[str] | None = None) -> int:
     generation_seed = f"{session_id}-run-{os.getenv('GITHUB_RUN_ID', 'local')}"
     prompt = _generation_prompt(track, prior, generation_seed)
     deepseek_key = os.getenv("DEEPSEEK_API_KEY")
-    offline_fallback_used = False
     try:
         generated_with_deepseek = False
         generated_with_groq = False
@@ -536,26 +530,14 @@ def main(argv: list[str] | None = None) -> int:
         if not isinstance(independent, str) or not independent.strip() or len(independent) > 30000:
             raise ValueError("Reviewer did not provide an independent solution for cross-checking")
     except (ProviderError, ValueError) as model_error:
-        fallback = build_offline_challenge(session_id, track)
-        generated = fallback["generated"]
-        _validate_generated(generated, ("mathematics and number theory", track[1], "easy"))
-        review = fallback["review"]
-        review_usage = {}
-        review_provider = {"name": "Local reference verifier", "model": "offline-v1"}
-        generator_provider = {
-            "name": "Offline curated challenge",
-            "model": "hackarang-v1",
-            "reason": f"{type(model_error).__name__}: {str(model_error)[:400]}",
-        }
-        generated_with_deepseek = False
-        generated_with_groq = False
-        independent = review["independent_solution_code"]
-        offline_fallback_used = True
+        raise ProviderError(
+            "AI-only mode: generation or independent AI review failed; "
+            "offline fallback is disabled and this session will not be published. "
+            f"{type(model_error).__name__}: {str(model_error)[:400]}"
+        ) from model_error
 
     deepseek_review_record = {"status": "skipped", "reason": "DeepSeek key not configured"}
-    if offline_fallback_used:
-        deepseek_review_record = {"status": "skipped", "reason": "Offline curated fallback used; no AI review was claimed"}
-    elif generated_with_deepseek:
+    if generated_with_deepseek:
         deepseek_review_record = {"status": "skipped", "reason": f"DeepSeek generated the candidate; {review_provider['name']} supplied the independent review"}
     elif deepseek_key:
         if deepseek_has_free_grant(deepseek_key):
@@ -601,40 +583,8 @@ def main(argv: list[str] | None = None) -> int:
     bundle_path = args.workdir / "bundle.json"
     bundle_path.write_text(json.dumps(bundle, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    offline = build_offline_challenge(session_id, track)
-    offline_problem = offline["generated"]["problem"]
-    offline_slug = re.sub(r"[^a-z0-9]+", "-", offline_problem["title"].lower()).strip("-")[:48].strip("-") or "offline-challenge"
-    offline_review = offline["review"]
-    offline_bundle = {
-        "session_id": session_id,
-        "session": args.session,
-        "completed_at": now.isoformat(),
-        "problem_slug": f"{session_id}-{offline_slug}",
-        "problem": offline_problem,
-        "solution": offline["generated"]["solution"],
-        "tests": offline["generated"]["tests"],
-        "review": {
-            "provider": "Local reference verifier",
-            "model": "offline-v1",
-            "verdict": offline_review["verdict"],
-            "issues": offline_review["issues"],
-            "edge_cases_checked": offline_review["edge_cases_checked"],
-            "independent_approach": offline_review["independent_approach"],
-            "independent_solution_code": offline_review["independent_solution_code"],
-            "review_note": offline_review["review_note"],
-            "additional_review": {"status": "skipped", "reason": "Curated offline fallback; no AI review was claimed"},
-        },
-        "providers": {
-            "generator": {"name": "Offline curated challenge", "model": "offline-v1", "usage": {}},
-            "reviewer": {"name": "Local reference verifier", "model": "offline-v1", "usage": {}},
-            "additional_reviewer": {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "status": "skipped", "usage": {}},
-        },
-    }
-    (args.workdir / "fallback-bundle.json").write_text(
-        json.dumps(offline_bundle, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
     _github_output(True, session_id)
-    _summary(f"## Hackarang generation complete\n\n- Session: `{session_id}`\n- Challenge: {generated['problem']['title']}\n- Mode: **{'offline fallback' if offline_fallback_used else 'AI-assisted'}**\n- Track: {generated['problem']['category']} / {generated['problem']['language']} / {generated['problem']['difficulty']}\n- Independent review: **approved by {review_provider['name']}**\n- DeepSeek review: **{deepseek_review_record['status']}**\n- Local isolated execution and publication are pending.")
+    _summary(f"## Hackarang generation complete\n\n- Session: `{session_id}`\n- Challenge: {generated['problem']['title']}\n- Mode: **AI-only**\n- Track: {generated['problem']['category']} / {generated['problem']['language']} / {generated['problem']['difficulty']}\n- Independent review: **approved by {review_provider['name']}**\n- DeepSeek review: **{deepseek_review_record['status']}**\n- Local isolated execution and publication are pending.")
     return 0
 
 

@@ -20,7 +20,7 @@
 - Earlier runs correctly rejected incorrect or timed-out AI-generated solutions. They were not published.
 ## Current limitations
 
-- When the free AI providers are rate-limited, the workflow can complete with a clearly labeled offline challenge; that path uses a local reference verifier rather than claiming an AI review.
+- Earlier sessions used the offline fallback when providers failed. The workflow has now been changed to AI-only: if generation, independent AI review, or verification fails, it stops without publishing. This change still needs a successful GitHub Actions run to confirm end-to-end operation.
 - DeepSeek calls remain disabled unless the balance check confirms grant credits and zero topped-up balance.
 - HackerRank submissions are not automated. One manual submission is recorded from the signed-in browser result; no streak status was visible, and local practice does not count toward a HackerRank streak.
 - No paid API or cloud service was enabled.
