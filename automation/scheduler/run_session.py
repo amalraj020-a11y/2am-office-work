@@ -146,7 +146,9 @@ def groq_generate(api_key: str, prompt: str) -> tuple[str, dict]:
             {"role": "user", "content": prompt},
         ],
         "temperature": 0.2,
-        "max_tokens": 8192,
+        "reasoning_effort": "low",
+        "reasoning_format": "hidden",
+        "max_completion_tokens": 8192,
     }, {"Authorization": f"Bearer {api_key}"})
     try:
         text = result["choices"][0]["message"]["content"]
@@ -163,7 +165,9 @@ def groq_review(api_key: str, prompt: str) -> tuple[str, dict]:
             {"role": "user", "content": prompt},
         ],
         "temperature": 0.2,
-        "max_tokens": 8192,
+        "reasoning_effort": "low",
+        "reasoning_format": "hidden",
+        "max_completion_tokens": 8192,
     }, {"Authorization": f"Bearer {api_key}"})
     try:
         text = result["choices"][0]["message"]["content"]
