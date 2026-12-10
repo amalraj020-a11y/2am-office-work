@@ -313,7 +313,7 @@ The task seed is {session_id}; use it to create a fresh, distinct challenge. Do 
 Required category: {category}. Required difficulty: {difficulty}. Required language: {language}.
 Language must be exactly the requested value. The solution must be a standalone program that reads the documented stdin and writes the documented stdout.
 For SQL, write one read-only SQLite SELECT/WITH query, include schema/input through per-test setup_sql, and provide expected_rows.
-Create 4-8 concrete edge-aware tests. Expected results must follow the problem statement exactly. Keep constraints realistic, inputs within the 20-second single-CPU sandbox limit, and the solution deterministic.
+Create 4-8 concrete edge-aware tests. Expected results must follow the problem statement exactly. Keep each test compact (no more than 100 list, tree, or graph elements and no more than 100 queries; integer magnitudes at most 1000000). Tests should check logic rather than stress runtime. Require an efficient algorithm for the stated constraints that should finish each test well under 20 seconds on one CPU; for Java, use buffered input rather than Scanner for nontrivial input sizes. Keep the challenge conceptually appropriate for its requested difficulty and the solution deterministic.
 Avoid these existing titles/problems: {json.dumps(prior[-80:], ensure_ascii=False)}
 Return this JSON shape only:
 {{"problem":{{"title":"...","category":"{category}","difficulty":"{difficulty}","language":"{language}","statement":"...","input_format":"...","output_format":"...","constraints":"..."}},"solution":{{"code":"...","approach":"...","time_complexity":"...","space_complexity":"..."}},"tests":[{{"name":"...","input":"...","expected":"..."}}]}}
@@ -411,12 +411,12 @@ def main(argv: list[str] | None = None) -> int:
 
         repair_prompt = (
             prompt
-            + "\\nAn independent reviewer rejected the previous candidate for these specific reasons: "
+            + "\nAn independent reviewer rejected the previous candidate for these specific reasons: "
             + json.dumps(issues, ensure_ascii=False)
-            + "\\nRepair the problem statement, tests, and solution to address every issue. "
+            + "\nRepair the problem statement, tests, and solution to address every issue. "
             + "Reconsider the algorithm from first principles; do not defend or preserve a flawed approach. "
             + "Return a complete replacement JSON object in the required schema."
-            + "\\nPrevious candidate:\\n" + json.dumps(generated, ensure_ascii=False)[:24000]
+            + "\nPrevious candidate:\n" + json.dumps(generated, ensure_ascii=False)[:24000]
         )
         if generator_provider["name"] == "Google AI Studio":
             raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], repair_prompt)
