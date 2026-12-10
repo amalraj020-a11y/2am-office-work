@@ -25,7 +25,7 @@ CATEGORIES = [
 ]
 LANGUAGES = ["python", "java", "cpp", "javascript", "sql"]
 DIFFICULTIES = ["easy", "medium", "hard"]
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.7-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
 DEEPSEEK_MODEL = os.getenv("DEEPSEEK_MODEL", "deepseek-flash")
 MAX_BODY_BYTES = 2_000_000
