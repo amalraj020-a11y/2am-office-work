@@ -4,7 +4,7 @@
 
 Add the following repository Actions secrets. Gemini and Groq are required; DeepSeek is optional and runs only on grant credits with no topped-up balance:
 
-- `GEMINI` (or `GEMINI_API_KEY`) from Google AI Studio. The workflow uses `gemini-3.7-flash` for challenge and solution generation.
+- `GEMINI` (or `GEMINI_API_KEY`) from Google AI Studio. The workflow uses `gemini-3.8-flash` for challenge and solution generation.
 - `GROQ` (or `GROQ_API_KEY`) from Groq. The workflow uses `openai/gpt-oss-20b` for independent review and a second implementation.
 
 `DEEPSEEK` (or `DEEPSEEK_API_KEY`) from DeepSeek. Its model API is usage-priced. The workflow first checks the balance and calls it only when grant balance is positive and topped-up balance is zero; otherwise it skips DeepSeek to protect the ₹0 budget.
