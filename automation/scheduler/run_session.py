@@ -172,6 +172,24 @@ def deepseek_has_free_grant(api_key: str) -> bool:
         return False
 
 
+def deepseek_generate(api_key: str, prompt: str) -> tuple[str, dict]:
+    result = _post_json("https://api.deepseek.com/chat/completions", {
+        "model": DEEPSEEK_MODEL,
+        "messages": [
+            {"role": "system", "content": "Create an original programming problem and solution in the requested JSON schema. Return JSON only."},
+            {"role": "user", "content": prompt},
+        ],
+        "response_format": {"type": "json_object"},
+        "temperature": 0.2,
+        "max_tokens": 8192,
+    }, {"Authorization": f"Bearer {api_key}"})
+    try:
+        text = result["choices"][0]["message"]["content"]
+    except (KeyError, IndexError, TypeError):
+        raise ProviderError("DeepSeek returned no generated content") from None
+    return text, result.get("usage", {})
+
+
 def deepseek_review(api_key: str, prompt: str) -> tuple[str, dict]:
     result = _post_json("https://api.deepseek.com/chat/completions", {
         "model": DEEPSEEK_MODEL,
@@ -289,7 +307,17 @@ def main(argv: list[str] | None = None) -> int:
     prior = _prior_problems()
     args.workdir.mkdir(parents=True, exist_ok=True)
     prompt = _generation_prompt(track, prior, session_id)
-    raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt)
+    deepseek_key = os.getenv("DEEPSEEK_API_KEY")
+    generated_with_deepseek = False
+    try:
+        raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt)
+        generator_provider = {"name": "Google AI Studio", "model": GEMINI_MODEL, "usage": generation_usage}
+    except ProviderError:
+        if not deepseek_key or not deepseek_has_free_grant(deepseek_key):
+            raise
+        raw, generation_usage = deepseek_generate(deepseek_key, prompt)
+        generated_with_deepseek = True
+        generator_provider = {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "usage": generation_usage}
     generated = parse_json_object(raw)
     _validate_generated(generated, track)
     if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
@@ -306,8 +334,9 @@ def main(argv: list[str] | None = None) -> int:
         raise ValueError("Reviewer did not provide an independent solution for cross-checking")
 
     deepseek_review_record = {"status": "skipped", "reason": "DeepSeek key not configured"}
-    deepseek_key = os.getenv("DEEPSEEK_API_KEY")
-    if deepseek_key:
+    if generated_with_deepseek:
+        deepseek_review_record = {"status": "skipped", "reason": "DeepSeek generated the candidate; Groq supplied the independent review"}
+    elif deepseek_key:
         if deepseek_has_free_grant(deepseek_key):
             deep_raw, deep_usage = deepseek_review(deepseek_key, review_prompt)
             deep_review = parse_json_object(deep_raw)
@@ -342,7 +371,7 @@ def main(argv: list[str] | None = None) -> int:
             "additional_review": deepseek_review_record,
         },
         "providers": {
-            "generator": {"name": "Google AI Studio", "model": GEMINI_MODEL, "usage": generation_usage},
+            "generator": generator_provider,
             "reviewer": {"name": "Groq", "model": GROQ_MODEL, "usage": review_usage},
             "additional_reviewer": {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "status": deepseek_review_record["status"], "usage": deepseek_review_record.get("usage", {})},
         },
