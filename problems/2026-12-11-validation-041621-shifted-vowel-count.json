@@ -1,0 +1,13 @@
+{
+  "slug": "2026-12-11-validation-041621-shifted-vowel-count",
+  "title": "Shifted Vowel Count",
+  "source": "Original Hackarang AI practice problem",
+  "category": "arrays and strings",
+  "difficulty": "easy",
+  "language": "python",
+  "statement": "Given a lowercase string s of length n and an integer array a of length n, shift each character s[i] forward by a[i] positions in the alphabet, wrapping from 'z' to 'a' and handling negative shifts by moving backward. Count how many characters in the resulting string are vowels (a, e, i, o, u) and print that count.",
+  "input_format": "First line: integer n. Second line: string s of length n containing lowercase English letters. Third line: n integers separated by spaces.",
+  "output_format": "Single integer: the number of vowels after shifting.",
+  "constraints": "1 <= n <= 100000; s has length n and consists of lowercase English letters; -1000000000 <= a[i] <= 1000000000",
+  "completed_at": "2026-12-11T04:16:21.659813+05:30"
+}

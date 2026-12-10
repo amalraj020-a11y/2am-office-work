@@ -1,0 +1,22 @@
+[
+  {
+    "name": "basic_no_shift",
+    "input": "5\nabcde\n0 0 0 0 0\n",
+    "expected": "2\n"
+  },
+  {
+    "name": "forward_wrap",
+    "input": "5\nxyzab\n1 2 3 4 5\n",
+    "expected": "2\n"
+  },
+  {
+    "name": "negative_shift",
+    "input": "6\nbcdfgh\n-1 -2 -3 -4 -5 -6\n",
+    "expected": "3\n"
+  },
+  {
+    "name": "large_multiples_of_26",
+    "input": "4\nzzzz\n27 52 -27 -52\n",
+    "expected": "1\n"
+  }
+]
