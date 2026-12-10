@@ -6,11 +6,11 @@ Hackarang AI practices one original programming challenge at 02:00 and 14:00 Asi
 
 ## Setup
 
-1. Add repository Actions secrets `GEMINI_API_KEY` and `GROQ_API_KEY` as described in [API setup](docs/api-setup.md).
+1. Add repository Actions secrets `GEMINI` and `GROQ` (or their `_API_KEY` aliases) as described in [API setup](docs/api-setup.md). `DEEPSEEK` is used only when its account balance is grant-only, so it cannot spend topped-up funds.
 2. Use **Actions → Hackarang daily practice → Run workflow** to try a session, or wait for the next scheduled run.
 3. Check run summaries and verified outputs in `solutions/`, `daily-reports/`, and [the dashboard](dashboard/index.html).
 
-The first scheduled run can be delayed by GitHub. Each provider has its own free quota; no paid fallback is configured. A run skips generation if either key is missing or a provider refuses a request. See [current status](docs/status.md).
+Docker runs on GitHub's hosted Ubuntu runner; you do not need to install it locally. The first scheduled run can be delayed by GitHub. Each provider has its own free quota; no paid fallback is configured. A run skips generation if either key is missing or a provider refuses a request. See [current status](docs/status.md).
 
 ## HackerRank
 
