@@ -103,7 +103,7 @@ def parse_json_object(text: str) -> dict:
                 index += 1
                 continue
             if in_string and char in "\r\n\t":
-                repaired_parts.append({"\\r": r"\r", "\\n": r"\n", "\\t": r"\t"}[char])
+                repaired_parts.append({"\r": r"\r", "\n": r"\n", "\t": r"\t"}[char])
                 index += 1
                 continue
             repaired_parts.append(char)
