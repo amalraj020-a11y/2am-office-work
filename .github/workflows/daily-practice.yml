@@ -1,6 +1,13 @@
 name: Hackarang daily practice
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-practice.yml'
+      - 'automation/scheduler/**'
+      - 'automation/execution/**'
+      - 'automation/github-sync/**'
   schedule:
     - cron: '30 20 * * *' # 02:00 Asia/Kolkata
     - cron: '30 8 * * *'  # 14:00 Asia/Kolkata
@@ -41,7 +48,7 @@ jobs:
           if [[ "$EVENT_NAME" == "schedule" ]]; then
             if [[ "$SCHEDULE" == '30 20 * * *' ]]; then SESSION=morning; else SESSION=afternoon; fi
           else
-            SESSION="$REQUESTED_SESSION"
+            SESSION="${REQUESTED_SESSION:-morning}"
           fi
           echo "session=$SESSION" >> "$GITHUB_OUTPUT"
       - id: generate
