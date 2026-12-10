@@ -15,7 +15,7 @@ In GitHub, open **Settings → Secrets and variables → Actions → New reposit
 
 The public repository's standard hosted Actions runner is scheduled for `30 20 * * *` UTC (02:00 Asia/Kolkata) and `30 8 * * *` UTC (14:00 Asia/Kolkata). The runner is independent of the local computer. Scheduled starts can be delayed by GitHub load. Use **Actions → Hackarang daily practice → Run workflow** to start a manual morning/afternoon run after adding the secrets.
 
-Generation/review and execution/publication run in separate jobs. The GitHub-hosted Ubuntu runner provides Docker, so you do not need Docker installed on your PC. The two generated implementations are tested in Docker with networking disabled, a read-only source mount, memory/PID limits, and an 8-second process timeout. Only a reviewed bundle whose candidate and independent implementation both pass every test is committed.
+Generation/review and execution/publication run in separate jobs. The GitHub-hosted Ubuntu runner provides Docker, so you do not need Docker installed on your PC. The two generated implementations are tested in Docker with networking disabled, a read-only source mount, memory/PID limits, and a 20-second process timeout. Only a reviewed bundle whose candidate and independent implementation both pass every test is committed.
 
 ## HackerRank
 

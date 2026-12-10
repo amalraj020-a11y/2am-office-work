@@ -103,7 +103,7 @@ def run_case(language: str, source: str, test: dict) -> str:
         (root / filename).write_text(source, encoding="utf-8")
         os.chmod(root / filename, 0o644)
         create = [
-            "docker", "create", "--network=none", "--read-only", "--pids-limit=32",
+            "docker", "create", "--interactive", "--network=none", "--read-only", "--pids-limit=32",
             "--memory=256m", "--cpus=1", "--cap-drop=ALL", "--security-opt=no-new-privileges",
             "--user=65534:65534", "--tmpfs", "/tmp:rw,nosuid,nodev,size=16m",
             "--mount", f"type=bind,src={root},dst=/code,readonly",
