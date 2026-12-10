@@ -2,20 +2,24 @@
 
 ## Project
 
-Hackarang AI practices one original programming challenge at 02:00 and 14:00 Asia/Kolkata, gets an independent AI review, verifies both implementations in an isolated test sandbox, records evidence, and synchronizes only verified work to GitHub. The GitHub Actions workflow is configured in `.github/workflows/daily-practice.yml`.
+Hackarang AI is configured for daily practice sessions at 02:00 and 14:00 Asia/Kolkata. It creates an original challenge, requests an AI review and a second implementation, tests both in an isolated Docker sandbox, and commits only verified work.
 
 ## Setup
 
-1. Add repository Actions secrets `GEMINI` and `GROQ` (or their `_API_KEY` aliases) as described in [API setup](docs/api-setup.md). `DEEPSEEK` is used only when its account balance is grant-only, so it cannot spend topped-up funds.
-2. Use **Actions → Hackarang daily practice → Run workflow** to try a session, or wait for the next scheduled run.
-3. Check run summaries and verified outputs in `solutions/`, `daily-reports/`, and [the dashboard](dashboard/index.html).
+The repository is now named [2am-office-work](https://github.com/amalraj020-a11y/2am-office-work). The earlier Hackerrang-ai URL redirects to it.
 
-Docker runs on GitHub's hosted Ubuntu runner; you do not need to install it locally. The first scheduled run can be delayed by GitHub. Each provider has its own free quota; no paid fallback is configured. A run skips generation if either key is missing or a provider refuses a request. See [current status](docs/status.md).
+- Required GitHub Actions secrets: `GEMINI` and `GROQ`. The workflow also accepts their `GEMINI_API_KEY` and `GROQ_API_KEY` aliases.
+- Optional `DEEPSEEK`/`DEEPSEEK_API_KEY`: used only when the balance check finds free grant credit and zero topped-up balance.
+- Manual runs: **Actions → Hackarang daily practice → Run workflow**.
+- Docker runs on GitHub's hosted Ubuntu runner; it does not need to be installed on your PC.
+- Google and Groq are tried within their available quotas. Provider outages and 429 limits can block a session. There is no paid fallback.
+
+See [API setup](docs/api-setup.md) and [current status](docs/status.md).
 
 ## HackerRank
 
-Solutions are original local practice work. This system does not log in, submit, or claim a HackerRank streak. Activity and streak status are recorded only when manually checked or publicly verifiable; the profile reference is in `config/accounts.yaml`.
+The workflow creates original local challenges. It does not log in or submit to HackerRank, and local practice does not count toward a HackerRank streak. Activity is recorded only when manually checked or publicly verifiable.
 
 ## Commit identity
 
-Automation commits as `Raj-max-pixal` using a GitHub no-reply address. No account password or API key is stored in this repository.
+Automation commits as `Raj-max-pixal`. No account password or API key is stored in this repository.
