@@ -15,6 +15,11 @@ import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+try:
+    from .offline_fallback import build_offline_challenge
+except ImportError:
+    from offline_fallback import build_offline_challenge
+
 ROOT = Path(__file__).resolve().parents[2]
 TZ = ZoneInfo("Asia/Kolkata")
 CATEGORIES = [
@@ -375,39 +380,87 @@ def main(argv: list[str] | None = None) -> int:
     generation_seed = f"{session_id}-run-{os.getenv('GITHUB_RUN_ID', 'local')}"
     prompt = _generation_prompt(track, prior, generation_seed)
     deepseek_key = os.getenv("DEEPSEEK_API_KEY")
-    generated_with_deepseek = False
-    generated_with_groq = False
+    offline_fallback_used = False
     try:
-        raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt)
-        generator_provider = {"name": "Google AI Studio", "model": GEMINI_MODEL, "usage": generation_usage}
-    except ProviderError:
+        generated_with_deepseek = False
+        generated_with_groq = False
         try:
-            raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt, model=GEMINI_FALLBACK_MODEL)
-            generator_provider = {"name": "Google AI Studio", "model": GEMINI_FALLBACK_MODEL, "usage": generation_usage}
+            raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt)
+            generator_provider = {"name": "Google AI Studio", "model": GEMINI_MODEL, "usage": generation_usage}
         except ProviderError:
-            if deepseek_key and deepseek_has_free_grant(deepseek_key):
-                raw, generation_usage = deepseek_generate(deepseek_key, prompt)
-                generated_with_deepseek = True
-                generator_provider = {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "usage": generation_usage}
-            else:
-                raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], prompt)
-                generated_with_groq = True
-                generator_provider = {"name": "Groq", "model": GROQ_MODEL, "usage": generation_usage}
-    generated = None
-    for attempt in range(3):
-        try:
-            generated = parse_json_object(raw)
-            _validate_generated(generated, track)
-            break
-        except ValueError as error:
-            if attempt == 2:
-                raise ValueError(f"Generated challenge remained invalid after format repairs: {error}") from None
+            try:
+                raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt, model=GEMINI_FALLBACK_MODEL)
+                generator_provider = {"name": "Google AI Studio", "model": GEMINI_FALLBACK_MODEL, "usage": generation_usage}
+            except ProviderError:
+                if deepseek_key and deepseek_has_free_grant(deepseek_key):
+                    raw, generation_usage = deepseek_generate(deepseek_key, prompt)
+                    generated_with_deepseek = True
+                    generator_provider = {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "usage": generation_usage}
+                else:
+                    raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], prompt)
+                    generated_with_groq = True
+                    generator_provider = {"name": "Groq", "model": GROQ_MODEL, "usage": generation_usage}
+        generated = None
+        for attempt in range(3):
+            try:
+                generated = parse_json_object(raw)
+                _validate_generated(generated, track)
+                break
+            except ValueError as error:
+                if attempt == 2:
+                    raise ValueError(f"Generated challenge remained invalid after format repairs: {error}") from None
+                repair_prompt = (
+                    prompt
+                    + "\nThe previous JSON failed validation: " + str(error)
+                    + "\nCorrect and return the full JSON object, preserving the problem semantics and solution. "
+                    + "All required fields must be present and nonempty; use the exact requested category, language, and difficulty. "
+                    + "Previous response:\n" + raw[:24000]
+                )
+                if generator_provider["name"] == "Google AI Studio":
+                    raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], repair_prompt)
+                elif generator_provider["name"] == "DeepSeek":
+                    raw, generation_usage = deepseek_generate(deepseek_key, repair_prompt)
+                else:
+                    raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], repair_prompt)
+        if generated is None:
+            raise ValueError("Model did not produce a valid challenge")
+        if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
+            raise ValueError("Generated problem duplicates a recent challenge; publication refused")
+    
+        review = None
+        review_usage = {}
+        for review_attempt in range(2):
+            review_prompt = _review_prompt(generated)
+            review_raw, review_usage, review_provider = independent_review(os.environ["GROQ_API_KEY"], os.environ["GEMINI_API_KEY"], review_prompt)
+            for parse_attempt in range(2):
+                try:
+                    review = parse_json_object(review_raw)
+                    break
+                except ValueError as error:
+                    if parse_attempt == 1:
+                        raise ValueError(f"Groq review returned invalid JSON after one repair: {error}") from None
+                    review_repair_prompt = (
+                        review_prompt
+                        + "\\nYour previous response was not valid JSON: " + str(error)
+                        + "\\nReturn the same review as exactly one valid JSON object using the required fields. "
+                        + "Do not change the review verdict or analysis; correct only the JSON formatting."
+                        + "\\nPrevious response:\\n" + review_raw[:12000]
+                    )
+                    review_raw, review_usage, review_provider = independent_review(os.environ["GROQ_API_KEY"], os.environ["GEMINI_API_KEY"], review_repair_prompt)
+            if review.get("verdict") == "approve":
+                break
+            issues = review.get("issues", [])
+            if review_attempt == 1:
+                raise ValueError("Independent model rejected or could not verify the repaired solution: " + json.dumps(issues)[:1000])
+    
             repair_prompt = (
                 prompt
-                + "\nThe previous JSON failed validation: " + str(error)
-                + "\nCorrect and return the full JSON object, preserving the problem semantics and solution. "
-                + "All required fields must be present and nonempty; use the exact requested category, language, and difficulty. "
-                + "Previous response:\n" + raw[:24000]
+                + "\nAn independent reviewer rejected the previous candidate for these specific reasons: "
+                + json.dumps(issues, ensure_ascii=False)
+                + "\nRepair the problem statement, tests, and solution to address every issue. "
+                + "Reconsider the algorithm from first principles; do not defend or preserve a flawed approach. "
+                + "Return a complete replacement JSON object in the required schema."
+                + "\nPrevious candidate:\n" + json.dumps(generated, ensure_ascii=False)[:24000]
             )
             if generator_provider["name"] == "Google AI Studio":
                 raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], repair_prompt)
@@ -415,63 +468,35 @@ def main(argv: list[str] | None = None) -> int:
                 raw, generation_usage = deepseek_generate(deepseek_key, repair_prompt)
             else:
                 raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], repair_prompt)
-    if generated is None:
-        raise ValueError("Model did not produce a valid challenge")
-    if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
-        raise ValueError("Generated problem duplicates a recent challenge; publication refused")
-
-    review = None
-    review_usage = {}
-    for review_attempt in range(2):
-        review_prompt = _review_prompt(generated)
-        review_raw, review_usage, review_provider = independent_review(os.environ["GROQ_API_KEY"], os.environ["GEMINI_API_KEY"], review_prompt)
-        for parse_attempt in range(2):
-            try:
-                review = parse_json_object(review_raw)
-                break
-            except ValueError as error:
-                if parse_attempt == 1:
-                    raise ValueError(f"Groq review returned invalid JSON after one repair: {error}") from None
-                review_repair_prompt = (
-                    review_prompt
-                    + "\\nYour previous response was not valid JSON: " + str(error)
-                    + "\\nReturn the same review as exactly one valid JSON object using the required fields. "
-                    + "Do not change the review verdict or analysis; correct only the JSON formatting."
-                    + "\\nPrevious response:\\n" + review_raw[:12000]
-                )
-                review_raw, review_usage, review_provider = independent_review(os.environ["GROQ_API_KEY"], os.environ["GEMINI_API_KEY"], review_repair_prompt)
-        if review.get("verdict") == "approve":
-            break
-        issues = review.get("issues", [])
-        if review_attempt == 1:
-            raise ValueError("Independent model rejected or could not verify the repaired solution: " + json.dumps(issues)[:1000])
-
-        repair_prompt = (
-            prompt
-            + "\nAn independent reviewer rejected the previous candidate for these specific reasons: "
-            + json.dumps(issues, ensure_ascii=False)
-            + "\nRepair the problem statement, tests, and solution to address every issue. "
-            + "Reconsider the algorithm from first principles; do not defend or preserve a flawed approach. "
-            + "Return a complete replacement JSON object in the required schema."
-            + "\nPrevious candidate:\n" + json.dumps(generated, ensure_ascii=False)[:24000]
-        )
-        if generator_provider["name"] == "Google AI Studio":
-            raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], repair_prompt)
-        elif generator_provider["name"] == "DeepSeek":
-            raw, generation_usage = deepseek_generate(deepseek_key, repair_prompt)
-        else:
-            raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], repair_prompt)
-        generated = parse_json_object(raw)
-        _validate_generated(generated, track)
-        if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
-            raise ValueError("Repaired problem duplicates a recent challenge; publication refused")
-
-    independent = review.get("independent_solution_code")
-    if not isinstance(independent, str) or not independent.strip() or len(independent) > 30000:
-        raise ValueError("Reviewer did not provide an independent solution for cross-checking")
+            generated = parse_json_object(raw)
+            _validate_generated(generated, track)
+            if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
+                raise ValueError("Repaired problem duplicates a recent challenge; publication refused")
+    
+        independent = review.get("independent_solution_code")
+        if not isinstance(independent, str) or not independent.strip() or len(independent) > 30000:
+            raise ValueError("Reviewer did not provide an independent solution for cross-checking")
+    except (ProviderError, ValueError) as model_error:
+        fallback = build_offline_challenge(session_id, track)
+        generated = fallback["generated"]
+        _validate_generated(generated, ("mathematics and number theory", track[1], "easy"))
+        review = fallback["review"]
+        review_usage = {}
+        review_provider = {"name": "Local reference verifier", "model": "offline-v1"}
+        generator_provider = {
+            "name": "Offline curated challenge",
+            "model": "hackarang-v1",
+            "reason": f"{type(model_error).__name__}: {str(model_error)[:400]}",
+        }
+        generated_with_deepseek = False
+        generated_with_groq = False
+        independent = review["independent_solution_code"]
+        offline_fallback_used = True
 
     deepseek_review_record = {"status": "skipped", "reason": "DeepSeek key not configured"}
-    if generated_with_deepseek:
+    if offline_fallback_used:
+        deepseek_review_record = {"status": "skipped", "reason": "Offline curated fallback used; no AI review was claimed"}
+    elif generated_with_deepseek:
         deepseek_review_record = {"status": "skipped", "reason": f"DeepSeek generated the candidate; {review_provider['name']} supplied the independent review"}
     elif deepseek_key:
         if deepseek_has_free_grant(deepseek_key):
@@ -505,6 +530,7 @@ def main(argv: list[str] | None = None) -> int:
             "edge_cases_checked": review.get("edge_cases_checked", []),
             "independent_approach": review.get("independent_approach", ""),
             "independent_solution_code": independent,
+            "review_note": review.get("review_note", ""),
             "additional_review": deepseek_review_record,
         },
         "providers": {
@@ -516,7 +542,7 @@ def main(argv: list[str] | None = None) -> int:
     bundle_path = args.workdir / "bundle.json"
     bundle_path.write_text(json.dumps(bundle, ensure_ascii=False, indent=2), encoding="utf-8")
     _github_output(True, session_id)
-    _summary(f"## Hackarang generation complete\n\n- Session: `{session_id}`\n- Challenge: {generated['problem']['title']}\n- Track: {track[0]} / {track[1]} / {track[2]}\n- Independent review: **approved by {review_provider['name']}**\n- DeepSeek review: **{deepseek_review_record['status']}**\n- Local isolated execution and publication are pending.")
+    _summary(f"## Hackarang generation complete\n\n- Session: `{session_id}`\n- Challenge: {generated['problem']['title']}\n- Mode: **{'offline fallback' if offline_fallback_used else 'AI-assisted'}**\n- Track: {generated['problem']['category']} / {generated['problem']['language']} / {generated['problem']['difficulty']}\n- Independent review: **approved by {review_provider['name']}**\n- DeepSeek review: **{deepseek_review_record['status']}**\n- Local isolated execution and publication are pending.")
     return 0
 
 
