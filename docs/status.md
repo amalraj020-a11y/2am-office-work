@@ -11,16 +11,15 @@
 
 ## Recent workflow evidence
 
-- Run [48626339489](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48626339489): the reviewer correctly rejected an incorrect tree-path algorithm; nothing was published.
-- Run [48631210605](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48631210605): reviewer feedback repair passed independent review. Docker then stopped the generated Java candidate at the 20-second timeout; nothing was published.
-- Run [48631813092](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48631813092): model output was malformed JSON; nothing was published.
-- Run [48632223056](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48632223056): Groq returned HTTP 429, so the session stopped before verification. No solution was published.
-
+- Run [48640162409](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48640162409) completed successfully: the generator used the offline fallback because free AI providers were unavailable, Docker verified both Java implementations against all test cases, and the publish job succeeded.
+- Published challenge: **Count multiples of 376** (Java, easy), session `2026-12-11-morning`.
+- GitHub commit [7f718e0](https://github.com/amalraj020-a11y/2am-office-work/commit/7f718e0b85dfcaeb4ba232d0c9c4733812f052c9) contains the problem, candidate and independent solutions, tests, AI/review record, daily report, and dashboard update. Commit author: `Raj-max-pixal`.
+- Root cause fixed: Docker containers were created without interactive stdin, so test input never reached the programs. The verifier now creates containers with stdin enabled.
+- Publishing initially omitted the verified bundle from its artifact; the workflow now uploads and downloads both the verification report and selected bundle.
+- Earlier runs correctly rejected incorrect or timed-out AI-generated solutions. They were not published.
 ## Current limitations
 
-- Docker verification passed for the offline fallback in run [48639732167](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48639732167), including all test cases. Publishing then exposed an artifact packaging omission; a fix is pending a rerun.
-- If both free AI providers fail or quota is exhausted, the workflow creates a labeled offline challenge. It is still published only after Docker verifies both implementations.
+- When the free AI providers are rate-limited, the workflow can complete with a clearly labeled offline challenge; that path uses a local reference verifier rather than claiming an AI review.
 - DeepSeek calls remain disabled unless the balance check confirms grant credits and zero topped-up balance.
 - HackerRank account submissions and streaks are not automated or verified. Local practice does not count toward a HackerRank streak.
 - No paid API or cloud service was enabled.
-- The verifier now creates containers with interactive stdin enabled; without this, candidate programs received empty input.
