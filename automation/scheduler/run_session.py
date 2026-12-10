@@ -371,14 +371,14 @@ def main(argv: list[str] | None = None) -> int:
             generated_with_groq = True
             generator_provider = {"name": "Groq", "model": GROQ_MODEL, "usage": generation_usage}
     generated = None
-    for attempt in range(2):
+    for attempt in range(3):
         try:
             generated = parse_json_object(raw)
             _validate_generated(generated, track)
             break
         except ValueError as error:
-            if attempt == 1:
-                raise
+            if attempt == 2:
+                raise ValueError(f"Generated challenge remained invalid after format repairs: {error}") from None
             repair_prompt = (
                 prompt
                 + "\nThe previous JSON failed validation: " + str(error)
@@ -402,7 +402,21 @@ def main(argv: list[str] | None = None) -> int:
     for review_attempt in range(2):
         review_prompt = _review_prompt(generated)
         review_raw, review_usage = groq_review(os.environ["GROQ_API_KEY"], review_prompt)
-        review = parse_json_object(review_raw)
+        for parse_attempt in range(2):
+            try:
+                review = parse_json_object(review_raw)
+                break
+            except ValueError as error:
+                if parse_attempt == 1:
+                    raise ValueError(f"Groq review returned invalid JSON after one repair: {error}") from None
+                review_repair_prompt = (
+                    review_prompt
+                    + "\\nYour previous response was not valid JSON: " + str(error)
+                    + "\\nReturn the same review as exactly one valid JSON object using the required fields. "
+                    + "Do not change the review verdict or analysis; correct only the JSON formatting."
+                    + "\\nPrevious response:\\n" + review_raw[:12000]
+                )
+                review_raw, review_usage = groq_review(os.environ["GROQ_API_KEY"], review_repair_prompt)
         if review.get("verdict") == "approve":
             break
         issues = review.get("issues", [])
