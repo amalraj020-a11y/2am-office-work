@@ -397,12 +397,38 @@ def main(argv: list[str] | None = None) -> int:
     if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
         raise ValueError("Generated problem duplicates a recent challenge; publication refused")
 
-    review_prompt = _review_prompt(generated)
-    review_raw, review_usage = groq_review(os.environ["GROQ_API_KEY"], review_prompt)
-    review = parse_json_object(review_raw)
-    if review.get("verdict") != "approve":
+    review = None
+    review_usage = {}
+    for review_attempt in range(2):
+        review_prompt = _review_prompt(generated)
+        review_raw, review_usage = groq_review(os.environ["GROQ_API_KEY"], review_prompt)
+        review = parse_json_object(review_raw)
+        if review.get("verdict") == "approve":
+            break
         issues = review.get("issues", [])
-        raise ValueError("Independent model rejected or could not verify the solution: " + json.dumps(issues)[:1000])
+        if review_attempt == 1:
+            raise ValueError("Independent model rejected or could not verify the repaired solution: " + json.dumps(issues)[:1000])
+
+        repair_prompt = (
+            prompt
+            + "\\nAn independent reviewer rejected the previous candidate for these specific reasons: "
+            + json.dumps(issues, ensure_ascii=False)
+            + "\\nRepair the problem statement, tests, and solution to address every issue. "
+            + "Reconsider the algorithm from first principles; do not defend or preserve a flawed approach. "
+            + "Return a complete replacement JSON object in the required schema."
+            + "\\nPrevious candidate:\\n" + json.dumps(generated, ensure_ascii=False)[:24000]
+        )
+        if generator_provider["name"] == "Google AI Studio":
+            raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], repair_prompt)
+        elif generator_provider["name"] == "DeepSeek":
+            raw, generation_usage = deepseek_generate(deepseek_key, repair_prompt)
+        else:
+            raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], repair_prompt)
+        generated = parse_json_object(raw)
+        _validate_generated(generated, track)
+        if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
+            raise ValueError("Repaired problem duplicates a recent challenge; publication refused")
+
     independent = review.get("independent_solution_code")
     if not isinstance(independent, str) or not independent.strip() or len(independent) > 30000:
         raise ValueError("Reviewer did not provide an independent solution for cross-checking")
