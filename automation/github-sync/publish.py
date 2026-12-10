@@ -109,7 +109,7 @@ def publish(bundle_path: Path, verification_path: Path, root: Path) -> list[str]
         "tests_passed": verification["candidate_passed"],
         "independent_solution_tests_passed": verification["independent_passed"],
         "complexity": {"time": bundle["solution"]["time_complexity"], "space": bundle["solution"]["space_complexity"]},
-        "models": [bundle["providers"]["generator"]["model"], bundle["providers"]["reviewer"]["model"]],
+        "models": [bundle["providers"]["generator"]["model"], bundle["providers"]["reviewer"]["model"]] + ([bundle["providers"]["additional_reviewer"]["model"]] if bundle["providers"].get("additional_reviewer", {}).get("status") == "approved" else []),
         "provider_usage": bundle["providers"],
         "github_commit_identity": "Raj-max-pixal",
         "hacker_rank_submission": "not submitted; local practice only",
