@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-10T20:28:28.349753+00:00",
-  "attempted": 1,
-  "verified": 1,
+  "updated_at": "2026-12-10T20:59:52.362328+00:00",
+  "attempted": 2,
+  "verified": 2,
   "failed_executions": null,
   "failed_executions_note": "Unpublished failed sessions remain in GitHub Actions run logs; they are not counted as solutions.",
   "by_language": {
-    "java": 1
+    "java": 2
   },
   "by_difficulty": {
-    "easy": 1
+    "easy": 2
   },
-  "daily_sessions": 1,
+  "daily_sessions": 2,
   "ai_models": [
     "hackarang-v1",
     "offline-v1"
@@ -88,6 +88,47 @@
           "name": "Offline curated challenge",
           "model": "hackarang-v1",
           "reason": "ProviderError: Provider quota/rate limit reached (HTTP 429); no paid fallback used"
+        },
+        "reviewer": {
+          "name": "Local reference verifier",
+          "model": "offline-v1",
+          "usage": {}
+        },
+        "additional_reviewer": {
+          "name": "DeepSeek",
+          "model": "deepseek-flash",
+          "status": "skipped",
+          "usage": {}
+        }
+      },
+      "github_commit_identity": "Raj-max-pixal",
+      "hacker_rank_submission": "not submitted; local practice only"
+    },
+    {
+      "session_id": "2026-12-11-afternoon",
+      "session": "afternoon",
+      "completed_at": "2026-12-11T02:28:17.801972+05:30",
+      "problem_slug": "2026-12-11-afternoon-count-multiples-of-377",
+      "title": "Count multiples of 377",
+      "category": "mathematics and number theory",
+      "difficulty": "easy",
+      "language": "java",
+      "verified": true,
+      "tests_passed": 4,
+      "independent_solution_tests_passed": 4,
+      "complexity": {
+        "time": "O(n)",
+        "space": "O(1) auxiliary space"
+      },
+      "models": [
+        "hackarang-v1",
+        "offline-v1"
+      ],
+      "provider_usage": {
+        "generator": {
+          "name": "Offline curated challenge",
+          "model": "hackarang-v1",
+          "reason": "ValueError: Independent model rejected or could not verify the repaired solution: [\"Test case 3 expected output is inconsistent with the problem statement: for a 1\\u00d74 grid with values 10, -5, 20, -10, the alternating sum is 10 - (-5) + 20 - (-10) = 45, not 25. The provided expected output appears to be incorrect.\"]"
         },
         "reviewer": {
           "name": "Local reference verifier",

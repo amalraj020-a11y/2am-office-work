@@ -1,0 +1,13 @@
+{
+  "slug": "2026-12-11-afternoon-count-multiples-of-377",
+  "title": "Count multiples of 377",
+  "source": "Original Hackarang AI practice problem",
+  "category": "mathematics and number theory",
+  "difficulty": "easy",
+  "language": "java",
+  "statement": "Given an integer array, count values divisible by the fixed positive divisor 377. Zero and negative values are included when they are divisible by the divisor.",
+  "input_format": "For programming languages: the first integer is n, followed by n integers.",
+  "output_format": "Print one integer: the number of divisible values.",
+  "constraints": "0 <= n <= 100000; -1000000000 <= each value <= 1000000000.",
+  "completed_at": "2026-12-11T02:28:17.801972+05:30"
+}

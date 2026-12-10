@@ -1,0 +1,22 @@
+[
+  {
+    "name": "zero-and-signs",
+    "input": "5 0 377 -377 378 754\n",
+    "expected": "4"
+  },
+  {
+    "name": "empty-array",
+    "input": "0\n",
+    "expected": "0"
+  },
+  {
+    "name": "negative-values",
+    "input": "4 -378 -754 -1 1\n",
+    "expected": "1"
+  },
+  {
+    "name": "near-multiples",
+    "input": "5 376 377 753 754 1130\n",
+    "expected": "2"
+  }
+]
