@@ -145,7 +145,6 @@ def groq_generate(api_key: str, prompt: str) -> tuple[str, dict]:
             {"role": "system", "content": "Generate an original programming problem and solution in the required JSON schema. Return JSON only."},
             {"role": "user", "content": prompt},
         ],
-        "response_format": {"type": "json_object"},
         "temperature": 0.2,
         "max_tokens": 8192,
     }, {"Authorization": f"Bearer {api_key}"})
