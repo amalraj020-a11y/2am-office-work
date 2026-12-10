@@ -68,6 +68,13 @@ jobs:
           path: .hackarang-work/bundle.json
           retention-days: 3
           if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: steps.generate.outputs.ready == 'true'
+        with:
+          name: fallback-bundle
+          path: .hackarang-work/fallback-bundle.json
+          retention-days: 3
+          if-no-files-found: error
 
   verify:
     needs: generate
@@ -82,9 +89,23 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: session-bundle
-          path: incoming
-      - name: Run both implementations in isolated containers
-        run: python automation/execution/verify_session.py --bundle incoming/bundle.json --output verification/verification.json
+          path: incoming/primary
+      - uses: actions/download-artifact@v4
+        with:
+          name: fallback-bundle
+          path: incoming/fallback
+      - name: Verify AI candidate, then offline fallback if needed
+        shell: bash
+        run: |
+          mkdir -p verification
+          if python automation/execution/verify_session.py --bundle incoming/primary/bundle.json --output verification/verification.json; then
+            cp incoming/primary/bundle.json verification/bundle.json
+          else
+            echo "## AI candidate failed verification; checking the curated offline fallback" >> "$GITHUB_STEP_SUMMARY"
+            python automation/execution/verify_session.py --bundle incoming/fallback/fallback-bundle.json --output verification/verification.json
+            cp incoming/fallback/fallback-bundle.json verification/bundle.json
+            echo "The offline fallback passed; the verified fallback bundle will be published." >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: verified-result
@@ -106,14 +127,10 @@ jobs:
           token: ${{ github.token }}
       - uses: actions/download-artifact@v4
         with:
-          name: session-bundle
-          path: incoming/bundle
-      - uses: actions/download-artifact@v4
-        with:
           name: verified-result
           path: incoming/verification
       - name: Publish verified artifacts
-        run: python automation/github-sync/publish.py --bundle incoming/bundle/bundle.json --verification incoming/verification/verification.json --repo .
+        run: python automation/github-sync/publish.py --bundle incoming/verification/bundle.json --verification incoming/verification/verification.json --repo .
       - name: Commit and sync verified work as Raj-max-pixal
         shell: bash
         run: |
