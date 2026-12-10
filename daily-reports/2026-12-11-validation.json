@@ -1,0 +1,63 @@
+{
+  "session_id": "2026-12-11-validation",
+  "session": "validation",
+  "completed_at": "2026-12-11T03:56:09.625464+05:30",
+  "problem_slug": "2026-12-11-validation-subsegment-xor-product-maximize",
+  "title": "Subsegment XOR Product Maximize",
+  "category": "problem solving challenges",
+  "difficulty": "hard",
+  "language": "java",
+  "verified": true,
+  "tests_passed": 4,
+  "independent_solution_tests_passed": 4,
+  "complexity": {
+    "time": "O((N + Q \\log^2 N) \\cdot \\log(\\max A))",
+    "space": "O(N \\log N \\cdot \\log(\\max A))"
+  },
+  "models": [
+    "gemini-3.5-flash-lite",
+    "openai/gpt-oss-20b"
+  ],
+  "provider_usage": {
+    "generator": {
+      "name": "Google AI Studio",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 523,
+        "candidatesTokenCount": 1808,
+        "totalTokenCount": 2331,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 523
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "reviewer": {
+      "name": "Groq",
+      "model": "openai/gpt-oss-20b",
+      "usage": {
+        "queue_time": 0.114936369,
+        "prompt_tokens": 1889,
+        "prompt_time": 0.101621728,
+        "completion_tokens": 1538,
+        "completion_time": 1.595847427,
+        "total_tokens": 3427,
+        "total_time": 1.6974691549999998,
+        "completion_tokens_details": {
+          "reasoning_tokens": 597
+        }
+      }
+    },
+    "additional_reviewer": {
+      "name": "DeepSeek",
+      "model": "deepseek-flash",
+      "status": "skipped",
+      "usage": {}
+    }
+  },
+  "github_commit_identity": "Raj-max-pixal",
+  "hacker_rank_submission": "not submitted; local practice only"
+}

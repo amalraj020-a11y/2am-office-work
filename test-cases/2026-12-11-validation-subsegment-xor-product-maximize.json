@@ -1,0 +1,22 @@
+[
+  {
+    "name": "basic_test",
+    "input": "5 3\n1 2 3 4 5\n1 3\n2 5\n1 5",
+    "expected": "3\n7\n7"
+  },
+  {
+    "name": "single_element",
+    "input": "1 1\n42\n1 1",
+    "expected": "42"
+  },
+  {
+    "name": "zeros_and_duplicates",
+    "input": "4 2\n0 0 7 7\n1 4\n3 4",
+    "expected": "7\n7"
+  },
+  {
+    "name": "disjoint_ranges",
+    "input": "6 3\n5 3 8 1 2 9\n1 2\n3 4\n5 6",
+    "expected": "6\n9\n11"
+  }
+]

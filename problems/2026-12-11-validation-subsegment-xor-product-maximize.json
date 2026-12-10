@@ -1,0 +1,13 @@
+{
+  "slug": "2026-12-11-validation-subsegment-xor-product-maximize",
+  "title": "Subsegment XOR Product Maximize",
+  "source": "Original Hackarang AI practice problem",
+  "category": "problem solving challenges",
+  "difficulty": "hard",
+  "language": "java",
+  "statement": "You are given an array of $N$ non-negative integers. You need to process $Q$ queries. Each query provides a range $[L, R]$ (1-indexed). For the subsegment from index $L$ to $R$, you can choose any subset of elements and compute their bitwise XOR sum. Find the maximum possible XOR sum you can achieve using a subset of the elements in the subsegment $[L, R]$.",
+  "input_format": "The first line contains two integers $N$ and $Q$ ($1 \\le N, Q \\le 50,000$).\nThe second line contains $N$ space-separated non-negative integers representing the array elements ($0 \\le A[i] \\le 1,000,000$).\nThe next $Q$ lines each contain two integers $L$ and $R$ ($1 \\le L \\le R \\le N$).",
+  "output_format": "For each query, print the maximum XOR sum achievable on a single line.",
+  "constraints": "$1 \\le N, Q \\le 50,000$\n$0 \\le A[i] \\le 1,000,000$\nTime limit: 3.0 seconds.",
+  "completed_at": "2026-12-11T03:56:09.625464+05:30"
+}
