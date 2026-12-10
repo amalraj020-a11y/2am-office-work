@@ -98,7 +98,7 @@ def _post_json(url: str, payload: dict, headers: dict[str, str], retries: int = 
     if len(data) > MAX_BODY_BYTES:
         raise ProviderError("Request exceeds the configured size limit")
     for attempt in range(retries + 1):
-        request = urllib.request.Request(url, data=data, headers={**headers, "Content-Type": "application/json"}, method="POST")
+        request = urllib.request.Request(url, data=data, headers={**headers, "Content-Type": "application/json", "Accept": "application/json", "User-Agent": "Hackarang-AI/1.0"}, method="POST")
         try:
             with urllib.request.urlopen(request, timeout=90) as response:
                 result = json.loads(response.read(MAX_BODY_BYTES + 1).decode("utf-8"))
