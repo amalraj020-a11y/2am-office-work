@@ -1,25 +1,27 @@
-# Status — 2026-12-10 (Asia/Kolkata)
+# Status — 2026-12-11 (Asia/Kolkata)
 
 ## Implemented
 
-- Project exists in the OpenClaw workspace and this GitHub repository.
-- GitHub Actions workflow schedules independent runs at 02:00 and 14:00 IST, with a manual dispatch option and non-canceling concurrency guard.
-- Gemini generates a new original challenge and candidate solution; Groq supplies an independent solution and review.
-- Candidate and independent code run in a separate no-network, resource-limited Docker job. Publishing happens in a third job that does not execute generated code.
-- Verified problem, solutions, tests, AI review, session report, and dashboard data publish with the requested `Raj-max-pixal` identity.
-- Dashboard page, API secret instructions, duplicate checks, and five local unit tests are present.
+- GitHub Actions is active for 02:00 and 14:00 IST, with manual dispatch and a non-canceling concurrency guard.
+- Repository secrets in the screenshots are recognized: `GEMINI`, `GROQ`, and `DEEPSEEK`. The workflow also accepts `*_API_KEY` aliases.
+- Gemini 3.8 Flash is the primary generator. If it is unavailable, Groq generates instead; Groq also supplies an independent solution and review.
+- DeepSeek is optional and is called only when its balance check confirms grant credits and zero topped-up balance, to avoid charges.
+- Generation/review, Docker verification, and publishing run in separate jobs. Only the publish job has write permission and it never runs generated code.
+- Docker works on GitHub's hosted Ubuntu runner; local Docker installation is unnecessary.
 
-## Validated locally
+## Latest workflow evidence
 
-- All five scheduler unit tests pass.
-- Python files pass syntax compilation without writing bytecode.
-- Docker is unavailable on this Windows machine, so the sandbox execution job has not been exercised locally; GitHub's Ubuntu runner must perform that part.
+- GitHub accepted the secret names and began model calls.
+- Gemini returned temporary 503/high-demand responses. Groq fallback successfully generated a challenge and its review.
+- The Java candidate exceeded the sandbox's 20-second limit on its first test. It was not published.
+- A subsequent attempt hit Groq HTTP 429. No solution commit was created.
+- DeepSeek review was skipped because a grant-only balance was not available to the workflow.
+- Therefore the schedule is configured, but a full verified solution has not yet been published. The next scheduled run will try again with a run-specific challenge seed.
 
-## Needs account setup / first run
+## Validation
 
-- Add `GEMINI_API_KEY` and `GROQ_API_KEY` as repository Actions secrets. Until then the scheduled workflow intentionally skips the AI session.
-- Run or wait for the first workflow and confirm the Actions jobs complete. The project is configured but not yet proven operational end-to-end.
-- HackerRank login, submissions, and streak remain manual and unverified; no automatic submission is performed.
-- AWS credentials are unavailable here. Existing AWS schedules have not been inspected or changed. This automation uses GitHub Actions instead.
+- The original five scheduler unit tests passed before the provider fallback changes; those tests have not yet been rerun against the latest revision.
+- GitHub's Docker runner executed the verifier. It stopped on the candidate timeout, as intended.
+- AWS schedules and HackerRank submissions/streaks are not connected or verified. No HackerRank login or submission is automated.
 
-No paid service is enabled. Provider free quotas and GitHub schedule timing are subject to their current limits.
+No paid service was deliberately enabled. Free model quotas are limited and provider outages may skip sessions.
