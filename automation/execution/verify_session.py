@@ -105,7 +105,7 @@ def run_case(language: str, source: str, test: dict) -> str:
             any_class = re.search(r"\bclass\s+([A-Za-z_$][\w$]*)", source)
             class_name = public_class.group(1) if public_class else (any_class.group(1) if any_class else "Main")
             filename = f"{class_name}.java"
-            command = ["sh", "-c", f"mkdir -p /tmp/classes && javac -d /tmp/classes /code/{filename} && java -cp /tmp/classes {class_name}"]
+            command = ["sh", "-c", f"mkdir -p /tmp/classes && (javac -d /tmp/classes /code/{filename} >/tmp/javac.log 2>&1 || {{ cat /tmp/javac.log; exit 1; }}) && java -cp /tmp/classes {class_name}"]
         else:
             filename = f"solution.{suffix}"
         (root / filename).write_text(source, encoding="utf-8")
