@@ -62,7 +62,7 @@ def build_offline_challenge(session_id: str, track: tuple[str, str, str]) -> dic
     for index, (values, answer) in enumerate(zip(cases, expected), start=1):
         tests.append({
             "name": ["zero-and-signs", "empty-array", "negative-values", "near-multiples"][index - 1],
-            "input": str(len(values)) + ("\n" + " ".join(map(str, values)) if values else "") + "\n",
+            "input": str(len(values)) + (" " + " ".join(map(str, values)) if values else "") + "\n",
             "expected": str(answer),
         })
 
