@@ -369,8 +369,30 @@ def main(argv: list[str] | None = None) -> int:
             raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], prompt)
             generated_with_groq = True
             generator_provider = {"name": "Groq", "model": GROQ_MODEL, "usage": generation_usage}
-    generated = parse_json_object(raw)
-    _validate_generated(generated, track)
+    generated = None
+    for attempt in range(2):
+        try:
+            generated = parse_json_object(raw)
+            _validate_generated(generated, track)
+            break
+        except ValueError as error:
+            if attempt == 1:
+                raise
+            repair_prompt = (
+                prompt
+                + "\nThe previous JSON failed validation: " + str(error)
+                + "\nCorrect and return the full JSON object, preserving the problem semantics and solution. "
+                + "All required fields must be present and nonempty; use the exact requested category, language, and difficulty. "
+                + "Previous response:\n" + raw[:24000]
+            )
+            if generator_provider["name"] == "Google AI Studio":
+                raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], repair_prompt)
+            elif generator_provider["name"] == "DeepSeek":
+                raw, generation_usage = deepseek_generate(deepseek_key, repair_prompt)
+            else:
+                raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], repair_prompt)
+    if generated is None:
+        raise ValueError("Model did not produce a valid challenge")
     if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
         raise ValueError("Generated problem duplicates a recent challenge; publication refused")
 
