@@ -2,26 +2,24 @@
 
 ## Implemented
 
-- GitHub Actions is active for 02:00 and 14:00 IST, with manual dispatch and a non-canceling concurrency guard.
-- Repository secrets in the screenshots are recognized: `GEMINI`, `GROQ`, and `DEEPSEEK`. The workflow also accepts `*_API_KEY` aliases.
-- Gemini 3.8 Flash is the primary generator. If it is unavailable, Groq generates instead; Groq also supplies an independent solution and review.
-- DeepSeek is optional and is called only when its balance check confirms grant credits and zero topped-up balance, to avoid charges.
-- Generation/review, Docker verification, and publishing run in separate jobs. Only the publish job has write permission and it never runs generated code.
-- Docker works on GitHub's hosted Ubuntu runner; local Docker installation is unnecessary.
+- GitHub Actions is configured for 02:00 and 14:00 IST, with manual dispatch and a non-canceling concurrency guard.
+- The repository recognizes the Actions secrets `GEMINI`, `GROQ`, and `DEEPSEEK`, plus the `*_API_KEY` aliases.
+- Generated solutions receive independent review. If rejected, the generator gets one bounded repair attempt using the reviewer’s findings.
+- Generated test workloads are constrained, and malformed model JSON receives bounded correction attempts.
+- Solutions are checked in a Docker sandbox on GitHub’s hosted runner. No local Docker install is needed.
+- Publishing remains isolated and only runs after both candidate and independent implementations pass verification.
 
-## Latest workflow evidence
+## Recent workflow evidence
 
-- GitHub accepted the secret names and began model calls.
-- Gemini returned temporary 503/high-demand responses. Groq fallback successfully generated a challenge and its review.
-- The Java candidate exceeded the sandbox's 20-second limit on its first test. It was not published.
-- A subsequent attempt hit Groq HTTP 429. No solution commit was created.
-- DeepSeek review was skipped because a grant-only balance was not available to the workflow.
-- Therefore the schedule is configured, but a full verified solution has not yet been published. The next scheduled run will try again with a run-specific challenge seed.
+- Run [48626339489](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48626339489): the reviewer correctly rejected an incorrect tree-path algorithm; nothing was published.
+- Run [48631210605](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48631210605): reviewer feedback repair passed independent review. Docker then stopped the generated Java candidate at the 20-second timeout; nothing was published.
+- Run [48631813092](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48631813092): model output was malformed JSON; nothing was published.
+- Run [48632223056](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48632223056): Groq returned HTTP 429, so the session stopped before verification. No solution was published.
 
-## Validation
+## Current limitations
 
-- The original five scheduler unit tests passed before the provider fallback changes; those tests have not yet been rerun against the latest revision.
-- GitHub's Docker runner executed the verifier. It stopped on the candidate timeout, as intended.
-- AWS schedules and HackerRank submissions/streaks are not connected or verified. No HackerRank login or submission is automated.
-
-No paid service was deliberately enabled. Free model quotas are limited and provider outages may skip sessions.
+- No verified solution has been published yet.
+- The latest code changes have not passed a full end-to-end run because the free Groq quota is rate-limited.
+- DeepSeek calls remain disabled unless the balance check confirms grant credits and zero topped-up balance.
+- HackerRank account submissions and streaks are not automated or verified. Local practice does not count toward a HackerRank streak.
+- No paid API or cloud service was enabled.
