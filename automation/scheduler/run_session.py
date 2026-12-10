@@ -207,14 +207,16 @@ def groq_review(api_key: str, prompt: str) -> tuple[str, dict]:
 def independent_review(groq_key: str, gemini_key: str, prompt: str) -> tuple[str, dict, dict]:
     try:
         text, usage = groq_review(groq_key, prompt)
+        parse_json_object(text)
         return text, usage, {"name": "Groq", "model": GROQ_MODEL}
-    except ProviderError as groq_error:
+    except (ProviderError, ValueError) as groq_error:
         try:
             text, usage = gemini_generate(gemini_key, prompt, model=GEMINI_FALLBACK_MODEL)
+            parse_json_object(text)
             return text, usage, {"name": "Google AI Studio", "model": GEMINI_FALLBACK_MODEL}
-        except ProviderError as gemini_error:
+        except (ProviderError, ValueError) as gemini_error:
             raise ProviderError(
-                "Independent review unavailable on free providers "
+                "Independent review returned an error or invalid JSON on free providers "
                 f"(Groq: {groq_error}; Gemini fallback: {gemini_error}); no paid fallback used"
             ) from None
 
