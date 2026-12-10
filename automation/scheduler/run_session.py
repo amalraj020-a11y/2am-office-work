@@ -138,6 +138,24 @@ def gemini_generate(api_key: str, prompt: str) -> tuple[str, dict]:
     return text, result.get("usageMetadata", {})
 
 
+def groq_generate(api_key: str, prompt: str) -> tuple[str, dict]:
+    result = _post_json("https://api.groq.com/openai/v1/chat/completions", {
+        "model": GROQ_MODEL,
+        "messages": [
+            {"role": "system", "content": "Generate an original programming problem and solution in the required JSON schema. Return JSON only."},
+            {"role": "user", "content": prompt},
+        ],
+        "response_format": {"type": "json_object"},
+        "temperature": 0.2,
+        "max_tokens": 8192,
+    }, {"Authorization": f"Bearer {api_key}"})
+    try:
+        text = result["choices"][0]["message"]["content"]
+    except (KeyError, IndexError, TypeError):
+        raise ProviderError("Groq returned no generated content") from None
+    return text, result.get("usage", {})
+
+
 def groq_review(api_key: str, prompt: str) -> tuple[str, dict]:
     result = _post_json("https://api.groq.com/openai/v1/chat/completions", {
         "model": GROQ_MODEL,
@@ -309,15 +327,19 @@ def main(argv: list[str] | None = None) -> int:
     prompt = _generation_prompt(track, prior, session_id)
     deepseek_key = os.getenv("DEEPSEEK_API_KEY")
     generated_with_deepseek = False
+    generated_with_groq = False
     try:
         raw, generation_usage = gemini_generate(os.environ["GEMINI_API_KEY"], prompt)
         generator_provider = {"name": "Google AI Studio", "model": GEMINI_MODEL, "usage": generation_usage}
     except ProviderError:
-        if not deepseek_key or not deepseek_has_free_grant(deepseek_key):
-            raise
-        raw, generation_usage = deepseek_generate(deepseek_key, prompt)
-        generated_with_deepseek = True
-        generator_provider = {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "usage": generation_usage}
+        if deepseek_key and deepseek_has_free_grant(deepseek_key):
+            raw, generation_usage = deepseek_generate(deepseek_key, prompt)
+            generated_with_deepseek = True
+            generator_provider = {"name": "DeepSeek", "model": DEEPSEEK_MODEL, "usage": generation_usage}
+        else:
+            raw, generation_usage = groq_generate(os.environ["GROQ_API_KEY"], prompt)
+            generated_with_groq = True
+            generator_provider = {"name": "Groq", "model": GROQ_MODEL, "usage": generation_usage}
     generated = parse_json_object(raw)
     _validate_generated(generated, track)
     if _is_duplicate(generated["problem"]["title"], generated["problem"]["statement"], prior):
