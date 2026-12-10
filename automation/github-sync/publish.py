@@ -9,7 +9,7 @@ import re
 from pathlib import Path
 
 LANGUAGE_EXT = {"python": ("python", "py"), "java": ("java", "java"), "cpp": ("cpp", "cpp"), "javascript": ("javascript", "js"), "sql": ("sql", "sql")}
-SLUG_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-(morning|afternoon)-[a-z0-9]+(?:-[a-z0-9]+)*$")
+SLUG_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-(morning|afternoon|validation)-[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
 def build_dashboard(root: Path) -> None:
