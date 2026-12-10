@@ -30,20 +30,16 @@ public class Main {{
         System.out.println(count);
     }}
 }}"""
-    independent = f"""import java.io.*;
-import java.util.*;
+    independent = f"""import java.util.*;
 import java.util.stream.*;
 public class Main {{
-    public static void main(String[] args) throws Exception {{
-        StringBuilder input = new StringBuilder();
-        try (BufferedReader reader = new BufferedReader(new InputStreamReader(System.in))) {{
-            String line;
-            while ((line = reader.readLine()) != null) input.append(line).append(' ');
-        }}
-        String[] tokens = input.toString().trim().split("\\\\s+");
-        int n = Integer.parseInt(tokens[0]);
-        long count = IntStream.range(1, n + 1)
-            .filter(i -> Integer.parseInt(tokens[i]) % {divisor} == 0).count();
+    public static void main(String[] args) {{
+        Scanner scanner = new Scanner(System.in);
+        int n = scanner.nextInt();
+        int[] values = new int[n];
+        for (int i = 0; i < n; i++) values[i] = scanner.nextInt();
+        long count = IntStream.range(0, n)
+            .filter(i -> values[i] % {divisor} == 0).count();
         System.out.println(count);
     }}
 }}"""
@@ -112,13 +108,13 @@ int main() {{
 }}
 """
     elif language == "javascript":
-        candidate = f"""const data = require('fs').readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);
+        candidate = f"""const data = require('fs').readFileSync(0, 'utf8').trim().split(' ').map(Number);
 const n = data[0];
 let count = 0;
 for (const value of data.slice(1, n + 1)) if (value % {divisor} === 0) count++;
 console.log(count);
 """
-        independent = f"""const data = require('fs').readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);
+        independent = f"""const data = require('fs').readFileSync(0, 'utf8').trim().split(' ').map(Number);
 const n = data[0];
 console.log(data.slice(1, n + 1).filter(value => value % {divisor} === 0).length);
 """
