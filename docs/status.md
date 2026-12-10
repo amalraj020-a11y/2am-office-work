@@ -18,8 +18,9 @@
 
 ## Current limitations
 
-- No verified solution has been published yet.
-- The latest code changes have not passed a full end-to-end run because the free Groq quota is rate-limited.
+- Docker verification passed for the offline fallback in run [48639732167](https://github.com/amalraj020-a11y/2am-office-work/actions/runs/48639732167), including all test cases. Publishing then exposed an artifact packaging omission; a fix is pending a rerun.
+- If both free AI providers fail or quota is exhausted, the workflow creates a labeled offline challenge. It is still published only after Docker verifies both implementations.
 - DeepSeek calls remain disabled unless the balance check confirms grant credits and zero topped-up balance.
 - HackerRank account submissions and streaks are not automated or verified. Local practice does not count toward a HackerRank streak.
 - No paid API or cloud service was enabled.
+- The verifier now creates containers with interactive stdin enabled; without this, candidate programs received empty input.
