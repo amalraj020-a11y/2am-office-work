@@ -401,7 +401,7 @@ def _session_id(session: str, now: dt.datetime) -> str:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--session", choices=("morning", "afternoon"), required=True)
+    parser.add_argument("--session", choices=("morning", "afternoon", "validation"), required=True)
     parser.add_argument("--workdir", type=Path, required=True)
     args = parser.parse_args(argv)
     now = dt.datetime.now(TZ)

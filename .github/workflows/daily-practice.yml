@@ -14,9 +14,9 @@ on:
   workflow_dispatch:
     inputs:
       session:
-        description: Which IST session to run
+        description: Run a scheduled slot, or a one-off AI-only validation
         type: choice
-        options: [morning, afternoon]
+        options: [morning, afternoon, validation]
         required: true
         default: morning
 
