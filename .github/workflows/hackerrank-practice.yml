@@ -1,0 +1,105 @@
+name: HackerRank public practice
+
+on:
+  schedule:
+    - cron: '30 20 * * *' # 02:00 Asia/Kolkata
+    - cron: '30 8 * * *'  # 14:00 Asia/Kolkata
+  workflow_dispatch:
+    inputs:
+      session:
+        description: Run one public-practice slot
+        type: choice
+        options: [morning, afternoon]
+        required: true
+        default: morning
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hackarang-daily-practice
+  cancel-in-progress: false
+
+jobs:
+  prepare-verify-submit-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - id: select
+        name: Select IST session
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          REQUESTED_SESSION: ${{ inputs.session }}
+        run: |
+          if [[ "$EVENT_NAME" == "schedule" ]]; then
+            if [[ "$SCHEDULE" == '30 20 * * *' ]]; then SESSION=morning; else SESSION=afternoon; fi
+          else
+            SESSION="${REQUESTED_SESSION:-morning}"
+          fi
+          echo "session=$SESSION" >> "$GITHUB_OUTPUT"
+      - name: Install browser automation runtime
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Generate and review a curated HackerRank solution
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEEK }}
+          MUSE_API_KEY: ${{ secrets.MUSE }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA }}
+          FLINT_API_KEY: ${{ secrets.FLINT }}
+          GEMINI_MODEL: gemini-3.8-flash
+          GROQ_MODEL: openai/gpt-oss-20b
+          DEEPSEEK_MODEL: deepseek-flash
+        run: python automation/hackerrank/prepare.py "${{ steps.select.outputs.session }}"
+      - name: Execute candidate and independent implementation in isolated Docker
+        run: python automation/execution/verify_session.py --bundle .hackarang-work/hackerrank-bundle.json --output .hackarang-work/hackerrank-verification.json
+      - name: Submit through HackerRank public page and require Accepted
+        env:
+          HACKERRANK_STORAGE_STATE_B64: ${{ secrets.HACKERRANK_STORAGE_STATE_B64 }}
+        run: node automation/hackerrank/submit-session.mjs
+      - name: Publish only verified Accepted result
+        run: >-
+          python automation/github-sync/publish_hackerrank.py
+          --bundle .hackarang-work/hackerrank-bundle.json
+          --verification .hackarang-work/hackerrank-verification.json
+          --result .hackarang-work/hackerrank-result.json
+          --repo .
+      - name: Commit and push as Raj-max-pixal
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SESSION: ${{ steps.select.outputs.session }}
+        shell: bash
+        run: |
+          git config --local user.name 'Raj-max-pixal'
+          git config --local user.email '256284238+Raj-max-pixal@users.noreply.github.com'
+          git add -- problems solutions/python test-cases ai-reviews daily-reports
+          if git diff --cached --quiet; then
+            echo 'No new accepted work to publish.'
+            exit 0
+          fi
+          git commit -m "Record accepted HackerRank practice for ${SESSION}"
+          AUTH="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${AUTH}" fetch origin main
+          git rebase FETCH_HEAD
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${AUTH}" push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hackerrank-session-${{ steps.select.outputs.session }}
+          path: .hackarang-work/
+          retention-days: 3
+          if-no-files-found: ignore
+

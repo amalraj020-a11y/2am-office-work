@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Kolkata",
+  "session": "manual HackerRank public practice",
+  "platform": "HackerRank",
+  "account_handle": "amalaraj020",
+  "problem": "Simple Array Sum",
+  "problem_url": "https://www.hackerrank.com/challenges/simple-array-sum/problem",
+  "language": "C++11",
+  "sample_tests": "passed",
+  "hidden_tests": "passed (2)",
+  "result": "Accepted",
+  "score": 10.0,
+  "streak": "Activity is verified for 2026-12-11; consecutive-day streak length is not verified.",
+  "repository_sync": "locally committed; remote push pending",
+  "submission_ids": [
+    "488519419",
+    "488519608"
+  ],
+  "accepted_rows": 2,
+  "note": "Two accepted rows were created because the first submit response did not appear immediately and the action was retried. No more retries should be made for the same challenge in this session."
+}
+

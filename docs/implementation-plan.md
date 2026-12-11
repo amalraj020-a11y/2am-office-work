@@ -24,9 +24,10 @@
 ## Cost and platform rules
 
 - No paid APIs, upgrades, payment method, or billable AWS resources without explicit approval.
-- Do not automate HackerRank login, CAPTCHA, assessment/contest activity, or submissions. Record only verifiable activity.
+- HackerRank Support approval supplied by the user permits AI-assisted public practice on their personal account only. A scheduled UI-based workflow and local session-capture helper are implemented, but the workflow is not operational until its Actions secret is configured and a hosted end-to-end run proves visible acceptance. Never bypass authentication, CAPTCHA, security controls, or rate limits; exclude assessments, certifications, interviews, and competitions; record only verifiable accepted activity.
 - Generated code is untrusted; it must execute with time/resource limits and no secrets before publication.
 - Free quotas can change or run out. ₹0 is a target, not a guarantee of always-on service.
+
 
 
 

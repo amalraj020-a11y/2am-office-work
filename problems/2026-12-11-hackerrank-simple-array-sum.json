@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-11-hackerrank-simple-array-sum",
+  "title": "Simple Array Sum",
+  "source": "HackerRank public practice",
+  "source_url": "https://www.hackerrank.com/challenges/simple-array-sum/problem",
+  "category": "arrays and strings",
+  "difficulty": "easy",
+  "language": "cpp",
+  "description": "Return the sum of the integers in the input array. See the source page for the full statement.",
+  "approach": "Accumulate each array element into a running total.",
+  "time_complexity": "O(n)",
+  "space_complexity": "O(1)",
+  "completed_at": "2026-12-11",
+  "result": "Accepted",
+  "score": 10.0
+}
+

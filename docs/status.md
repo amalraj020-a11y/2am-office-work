@@ -24,5 +24,9 @@
 
 - Earlier sessions used the offline fallback when providers failed. The workflow is now AI-only: if generation, independent AI review, or verification fails, it stops without publishing. One full AI-only automatic publish is confirmed; later daily runs still depend on provider availability and free quotas.
 - DeepSeek calls remain disabled unless the balance check confirms grant credits and zero topped-up balance.
-- HackerRank submissions are not automated. One manual submission is recorded from the signed-in browser result; no streak status was visible, and local practice does not count toward a HackerRank streak.
+- The user supplied written HackerRank Support approval for AI-assisted public practice on their personal account. No public Community submissions API is available per Support. The new scheduled workflow uses normal public UI interactions only and stops on security challenges. The local OpenClaw install is not an always-on cloud host; GitHub Actions is the planned PC-off runner.
+- Added an account-session capture helper at `automation/hackerrank/capture-session.mjs`, a curated public task catalog, AI solution/review preparation, Docker verification, normal UI submission, and an Accepted-only publisher. These components are not yet end-to-end verified in GitHub Actions because `HACKERRANK_STORAGE_STATE_B64` has not been added. The catalog is finite and stops rather than repeating completed tasks.
+- Verified **Simple Array Sum**, C++11, on HackerRank on 2026-12-11: sample and both hidden tests passed, 10 points awarded. Two Accepted rows were created after a delayed response led to one retry; both row IDs are documented in the session report. Today's Accepted activity is verified, but no consecutive-day streak counter was visible and no streak length is claimed.
+- No AWS host is used by the scheduled HackerRank workflow. Cloud account and network-access details are intentionally kept out of the public repository.
 - No paid API or cloud service was enabled.
+

@@ -19,11 +19,18 @@ Generation/review and execution/publication run in separate jobs. The GitHub-hos
 
 ## HackerRank
 
-This version practices original generated challenges locally. It does not sign in, solve assessments/competitions, or submit to HackerRank. Add submissions/streak evidence manually when it can be verified; local sessions are not HackerRank submissions.
+The user supplied written HackerRank Support approval for AI-assisted public practice on their personal account. A separate scheduled workflow, `.github/workflows/hackerrank-practice.yml`, is configured for 02:00 and 14:00 Asia/Kolkata. It uses a curated set of public problem links and summaries, generates and independently reviews a Python solution with free-tier providers, tests candidate and independent implementations in the isolated Docker runner, then uses the standard page UI and requires a visible Accepted result before publishing. It never calls private endpoints and stops if it sees a login challenge, CAPTCHA, or other security gate.
+
+The workflow requires the repository Actions secret `HACKERRANK_STORAGE_STATE_B64`. Create it by running `automation/hackerrank/capture-session.mjs`, signing in manually in its browser, and saving the generated base64 value directly in GitHub Settings → Secrets and variables → Actions. Never send or commit that value. Until the secret exists and the cloud job completes a real accepted submission, the scheduled HackerRank path is configured but not operationally verified. If the session expires, refresh it manually; the workflow must fail closed.
+
+GitHub-hosted Actions can run while the PC is asleep or off, subject to GitHub scheduling delays and available free quotas. The curated task catalog is finite and needs additions as entries are accepted; when it is exhausted the workflow stops instead of repeating a solved task. The HackerRank account did not show a consecutive-day streak counter during today's check, so reports record accepted activity dates without claiming a platform streak length.
+
+Allowed scope: public practice challenges on the user's own account for learning. Excluded: hiring assessments, skill certifications, interviews, live competitions, security-control or rate-limit evasion, scraping, and redistribution of problem statements. If CAPTCHA or another security check appears, stop for the user; never solve or bypass it.
 
 ## Current limitations
 
 - The workflow rotates categories, languages, and difficulty choices, but generated content is AI-authored and requires model review plus executable tests; this is not a formal proof of correctness.
-- Free API quotas can change or run out. The schedule can run while no AI session succeeds until both secrets are configured.
+- Free API quotas can change or run out. Sessions stop without publishing when no configured free generator and independent reviewer are available.
 - GitHub Actions is the scheduler for the cloud-offline-PC requirement. OpenClaw holds the project and project instructions; no global OpenClaw cron or AWS job is modified.
 - The profile dashboard is in `dashboard/index.html`. GitHub Pages hosting is not enabled by this workflow.
+
