@@ -1,0 +1,13 @@
+{
+  "slug": "2026-12-11-validation-161440-keep-marked-letters",
+  "title": "Keep Marked Letters",
+  "source": "Original Hackarang AI practice problem",
+  "category": "arrays and strings",
+  "difficulty": "easy",
+  "language": "python",
+  "statement": "Given a lowercase string s of length n and a binary array keep of length n, build a new string t by taking s[i] in order for each i where keep[i] == 1. Print t on the first line, or \"-\" if t is empty. Print the number of vowels (a, e, i, o, u) in t on the second line.",
+  "input_format": "First line: integer n. Second line: string s of length n consisting of lowercase letters. Third line: n integers separated by spaces, each 0 or 1.",
+  "output_format": "First line: the filtered string t, or \"-\" if t is empty. Second line: the count of vowels in t.",
+  "constraints": "1 <= n <= 100000; s contains only lowercase English letters; keep[i] is 0 or 1 for all i.",
+  "completed_at": "2026-12-11T16:14:40.940865+05:30"
+}

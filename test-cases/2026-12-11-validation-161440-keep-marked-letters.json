@@ -1,0 +1,22 @@
+[
+  {
+    "name": "mixed_keep",
+    "input": "7\nprogram\n1 0 1 0 1 0 1\n",
+    "expected": "porm\n1"
+  },
+  {
+    "name": "all_keep_vowels",
+    "input": "5\naeiou\n1 1 1 1 1\n",
+    "expected": "aeiou\n5"
+  },
+  {
+    "name": "none_keep",
+    "input": "4\nbcdf\n0 0 0 0\n",
+    "expected": "-\n0"
+  },
+  {
+    "name": "vowels_filtered_out",
+    "input": "6\nbanana\n1 0 1 0 1 0\n",
+    "expected": "bnn\n0"
+  }
+]

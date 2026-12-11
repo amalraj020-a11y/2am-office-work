@@ -1,0 +1,75 @@
+{
+  "session_id": "2026-12-11-validation-161440",
+  "session": "validation",
+  "completed_at": "2026-12-11T16:14:40.940865+05:30",
+  "problem_slug": "2026-12-11-validation-161440-keep-marked-letters",
+  "title": "Keep Marked Letters",
+  "category": "arrays and strings",
+  "difficulty": "easy",
+  "language": "python",
+  "verified": true,
+  "tests_passed": 4,
+  "independent_solution_tests_passed": 4,
+  "complexity": {
+    "time": "O(n)",
+    "space": "O(n)"
+  },
+  "models": [
+    "meta/muse-ember-1.1:free",
+    "openai/gpt-oss-20b"
+  ],
+  "provider_usage": {
+    "generator": {
+      "name": "Muse (OpenRouter)",
+      "model": "meta/muse-ember-1.1:free",
+      "key_label": "MUSE",
+      "usage": {
+        "prompt_tokens": 697,
+        "completion_tokens": 4777,
+        "total_tokens": 5474,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4059,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    "reviewer": {
+      "name": "Groq",
+      "model": "openai/gpt-oss-20b",
+      "usage": {
+        "queue_time": 0.168191897,
+        "prompt_tokens": 915,
+        "prompt_time": 0.056334269,
+        "completion_tokens": 594,
+        "completion_time": 0.61771549,
+        "total_tokens": 1509,
+        "total_time": 0.674049759,
+        "completion_tokens_details": {
+          "reasoning_tokens": 239
+        }
+      }
+    },
+    "additional_reviewer": {
+      "name": "DeepSeek",
+      "model": "deepseek-flash",
+      "status": "skipped",
+      "usage": {}
+    }
+  },
+  "github_commit_identity": "Raj-max-pixal",
+  "hacker_rank_submission": "not submitted; local practice only"
+}

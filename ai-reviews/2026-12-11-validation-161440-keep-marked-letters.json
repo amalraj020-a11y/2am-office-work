@@ -1,0 +1,18 @@
+{
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "verdict": "approve",
+  "issues": [],
+  "edge_cases_checked": [
+    "n=0",
+    "s shorter than n",
+    "keep shorter than n"
+  ],
+  "independent_approach": "Read input, iterate over indices up to n, collect characters where keep[i]==1, build string t, count vowels, output t or '-' and the count.",
+  "review_note": "",
+  "additional_review": {
+    "status": "skipped",
+    "reason": "No free granted balance with zero topped-up balance"
+  },
+  "independent_solution_file": "ai-reviews/2026-12-11-validation-161440-keep-marked-letters.independent.py"
+}
