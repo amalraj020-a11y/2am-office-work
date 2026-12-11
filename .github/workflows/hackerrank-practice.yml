@@ -48,6 +48,15 @@ jobs:
             SESSION="${REQUESTED_SESSION:-morning}"
           fi
           echo "session=$SESSION" >> "$GITHUB_OUTPUT"
+      - name: Require private HackerRank session secret
+        env:
+          HACKERRANK_STORAGE_STATE_B64: ${{ secrets.HACKERRANK_STORAGE_STATE_B64 }}
+        shell: bash
+        run: |
+          if [[ -z "$HACKERRANK_STORAGE_STATE_B64" ]]; then
+            echo 'HackerRank session secret is not configured; no AI request or account action was made.' >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
       - name: Install browser automation runtime
         run: |
           npm install --no-save playwright
