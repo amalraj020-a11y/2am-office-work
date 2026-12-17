@@ -1,0 +1,13 @@
+{
+  "scope_statement": "Only public repositories owned by the listed owners/extra_repos, and only the explicitly authorized deployment URLs below. Static reading of cloned code; no exploitation, fuzzing, credential testing or port scanning. Private repositories are never included (reports are public).",
+  "owners": ["Raj-max-pixal", "amalraj020-a11y"],
+  "extra_repos": [],
+  "exclude": ["Raj-max-pixal/Raj-max-pixal"],
+  "authorized_targets": {"Raj-max-pixal/Raj-max-pixal.github.io": "https://raj-max-pixal.github.io/"},
+  "max_repos_per_run": 5,
+  "intel_days": 14,
+  "shifts": {
+    "cyber_night": {"label": "night", "focus": ["dependencies", "secrets", "workflows", "hygiene"]},
+    "cyber_day": {"label": "day", "focus": ["static", "posture", "intel"]}
+  }
+}

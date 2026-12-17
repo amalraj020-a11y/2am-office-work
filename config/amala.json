@@ -15,7 +15,7 @@
     "session_report_after_minutes": 55
   },
   "departments": [
-    {"id": "cyber_night",       "name": "Cybersecurity Operations: Night Shift",       "ist_time": "00:00", "github_account": "amala", "enabled": false, "module": "pending"},
+    {"id": "cyber_night",       "name": "Cybersecurity Operations: Night Shift",       "ist_time": "00:00", "github_account": "amala", "enabled": true, "module": "cyber_ops", "timeout_s": 1500},
     {"id": "hackerrank",        "name": "HackerRank Coding Department",               "ist_time": "01:00", "github_account": "raj",   "enabled": true,  "module": "hackerrank", "timeout_s": 900},
     {"id": "report_am",         "name": "WhatsApp Daily Report (AM)",                  "ist_time": "02:00", "github_account": "amala", "enabled": true,  "module": "daily_report", "timeout_s": 300},
     {"id": "ai_research",       "name": "MultiMax AI Intelligence and Innovation Research", "ist_time": "03:00", "github_account": "raj", "enabled": true, "module": "research",
@@ -23,7 +23,7 @@
     {"id": "bizdev_am",         "name": "Global Company Discovery and Business Development", "ist_time": "09:00", "github_account": "amala", "enabled": false, "module": "pending"},
     {"id": "localweb_am",       "name": "Global Local Business Website Development",  "ist_time": "10:00", "github_account": "amala", "enabled": false, "module": "pending"},
     {"id": "app_dev",           "name": "MultiMax Application Development",           "ist_time": "11:00", "github_account": "amala", "enabled": false, "module": "pending"},
-    {"id": "cyber_day",         "name": "Cybersecurity Operations: Day Shift",         "ist_time": "12:00", "github_account": "amala", "enabled": false, "module": "pending"},
+    {"id": "cyber_day",         "name": "Cybersecurity Operations: Day Shift",         "ist_time": "12:00", "github_account": "amala", "enabled": true, "module": "cyber_ops", "timeout_s": 1500},
     {"id": "leetcode",          "name": "LeetCode Coding Department",                  "ist_time": "13:00", "github_account": "raj",   "enabled": true,  "module": "leetcode", "timeout_s": 900},
     {"id": "report_pm",         "name": "WhatsApp Daily Report (PM)",                  "ist_time": "14:00", "github_account": "amala", "enabled": true,  "module": "daily_report", "timeout_s": 300},
     {"id": "qa_maintenance",    "name": "MultiMax Quality Assurance and Maintenance",  "ist_time": "15:00", "github_account": "raj",   "enabled": true,  "module": "qa_maintenance", "timeout_s": 1500},

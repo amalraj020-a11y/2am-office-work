@@ -58,7 +58,7 @@ class SchedulerTests(Base):
     def test_utc_evening_is_next_ist_day(self):
         now = utc("2026-12-17T19:31:00+00:00")  # 01:01 IST on 18th
         slots = due_slots(self.cfg, now)
-        self.assertEqual([s.job_key for s in slots], ["hackerrank:2026-12-18"])
+        self.assertEqual([s.job_key for s in slots], ["cyber_night:2026-12-18", "hackerrank:2026-12-18"])
 
     def test_catchup_for_delayed_cron_but_not_beyond_window(self):
         late = utc("2026-12-17T21:00:00+00:00")  # 02:30 IST: report_am due (+hackerrank within 6h)

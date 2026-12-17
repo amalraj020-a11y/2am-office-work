@@ -24,3 +24,10 @@
 - `amala/departments/research.py`: COMPLETED only if the gate in `config/research.json` is met; otherwise PARTIALLY_COMPLETED (gaps listed) / FAILED / BLOCKED. Items enter the index only after analysis AND a reachable link.
 - Output: `research/reports/DATE.md`, `research/data/DATE.json`, `research/index.json`, `research/INDEX.md`; committed as Raj-max-pixal.
 - Tests: `tests/test_research.py` (18).
+
+## 2026-12-18 - Cybersecurity Operations (12 AM night / 12 PM day)
+- Scope (config/cyber.json): public repos of the listed owners + explicitly authorized deployment URLs only. No exploitation, fuzzing, credential testing or port scanning; private repos never included (reports are public).
+- Night shift = supply chain: OSV advisories with severity + fixed version, committed-secret counts (details withheld), workflow security (script injection, pull_request_target, write-all, unpinned actions), hygiene.
+- Day shift = code & exposure: Python (ast) and JS static analysis, passive posture of authorized targets (headers, HTTP->HTTPS, TLS expiry), threat intel (GitHub Advisory DB + CISA KEV) matched to our dependencies.
+- Findings tracked in security/findings.json (new / open / resolved); reports in security/reports/DATE-shift.md; commits as amalraj020-a11y.
+- Tests: tests/test_cyber.py (17).
