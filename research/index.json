@@ -1,0 +1,157 @@
+{
+ "entries": {
+  "r04ce1345cd": {
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "title": "Lightricks/LTX-2.5 (model)",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "re327d0bf7b": {
+   "url": "https://github.com/wrong-nebula/sculta",
+   "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "rb3e2e463e3": {
+   "url": "https://github.com/walidboulanouar/freefall",
+   "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for ma",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "rd7c31a9336": {
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "title": "Qwen/Qwen4-35B-A3B (model)",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r91b0d57339": {
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "title": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion req",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "rbade10cbbb": {
+   "url": "https://github.com/LewisOrton/tailremote",
+   "title": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, bu",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "ra519f60a21": {
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "title": "alesha-pro/llm.asm: Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on ",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r3400785e00": {
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "title": "EL4CTEO/fast-anything: Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes i",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r9a2d977585": {
+   "url": "https://github.com/nexu-io/opengame",
+   "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claud",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r42fdbdb8a4": {
+   "url": "https://github.com/warpdotdev/open-factory-spec",
+   "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "raf40a9a232": {
+   "url": "https://github.com/seeARMS/keystone",
+   "title": "seeARMS/keystone: A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descript",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r08928c0420": {
+   "url": "https://github.com/gogoymh/ontology-anything",
+   "title": "gogoymh/ontology-anything: Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r799ef6f305": {
+   "url": "https://github.com/sherwinvishesh/clara",
+   "title": "sherwinvishesh/clara: Project management for software teams that work with coding agents. The board is Markdown in your ",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "rb7d49b4f78": {
+   "url": "https://github.com/hyscaler/HyScribe",
+   "title": "hyscaler/HyScribe: HyScribe: Drop-in WordPress Rust replacement",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r601e2d0380": {
+   "url": "https://github.com/pibotspace/PiBot",
+   "title": "pibotspace/PiBot: Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) ",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r4f417a1839": {
+   "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+   "title": "sherwinvishesh/Intelligent-Model-Router: Stop paying top-model prices for easy prompts. A free, open-source router score",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r0409aa7346": {
+   "url": "https://github.com/JJordan0C/owlr-ai",
+   "title": "JJordan0C/owlr-ai: Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "rb210dce0ed": {
+   "url": "https://github.com/Exploit-Garbage/Plumb",
+   "title": "Exploit-Garbage/Plumb: Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted softwar",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r6b68b8662e": {
+   "url": "https://github.com/StanislavV01/pdfctx",
+   "title": "StanislavV01/pdfctx: Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageI",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r1ec22cb467": {
+   "url": "https://github.com/sresarehumantoo/ARTEX-CC",
+   "title": "sresarehumantoo/ARTEX-CC: Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "rb5846ab691": {
+   "url": "https://github.com/HACKER2025998/cvedeck",
+   "title": "HACKER2025998/cvedeck: Every public vulnerability, exploit and patch in one offline desktop library for CTF players and ",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r56562284a4": {
+   "url": "https://github.com/mirabase/mirabase",
+   "title": "mirabase/mirabase: Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one ",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r3462c9f267": {
+   "url": "https://github.com/clipy-recorder/video-to-markdown",
+   "title": "clipy-recorder/video-to-markdown: Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped tra",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r4d1d803af6": {
+   "url": "https://github.com/adramelech/MyXterm",
+   "title": "adramelech/MyXterm: Free, open-source SSH client and connection manager for macOS, Windows and Linux: tabbed SSH, Telnet",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  }
+ },
+ "reports": [
+  {
+   "date": "2026-12-18",
+   "items": 24,
+   "ideas": 8,
+   "top_idea": "ModelRouter Proxy",
+   "complete": false
+  }
+ ]
+}

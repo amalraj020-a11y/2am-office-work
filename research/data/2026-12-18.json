@@ -1,0 +1,1533 @@
+{
+ "date_ist": "2026-12-18",
+ "job_key": "ai_research:2026-12-18",
+ "provider": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "gaps": [
+  "fewer than 4 distinct sources"
+ ],
+ "sources": [
+  {
+   "source": "hacker_news",
+   "status": "OK",
+   "items": 62
+  },
+  {
+   "source": "github_new_repos",
+   "status": "OK",
+   "items": 48
+  },
+  {
+   "source": "github_releases",
+   "status": "OK",
+   "items": 12
+  },
+  {
+   "source": "huggingface",
+   "status": "OK",
+   "items": 20
+  },
+  {
+   "source": "arxiv",
+   "status": "OK",
+   "items": 30
+  },
+  {
+   "source": "rss_feeds",
+   "status": "OK",
+   "items": 51
+  },
+  {
+   "source": "OpenAI News",
+   "status": "OK",
+   "items": 6
+  },
+  {
+   "source": "Google AI Blog",
+   "status": "OK",
+   "items": 6
+  },
+  {
+   "source": "Hugging Face Blog",
+   "status": "OK",
+   "items": 6
+  },
+  {
+   "source": "GitHub Blog",
+   "status": "OK",
+   "items": 4
+  },
+  {
+   "source": "AWS Security Blog",
+   "status": "OK",
+   "items": 6
+  },
+  {
+   "source": "Cloudflare Blog",
+   "status": "OK",
+   "items": 6
+  },
+  {
+   "source": "Kubernetes Blog",
+   "status": "OK",
+   "items": 2
+  },
+  {
+   "source": "Google Project Zero",
+   "status": "OK",
+   "items": 1
+  },
+  {
+   "source": "Krebs on Security",
+   "status": "OK",
+   "items": 2
+  },
+  {
+   "source": "BleepingComputer",
+   "status": "OK",
+   "items": 6
+  },
+  {
+   "source": "InfoQ",
+   "status": "OK",
+   "items": 6
+  },
+  {
+   "source": "cisa_kev",
+   "status": "OK",
+   "items": 10
+  },
+  {
+   "source": "devto",
+   "status": "OK",
+   "items": 32
+  }
+ ],
+ "items": [
+  {
+   "id": "r04ce1345cd",
+   "title": "Lightricks/LTX-2.5 (model)",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "source": "Hugging Face",
+   "trust": "primary",
+   "category": "opensource_models",
+   "published": "2026-07-23",
+   "meta": {
+    "likes": 16092,
+    "downloads": 3390345,
+    "license": "other",
+    "pipeline": "image-to-video",
+    "last_modified": "2026-11-26"
+   },
+   "analysis": {
+    "id": "r04ce1345cd",
+    "what_it_does": "Provides image-to-video generation using diffusion-single-file pipelines.",
+    "applications": [
+     "AI-assisted web and mobile apps",
+     "media content generation"
+    ],
+    "advantages": [
+     "high download counts",
+     "active model repository"
+    ],
+    "limitations": [
+     "license is not stated in source metadata precisely (other)",
+     "requires heavy compute resources"
+    ],
+    "license_pricing": "not stated in source",
+    "cost_class": "unknown",
+    "relevance": 2,
+    "relevance_reason": "Media generation is peripheral to MultiMax core web, mobile, and automation stack.",
+    "implementation": "Integrate via Hugging Face transformers or diffusers pipeline in Python if compute permits."
+   },
+   "link": {
+    "status": "OK",
+    "http": 200
+   }
+  },
+  {
+   "id": "re327d0bf7b",
+   "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "agents",
+   "published": "2026-12-02",
+   "meta": {
+    "stars": 31166,
+    "license": "GPL-3.0",
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "pushed": "2026-12-14"
+   },
+   "analysis": {
+    "id": "re327d0bf7b",
+    "what_it_does": "A pure-Rust 3D modeling engine for AI agents with B-rep modeling, CLI, and MCP server.",
+    "applications": [
+     "automation agents",
+     "AI-assisted design apps"
+    ],
+    "advantages": [
+     "small footprint (1.2 MB)",
+     "supports MCP server and CLI"
+    ],
+    "limitations": [
+     "GPL-3.0 copyleft license restrictions",
+     "niche 3D focus"
+    ],
+    "license_pricing": "License (from source metadata): GPL-3.0",
+    "cost_class": "open_source",
+    "relevance": 2,
+    "relevance_reason": "Useful if building specialized 3D tools, but outside primary web/automation focus.",
+    "implementation": "Deploy via CLI or MCP server interface inside agent workflows."
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "rb3e2e463e3",
+   "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "opensource_models",
+   "published": "2026-12-15",
+   "meta": {
+    "stars": 25131,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+     "ai-agent",
+     "claude",
+     "computer-use",
+     "desktop-agent",
+     "gemini",
+     "linux"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "rb3e2e463e3",
+    "what_it_does": "An open-source voice and screen agent for macOS that works with any model.",
+    "applications": [
+     "AI-assisted desktop applications",
+     "automation agents"
+    ],
+    "advantages": [
+     "open-source alternative to proprietary agents",
+     "works with multiple models"
+    ],
+    "limitations": [
+     "macOS focused desktop agent",
+     "requires local model or API integration"
+    ],
+    "license_pricing": "License (from source metadata): MIT",
+    "cost_class": "open_source",
+    "relevance": 3,
+    "relevance_reason": "Aligns with MultiMax automation agent goals, though primarily targets macOS.",
+    "implementation": "Clone repository and configure with Python/JS automation backends."
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "rd7c31a9336",
+   "title": "Qwen/Qwen4-35B-A3B (model)",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "trust": "primary",
+   "category": "opensource_models",
+   "published": "2026-12-03",
+   "meta": {
+    "likes": 10363,
+    "downloads": 378565,
+    "license": "apache-2.0",
+    "pipeline": "image-text-to-text",
+    "last_modified": "2026-12-08"
+   },
+   "analysis": {
+    "id": "rd7c31a9336",
+    "what_it_does": "An image-text-to-text model using the transformers library.",
+    "applications": [
+     "multimodal AI-assisted web and mobile apps",
+     "automation agents"
+    ],
+    "advantages": [
+     "apache-2.0 permissive license",
+     "multimodal capabilities"
+    ],
+    "limitations": [
+     "requires compute resources to host and run 35B model"
+    ],
+    "license_pricing": "License (from source metadata): apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 4,
+    "relevance_reason": "Permissive license and multimodal capabilities fit MultiMax AI app development.",
+    "implementation": "Load via Hugging Face transformers library in Python applications."
+   },
+   "link": {
+    "status": "OK",
+    "http": 200
+   }
+  },
+  {
+   "id": "r91b0d57339",
+   "title": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "agents",
+   "published": "2026-11-26",
+   "meta": {
+    "stars": 10426,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+     "ccpa",
+     "cli",
+     "data-brokers",
+     "data-deletion",
+     "gdpr",
+     "lgpd"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "r91b0d57339",
+    "what_it_does": "A Python script that sends opt-out and deletion requests to data brokers.",
+    "applications": [
+     "cybersecurity tooling",
+     "privacy automation agents"
+    ],
+    "advantages": [
+     "free and open-source",
+     "written in Python for easy integration"
+    ],
+    "limitations": [
+     "limited to broker opt-out tasks",
+     "relies on external broker responsiveness"
+    ],
+    "license_pricing": "License (from source metadata): MIT",
+    "cost_class": "open_source",
+    "relevance": 5,
+    "relevance_reason": "Directly matches MultiMax cybersecurity tooling and Python/automation stack.",
+    "implementation": "Run script directly via Python or automate via GitHub Actions workflows."
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "rbade10cbbb",
+   "title": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "opensource",
+   "published": "2026-12-02",
+   "meta": {
+    "stars": 9972,
+    "license": "AGPL-3.0",
+    "language": "C",
+    "topics": [
+     "hevc",
+     "hyprland",
+     "linux",
+     "low-latency",
+     "macos",
+     "omarchy"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "rbade10cbbb",
+    "what_it_does": "A lightweight remote desktop host operating over Tailscale and LAN.",
+    "applications": [
+     "cybersecurity tooling",
+     "remote systems management"
+    ],
+    "advantages": [
+     "ultra-low-latency",
+     "tiny 0.5 MB native host size"
+    ],
+    "limitations": [
+     "AGPL-3.0 copyleft license",
+     "requires Tailscale infrastructure"
+    ],
+    "license_pricing": "License (from source metadata): AGPL-3.0",
+    "cost_class": "open_source",
+    "relevance": 3,
+    "relevance_reason": "Useful for secure remote access tooling, but AGPL license requires careful review.",
+    "implementation": "Deploy native host binaries across target machines connecting over Tailscale."
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "ra519f60a21",
+   "title": "alesha-pro/llm.asm: Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "opensource_models",
+   "published": "2026-11-25",
+   "meta": {
+    "stars": 8839,
+    "license": "MIT",
+    "language": "Assembly",
+    "topics": [
+     "assembly",
+     "avx2",
+     "bare-metal",
+     "gpu",
+     "llm",
+     "machine-learning"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "ra519f60a21",
+    "what_it_does": "Bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B in pure x86-64 NASM and SM86 SASS.",
+    "applications": [
+     "Bare-metal AI workloads",
+     "High-performance LLM inference"
+    ],
+    "advantages": [
+     "High token generation speed",
+     "Low VRAM footprint for large models"
+    ],
+    "limitations": [
+     "Requires specific hardware like an RTX 3090",
+     "Highly experimental stack"
+    ],
+    "license_pricing": "License (from source metadata): MIT",
+    "cost_class": "open_source",
+    "relevance": 1,
+    "relevance_reason": "Not aligned with MultiMax GitHub-Actions-first web/mobile stack.",
+    "implementation": "Not stated in source"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r3400785e00",
+   "title": "EL4CTEO/fast-anything: Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and p",
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "agents",
+   "published": "2026-11-21",
+   "meta": {
+    "stars": 7744,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude-code",
+     "claude-code-plugin",
+     "codex",
+     "developer-tools"
+    ],
+    "pushed": "2026-12-13"
+   },
+   "analysis": {
+    "id": "r3400785e00",
+    "what_it_does": "Profiles slow commands, tests code changes in a private copy, and proves time and memory savings with diffs.",
+    "applications": [
+     "Performance profiling",
+     "Code optimization",
+     "Coding agent plugin integration"
+    ],
+    "advantages": [
+     "Automates optimization discovery",
+     "Provides concrete memory and time metrics"
+    ],
+    "limitations": [
+     "Requires CLI or supported agent setup"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 4,
+    "relevance_reason": "Useful for optimizing MultiMax web and mobile app performance.",
+    "implementation": "Not stated in source"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r9a2d977585",
+   "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, ",
+   "url": "https://github.com/nexu-io/opengame",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "agents",
+   "published": "2026-11-25",
+   "meta": {
+    "stars": 7113,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-game-generator",
+     "claude-code",
+     "codex",
+     "deepseek"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "r9a2d977585",
+    "what_it_does": "Game agent for Unity and Unreal supporting multiple coding agents and publishing to various platforms.",
+    "applications": [
+     "AI-assisted game development",
+     "Publishing mini-games and 3D games"
+    ],
+    "advantages": [
+     "Supports 20+ coding agents",
+     "Integrates with many publishing platforms and networks"
+    ],
+    "limitations": [
+     "Focused primarily on game generation rather than general web apps"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 2,
+    "relevance_reason": "Outside core focus on web/mobile apps and cybersecurity tooling.",
+    "implementation": "Not stated in source"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r42fdbdb8a4",
+   "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
+   "url": "https://github.com/warpdotdev/open-factory-spec",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "devtools",
+   "published": "2026-12-09",
+   "meta": {
+    "stars": 1592,
+    "license": "MIT",
+    "topics": [
+     "agentic-ai",
+     "ai-agents",
+     "coding-agents",
+     "developer-tools",
+     "factories-as-code",
+     "open-specification"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "r42fdbdb8a4",
+    "what_it_does": "Provides an open, declarative specification for building software factories.",
+    "applications": [
+     "Software factory design",
+     "Declarative pipeline structuring"
+    ],
+    "advantages": [
+     "Open standard format",
+     "Aids agentic AI workflows"
+    ],
+    "limitations": [
+     "Specification only, requires implementation tooling"
+    ],
+    "license_pricing": "License (from source metadata): MIT",
+    "cost_class": "open_source",
+    "relevance": 3,
+    "relevance_reason": "Potentially useful for structuring MultiMax automation pipelines.",
+    "implementation": "Not stated in source"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "raf40a9a232",
+   "title": "seeARMS/keystone: A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+   "url": "https://github.com/seeARMS/keystone",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "opensource",
+   "published": "2026-12-01",
+   "meta": {
+    "stars": 1584,
+    "license": "Apache-2.0",
+    "language": "Python",
+    "topics": [
+     "ai-key",
+     "ai-port",
+     "computer-vision",
+     "face-recognition",
+     "home-assistant",
+     "homelab"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "raf40a9a232",
+    "what_it_does": "Acts as a virtual AI Key and AI Port for UniFi Protect supporting plain-English search and local models.",
+    "applications": [
+     "Homelab security camera management",
+     "Local computer vision search"
+    ],
+    "advantages": [
+     "Free and open-source",
+     "Runs with local models"
+    ],
+    "limitations": [
+     "Specific to UniFi Protect ecosystems"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 2,
+    "relevance_reason": "Niche homelab security tooling, but fits open-source ethos.",
+    "implementation": "Not stated in source"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r08928c0420",
+   "title": "gogoymh/ontology-anything: Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+   "url": "https://github.com/gogoymh/ontology-anything",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "ai",
+   "published": "2026-12-06",
+   "meta": {
+    "stars": 1167,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+     "ai-agents",
+     "entity-extraction",
+     "grpc",
+     "information-extraction",
+     "json-ld",
+     "knowledge-graph"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "r08928c0420",
+    "what_it_does": "Converts diverse data types into verified, schema-grounded ontologies with provenance using a Rust engine.",
+    "applications": [
+     "Knowledge graph creation",
+     "Information extraction from unstructured data"
+    ],
+    "advantages": [
+     "Supports multiple input formats",
+     "Includes provenance tracking"
+    ],
+    "limitations": [
+     "Rust CLI and gRPC stack may require integration work"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 3,
+    "relevance_reason": "Useful for structuring data in AI-assisted automation agents.",
+    "implementation": "Not stated in source"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r799ef6f305",
+   "title": "sherwinvishesh/clara: Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+   "url": "https://github.com/sherwinvishesh/clara",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "devtools",
+   "published": "2026-11-26",
+   "meta": {
+    "stars": 1059,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "topics": [
+     "agile",
+     "ai-agents",
+     "claude-code",
+     "cli",
+     "codex",
+     "coding-agents"
+    ],
+    "pushed": "2026-12-13"
+   },
+   "analysis": {
+    "id": "r799ef6f305",
+    "what_it_does": "Provides project management for software teams working with coding agents using a Markdown board in the repository, CLI, web board, and MCP.",
+    "applications": [
+     "Agile project management with coding agents",
+     "Task tracking via repository Markdown files"
+    ],
+    "advantages": [
+     "Integrates with coding agents via MCP",
+     "Uses repository Markdown for boards"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 4,
+    "relevance_reason": "Fits MultiMax's developer tooling and coding agent workflows.",
+    "implementation": "TypeScript"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "rb7d49b4f78",
+   "title": "hyscaler/HyScribe: HyScribe: Drop-in WordPress Rust replacement",
+   "url": "https://github.com/hyscaler/HyScribe",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "opensource",
+   "published": "2026-11-25",
+   "meta": {
+    "stars": 1017,
+    "license": "AGPL-3.0",
+    "language": "Rust",
+    "topics": [
+     "agpl",
+     "block-editor",
+     "blog",
+     "cms",
+     "drop-in-replacement",
+     "gutenberg"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "rb7d49b4f78",
+    "what_it_does": "Acts as a drop-in WordPress replacement written in Rust with block editor support.",
+    "applications": [
+     "Replacing WordPress for blogs and CMS sites",
+     "Rust-based web publishing"
+    ],
+    "advantages": [
+     "Rust implementation",
+     "Block editor and Gutenberg support"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): AGPL-3.0",
+    "cost_class": "open_source",
+    "relevance": 3,
+    "relevance_reason": "Useful for local-business websites and alternative CMS hosting.",
+    "implementation": "Rust"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r601e2d0380",
+   "title": "pibotspace/PiBot: Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, comp",
+   "url": "https://github.com/pibotspace/PiBot",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "opensource",
+   "published": "2026-11-21",
+   "meta": {
+    "stars": 1011,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "topics": [
+     "acp",
+     "agent-client-protocol",
+     "ai-agent",
+     "ai-team",
+     "antigravity",
+     "browser-automation"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "r601e2d0380",
+    "what_it_does": "Runs a local-first AI agent team on local computers with group chats, browser automation, and MCP support.",
+    "applications": [
+     "Local-first AI agent automation",
+     "Browser automation and team chat tasks"
+    ],
+    "advantages": [
+     "Local-first with no telemetry",
+     "Asks before risky actions"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 4,
+    "relevance_reason": "Aligns with MultiMax's automation agent and local execution goals.",
+    "implementation": "TypeScript"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r4f417a1839",
+   "title": "sherwinvishesh/Intelligent-Model-Router: Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+   "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "devtools",
+   "published": "2026-11-25",
+   "meta": {
+    "stars": 853,
+    "license": "Apache-2.0",
+    "language": "Python",
+    "topics": [
+     "ai",
+     "ai-agents",
+     "anthropic",
+     "claude",
+     "claude-code",
+     "cost-optimization"
+    ],
+    "pushed": "2026-12-15"
+   },
+   "analysis": {
+    "id": "r4f417a1839",
+    "what_it_does": "Scores prompts locally and routes them to the cheapest capable model to reduce costs.",
+    "applications": [
+     "Cost optimization for AI prompts",
+     "Model routing for application development"
+    ],
+    "advantages": [
+     "Reduces model costs significantly",
+     "Free and open-source"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 5,
+    "relevance_reason": "Directly supports zero-budget and cost-effective AI app building at MultiMax.",
+    "implementation": "Python"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r0409aa7346",
+   "title": "JJordan0C/owlr-ai: Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
+   "url": "https://github.com/JJordan0C/owlr-ai",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "devtools",
+   "published": "2026-12-07",
+   "meta": {
+    "stars": 828,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+     "ai-agents",
+     "ai-coding",
+     "claude-code",
+     "codex",
+     "coding-agents",
+     "developer-tools"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "r0409aa7346",
+    "what_it_does": "Replays and watches Claude Code and Codex edits live in VS Code grouped by prompt.",
+    "applications": [
+     "Monitoring live AI coding edits",
+     "Debugging AI agent code modifications"
+    ],
+    "advantages": [
+     "Live replay of edits in VS Code"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): MIT",
+    "cost_class": "open_source",
+    "relevance": 3,
+    "relevance_reason": "Helpful for tracking AI-assisted web and mobile app development.",
+    "implementation": "Rust"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "rb210dce0ed",
+   "title": "Exploit-Garbage/Plumb: Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+   "url": "https://github.com/Exploit-Garbage/Plumb",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "cyber",
+   "published": "2026-12-12",
+   "meta": {
+    "stars": 810,
+    "license": "Apache-2.0",
+    "language": "Python",
+    "topics": [
+     "0day",
+     "ai-security",
+     "appsec",
+     "autonomous-agents",
+     "codex",
+     "cybersecurity"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "rb210dce0ed",
+    "what_it_does": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software.",
+    "applications": [
+     "Cybersecurity vulnerability research",
+     "AppSec and autonomous threat testing"
+    ],
+    "advantages": [
+     "Real deployment and live RCE verification",
+     "Full reasoning traces"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 5,
+    "relevance_reason": "Directly enhances MultiMax's cybersecurity tooling initiatives.",
+    "implementation": "Python"
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r6b68b8662e",
+   "title": "StanislavV01/pdfctx: Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "url": "https://github.com/StanislavV01/pdfctx",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "ai",
+   "published": "2026-11-27",
+   "meta": {
+    "stars": 729,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "claude",
+     "document-retrieval",
+     "fastapi",
+     "financebench"
+    ],
+    "pushed": "2026-12-14"
+   },
+   "analysis": {
+    "id": "r6b68b8662e",
+    "what_it_does": "Document retrieval tool for AI agents supporting PDF, Word, PowerPoint, and HTML formats as a local MCP server.",
+    "applications": [
+     "AI agent document retrieval",
+     "FinanceBench benchmarking",
+     "Local context search"
+    ],
+    "advantages": [
+     "No LLM required at indexing",
+     "Fast ~50 ms search",
+     "High accuracy matching PageIndex"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): MIT",
+    "cost_class": "open_source",
+    "relevance": 5,
+    "relevance_reason": "Matches MultiMax's AI-assisted automation agent stack with local, zero-budget Python tooling.",
+    "implementation": "Deploy locally as an MCP server using Python."
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r1ec22cb467",
+   "title": "sresarehumantoo/ARTEX-CC: Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
+   "url": "https://github.com/sresarehumantoo/ARTEX-CC",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "cyber",
+   "published": "2026-11-21",
+   "meta": {
+    "stars": 622,
+    "license": "AGPL-3.0",
+    "language": "Go",
+    "topics": [
+     "ai-security",
+     "autonomous-pentesting",
+     "claude-code",
+     "cybersecurity",
+     "golang",
+     "mcp"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "r1ec22cb467",
+    "what_it_does": "Autonomous penetration testing platform for Claude Code featuring 71 MCP tools and a web UI.",
+    "applications": [
+     "Autonomous penetration testing",
+     "Cybersecurity evidence capture",
+     "Security auditing with Claude Code"
+    ],
+    "advantages": [
+     "71 MCP tools included",
+     "Dual-graph architecture",
+     "Multi-instance coordination"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): AGPL-3.0",
+    "cost_class": "open_source",
+    "relevance": 5,
+    "relevance_reason": "Directly aligns with MultiMax's cybersecurity tooling and AI agent workflows.",
+    "implementation": "Integrate with Claude Code and deploy using Go."
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "rb5846ab691",
+   "title": "HACKER2025998/cvedeck: Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV, EPSS, Exploit-DB, Metasploit, nuclei, ATT&CK, Vulhub, Claude assistant.",
+   "url": "https://github.com/HACKER2025998/cvedeck",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "cyber",
+   "published": "2026-12-05",
+   "meta": {
+    "stars": 496,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+     "ctf",
+     "cve",
+     "cybersecurity",
+     "exploit",
+     "mitre-attack",
+     "pentesting"
+    ],
+    "pushed": "2026-12-05"
+   },
+   "analysis": {
+    "id": "rb5846ab691",
+    "what_it_does": "Offline desktop library aggregating public vulnerabilities, exploits, and patches for pentesters.",
+    "applications": [
+     "Offline vulnerability research",
+     "CTF competitions",
+     "Security auditing"
+    ],
+    "advantages": [
+     "All public vulnerabilities in one offline library",
+     "Includes NVD, KEV, EPSS, Exploit-DB, and Metasploit",
+     "Claude assistant integration"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): MIT",
+    "cost_class": "open_source",
+    "relevance": 5,
+    "relevance_reason": "Useful offline library for MultiMax's cybersecurity tooling and threat intelligence.",
+    "implementation": "Install the offline desktop library built in Rust."
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r56562284a4",
+   "title": "mirabase/mirabase: Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+   "url": "https://github.com/mirabase/mirabase",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "ai",
+   "published": "2026-12-07",
+   "meta": {
+    "stars": 474,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "topics": [
+     "agent-memory",
+     "agentic-ai",
+     "ai-agents",
+     "ai-memory",
+     "claude-code",
+     "context-engineering"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "r56562284a4",
+    "what_it_does": "Agentic Dropbox allowing people and AI agents to share files, knowledge, and memory in one place.",
+    "applications": [
+     "Agentic file sharing",
+     "AI memory management",
+     "Context engineering for agents"
+    ],
+    "advantages": [
+     "Centralized file and memory sharing",
+     "Provides precise context to each agent"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 4,
+    "relevance_reason": "Fits MultiMax's AI-assisted app building and agent memory management stacks.",
+    "implementation": "Deploy using TypeScript."
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r3462c9f267",
+   "title": "clipy-recorder/video-to-markdown: Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+   "url": "https://github.com/clipy-recorder/video-to-markdown",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "ai",
+   "published": "2026-12-06",
+   "meta": {
+    "stars": 461,
+    "license": "Apache-2.0",
+    "language": "Shell",
+    "topics": [
+     "ai-agents",
+     "arec",
+     "claude-code",
+     "cli",
+     "clipy",
+     "codex"
+    ],
+    "pushed": "2026-12-06"
+   },
+   "analysis": {
+    "id": "r3462c9f267",
+    "what_it_does": "Converts videos from YouTube, Loom, or MP4 into Markdown transcripts with key moments and screenshots.",
+    "applications": [
+     "Video to Markdown conversion",
+     "AI agent context generation",
+     "Transcript and screenshot extraction"
+    ],
+    "advantages": [
+     "No account required",
+     "Open source",
+     "Timestamped transcripts and key moments"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 4,
+    "relevance_reason": "Useful for ingestion pipelines in MultiMax's AI-assisted web and mobile apps.",
+    "implementation": "Run the open-source tool via Shell or CLI."
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  },
+  {
+   "id": "r4d1d803af6",
+   "title": "adramelech/MyXterm: Free, open-source SSH client and connection manager for macOS, Windows and Linux: tabbed SSH, Telnet and serial, SFTP panel and commander, tunnels, X11, RDP and VNC in a tab. Rust + GPUI.",
+   "url": "https://github.com/adramelech/MyXterm",
+   "source": "GitHub",
+   "trust": "primary",
+   "category": "cloud",
+   "published": "2026-11-27",
+   "meta": {
+    "stars": 301,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+     "cross-platform",
+     "devops",
+     "gpui",
+     "mobaxterm-alternative",
+     "network-engineering",
+     "open-source"
+    ],
+    "pushed": "2026-12-17"
+   },
+   "analysis": {
+    "id": "r4d1d803af6",
+    "what_it_does": "Free, open-source cross-platform SSH client and connection manager with various protocols.",
+    "applications": [
+     "Remote server management",
+     "Network engineering",
+     "Tunneling and session management"
+    ],
+    "advantages": [
+     "Cross-platform support for macOS, Windows, and Linux",
+     "Tabbed SSH, Telnet, SFTP, RDP, and VNC",
+     "Built with Rust and GPUI"
+    ],
+    "limitations": [
+     "not stated in source"
+    ],
+    "license_pricing": "License (from source metadata): Apache-2.0",
+    "cost_class": "open_source",
+    "relevance": 3,
+    "relevance_reason": "Handy developer tool for managing infrastructure in MultiMax's deployment workflows.",
+    "implementation": "Install the precompiled binary or build from source using Rust."
+   },
+   "link": {
+    "status": "OK",
+    "http": 206
+   }
+  }
+ ],
+ "ideas": [
+  {
+   "title": "ModelRouter Proxy",
+   "category": "developer_utility",
+   "problem": "Developers waste significant budget by routing easy LLM prompts to expensive flagship models.",
+   "solution": "A lightweight local router and proxy that scores prompt complexity and forwards requests to the cheapest capable model.",
+   "audience": "Developers and small teams building AI-assisted apps on a tight budget.",
+   "features": [
+    "Local prompt complexity scoring",
+    "Dynamic model routing",
+    "Cost-saving analytics dashboard",
+    "OpenAI-compatible API proxy"
+   ],
+   "stack": [
+    "Python",
+    "FastAPI",
+    "Transformers",
+    "Docker"
+   ],
+   "complexity": "medium",
+   "free_alternatives": [
+    "LiteLLM (unverified)",
+    "OpenRouter free tiers (unverified)"
+   ],
+   "monetization": "Open-source core with hosted multi-tenant tier.",
+   "based_on": [
+    "r4f417a1839"
+   ],
+   "scores": {
+    "demand": 5,
+    "feasibility": 4,
+    "differentiation": 4,
+    "fit": 5
+   },
+   "total": 4.55,
+   "verdict": "worth developing"
+  },
+  {
+   "title": "RepoBoard Agent",
+   "category": "productivity",
+   "problem": "Software teams using AI coding agents lack unified project boards that both humans and autonomous agents can read and edit seamlessly.",
+   "solution": "A project management tool that stores tasks as Markdown in the git repository, controllable via CLI, web UI, and MCP for coding agents.",
+   "audience": "Development teams working alongside AI coding agents like Claude Code.",
+   "features": [
+    "Git-native Markdown boards",
+    "CLI task management",
+    "MCP integration for AI agents",
+    "Lightweight web dashboard"
+   ],
+   "stack": [
+    "JavaScript",
+    "Node.js",
+    "Markdown",
+    "Tailwind CSS"
+   ],
+   "complexity": "low",
+   "free_alternatives": [
+    "GitHub Issues (unverified)",
+    "Linear (unverified)"
+   ],
+   "monetization": "Open-source with premium cloud sync features.",
+   "based_on": [
+    "r799ef6f305",
+    "r1ec22cb467"
+   ],
+   "scores": {
+    "demand": 4,
+    "feasibility": 5,
+    "differentiation": 4,
+    "fit": 5
+   },
+   "total": 4.5,
+   "verdict": "worth developing"
+  },
+  {
+   "title": "PrivacyBroker Agent",
+   "category": "automation",
+   "problem": "People's personal data is constantly harvested by data brokers, making manual opt-out requests tedious and time-consuming.",
+   "solution": "A Python automation agent running on GitHub Actions that periodically sends automated opt-out and deletion requests to major data brokers.",
+   "audience": "Privacy-conscious individuals and local businesses wanting to protect employee data.",
+   "features": [
+    "Automated opt-out request generator",
+    "Scheduled runs via GitHub Actions",
+    "Status tracking dashboard",
+    "Email integration for confirmations"
+   ],
+   "stack": [
+    "Python",
+    "GitHub Actions",
+    "Requests",
+    "SQLite"
+   ],
+   "complexity": "low",
+   "free_alternatives": [
+    "DeleteMe (unverified)",
+    "Incogni (unverified)"
+   ],
+   "monetization": "Donation-ware or open-source self-hosted model with premium managed scheduling.",
+   "based_on": [
+    "r91b0d57339"
+   ],
+   "scores": {
+    "demand": 4,
+    "feasibility": 5,
+    "differentiation": 3,
+    "fit": 5
+   },
+   "total": 4.3,
+   "verdict": "worth developing"
+  },
+  {
+   "title": "DocContext MCP",
+   "category": "developer_utility",
+   "problem": "AI agents struggle with slow or inaccurate document context retrieval across diverse formats like PDF, Word, and PowerPoint.",
+   "solution": "A local Model Context Protocol (MCP) server providing fast document indexing and retrieval without requiring costly LLM index generation.",
+   "audience": "AI application developers and knowledge workers.",
+   "features": [
+    "Local MCP server interface",
+    "Multi-format support (PDF, PPTX, DOCX, HTML)",
+    "Sub-50ms search retrieval",
+    "Zero-LLM indexing cost"
+   ],
+   "stack": [
+    "Python",
+    "MCP SDK",
+    "SQLite",
+    "FastAPI"
+   ],
+   "complexity": "medium",
+   "free_alternatives": [
+    "LangChain Document Loaders (unverified)",
+    "LlamaIndex (unverified)"
+   ],
+   "monetization": "Free open-source project with enterprise support packages.",
+   "based_on": [
+    "r6b68b8662e"
+   ],
+   "scores": {
+    "demand": 4,
+    "feasibility": 4,
+    "differentiation": 4,
+    "fit": 5
+   },
+   "total": 4.25,
+   "verdict": "worth developing"
+  },
+  {
+   "title": "VideoMarkdown Agent",
+   "category": "ai_application",
+   "problem": "Converting instructional videos or meetings into useful context for AI agents is tedious and lacks structured screenshots.",
+   "solution": "A zero-account tool that converts YouTube, Loom, or MP4 videos into timestamped Markdown transcripts complete with key moments and screenshots.",
+   "audience": "Content creators, researchers, and AI developers building context pipelines.",
+   "features": [
+    "Video source ingestion (YouTube, Loom, MP4)",
+    "Timestamped transcript generation",
+    "Automatic key moment screenshot capture",
+    "Markdown export"
+   ],
+   "stack": [
+    "Python",
+    "FastAPI",
+    "FFmpeg",
+    "OpenAI Whisper"
+   ],
+   "complexity": "medium",
+   "free_alternatives": [
+    "MacWhisper (unverified)",
+    "Supadata (unverified)"
+   ],
+   "monetization": "Open-source self-hosted tool with hosted usage caps.",
+   "based_on": [
+    "r3462c9f267",
+    "rd7c31a9336"
+   ],
+   "scores": {
+    "demand": 3,
+    "feasibility": 4,
+    "differentiation": 3,
+    "fit": 4
+   },
+   "total": 3.5,
+   "verdict": "watch / validate first"
+  },
+  {
+   "title": "SpeedProfiler Agent",
+   "category": "developer_utility",
+   "problem": "Identifying and fixing performance bottlenecks in codebases is time-consuming and hard to verify automatically.",
+   "solution": "A CLI and MCP tool that profiles slow commands, tests code optimizations in a private copy, and proves time and memory savings with diffs.",
+   "audience": "Software engineers and performance optimization specialists.",
+   "features": [
+    "Command performance profiling",
+    "Automated code experimentation sandbox",
+    "Time and memory savings verification",
+    "Git diff generation"
+   ],
+   "stack": [
+    "Python",
+    "CLI",
+    "Docker",
+    "Git"
+   ],
+   "complexity": "high",
+   "free_alternatives": [
+    "cProfile (unverified)",
+    "py-spy (unverified)"
+   ],
+   "monetization": "Open-source tool with paid enterprise reporting extensions.",
+   "based_on": [
+    "r3400785e00"
+   ],
+   "scores": {
+    "demand": 4,
+    "feasibility": 3,
+    "differentiation": 4,
+    "fit": 4
+   },
+   "total": 3.35,
+   "verdict": "watch / validate first"
+  },
+  {
+   "title": "AgentFiles Drive",
+   "category": "cloud_tool",
+   "problem": "Sharing files and memory between human team members and multiple AI agents is fragmented across disjointed storage tools.",
+   "solution": "An agentic file sharing storage system that ingests files and exposes precise, indexed context memories directly to authorized AI agents.",
+   "audience": "Teams building collaborative workflows with autonomous AI agents.",
+   "features": [
+    "Unified file dropzone",
+    "Automatic agent context indexing",
+    "Granular access permissions",
+    "Local-first storage option"
+   ],
+   "stack": [
+    "Python",
+    "FastAPI",
+    "SQLite",
+    "Tailwind CSS"
+   ],
+   "complexity": "medium",
+   "free_alternatives": [
+    "Dropbox (unverified)",
+    "Google Drive (unverified)"
+   ],
+   "monetization": "Freemium SaaS with self-hosted open-source core.",
+   "based_on": [
+    "r56562284a4"
+   ],
+   "scores": {
+    "demand": 3,
+    "feasibility": 3,
+    "differentiation": 3,
+    "fit": 4
+   },
+   "total": 3.25,
+   "verdict": "watch / validate first"
+  },
+  {
+   "title": "TailRemote Desktop",
+   "category": "cybersecurity_tool",
+   "problem": "Existing remote desktop solutions are bloated, insecure, or laggy when managing remote or edge infrastructure.",
+   "solution": "An ultra-lightweight native remote desktop host operating securely over Tailscale and local networks with ultra-low latency.",
+   "audience": "System administrators, pentesters, and remote developers.",
+   "features": [
+    "Sub-MB native host application",
+    "Ultra-low latency streaming",
+    "Tailscale and LAN native support",
+    "Secure encrypted tunneling"
+   ],
+   "stack": [
+    "Python",
+    "C++",
+    "Tailscale API",
+    "WebRTC"
+   ],
+   "complexity": "high",
+   "free_alternatives": [
+    "RustDesk (unverified)",
+    "TeamViewer free (unverified)"
+   ],
+   "monetization": "Dual-license open source for personal use, commercial license for enterprises.",
+   "based_on": [
+    "rbade10cbbb"
+   ],
+   "scores": {
+    "demand": 4,
+    "feasibility": 2,
+    "differentiation": 3,
+    "fit": 3
+   },
+   "total": 2.65,
+   "verdict": "not now"
+  }
+ ],
+ "dropped_dead_links": []
+}
