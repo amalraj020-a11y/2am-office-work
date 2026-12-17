@@ -1,0 +1,19 @@
+{
+  "entries": [
+    {
+      "slug": "a-very-big-sum",
+      "title": "A Very Big Sum",
+      "url": "https://www.hackerrank.com/challenges/a-very-big-sum/problem",
+      "date_ist": "2026-12-18",
+      "language": "python",
+      "verified_locally": true,
+      "tests_passed": 3,
+      "submission_status": "NOT_SUBMITTED",
+      "accepted_on_platform": false,
+      "provider": "gemini",
+      "model": "gemini-3.8-flash",
+      "solution_path": "solutions/python/hackerrank-a-very-big-sum.py",
+      "job_key": "hackerrank:2026-12-18"
+    }
+  ]
+}
