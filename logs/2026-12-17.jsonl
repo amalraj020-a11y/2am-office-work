@@ -45,3 +45,13 @@
 {"ts": "2026-12-17T21:44:46+00:00", "job": "99257278237a", "level": "INFO", "msg": "batch 3: 6/6 items validated", "data": null}
 {"ts": "2026-12-17T21:44:51+00:00", "job": "99257278237a", "level": "INFO", "msg": "links: Counter({'OK': 24}); dropped 0 dead", "data": null}
 {"ts": "2026-12-17T21:45:00+00:00", "job": "99257278237a", "level": "INFO", "msg": "END ai_research status=COMPLETED provider=gemini :: Research report 2026-12-18-2: 24 verified items from 13 sources, 7 ranked ideas, 0 dead links dropped.", "data": null}
+{"ts": "2026-12-17T23:39:17+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-18T05:09:17.899979+05:30 IST: 2 due slot(s): report_am:2026-12-18, ai_research:2026-12-18", "data": null}
+{"ts": "2026-12-17T23:39:17+00:00", "job": "29904a9572fd", "level": "INFO", "msg": "START report_am slot=2026-12-18T02:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-17T23:39:17+00:00", "job": "29904a9572fd", "level": "INFO", "msg": "daily report built", "data": {"path": "/home/runner/work/2am-office-work/2am-office-work/.amala-run/reports/2026-12-18-AM.txt"}}
+{"ts": "2026-12-17T23:39:17+00:00", "job": "29904a9572fd", "level": "INFO", "msg": "whatsapp: NOT_CONFIGURED (missing secrets: WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TO)", "data": null}
+{"ts": "2026-12-17T23:39:17+00:00", "job": "29904a9572fd", "level": "INFO", "msg": "END report_am status=PARTIALLY_COMPLETED provider=None :: Report built; WhatsApp NOT_CONFIGURED: missing secrets: WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TO. Not delivered.", "data": null}
+{"ts": "2026-12-17T23:39:17+00:00", "job": null, "level": "INFO", "msg": "skip ai_research:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-17T23:39:17+00:00", "job": null, "level": "INFO", "msg": "session report cyber_night:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-17T23:39:17+00:00", "job": null, "level": "INFO", "msg": "session report hackerrank:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-17T23:39:17+00:00", "job": null, "level": "INFO", "msg": "session report ai_research:2026-12-18:manual-test-1: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-17T23:39:17+00:00", "job": null, "level": "INFO", "msg": "session report ai_research:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
