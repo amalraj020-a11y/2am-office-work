@@ -16,6 +16,7 @@ case "${1:-}" in
       mkdir -p "$DIR"; git -C "$DIR" init --quiet -b amala-state; git -C "$DIR" remote add origin "$REPO_URL"
     fi ;;
   push)
+    python3 -m amala --state-dir "$DIR" audit-state || { echo "state NOT pushed: privacy audit failed" >&2; exit 3; }
     cd "$DIR"
     git config user.name 'amala-state'; git config user.email 'amala-state@users.noreply.github.com'
     git add -A

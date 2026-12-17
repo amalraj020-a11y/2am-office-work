@@ -1,3 +1,4 @@
+# Superseded by the Amala scheduler (amala-scheduler.yml, 01:00 IST HackerRank). Kept for manual runs.
 name: Hackarang daily practice
 
 on:
@@ -8,9 +9,6 @@ on:
       - 'automation/scheduler/**'
       - 'automation/execution/**'
       - 'automation/github-sync/**'
-  schedule:
-    - cron: '30 20 * * *' # 02:00 Asia/Kolkata
-    - cron: '30 8 * * *'  # 14:00 Asia/Kolkata
   workflow_dispatch:
     inputs:
       session:

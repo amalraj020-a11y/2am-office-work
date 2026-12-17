@@ -50,3 +50,20 @@ Variables (not secrets): `AMALA_DEEPSEEK_FREE_OK`, `AMALA_ALLOW_PAID`.
 - The default `GITHUB_TOKEN` only writes to this repository. Authoring a commit as Raj-max-pixal sets the identity;
   pushing into a repository owned by Raj-max-pixal would need a separate token (`RAJ_GITHUB_TOKEN`, not yet used).
 - The existing `daily-practice.yml` and `hackerrank-practice.yml` still fire at 02:00 and 14:00 IST. They are independent of Amala.
+
+## Update 2026-12-18: LeetCode, QA, operational safety
+- **Canonical repository:** `amalraj020-a11y/2am-office-work` (the old name `Hackerrang-ai` redirects). No other repository exists or is needed.
+- **LeetCode (13:00 IST, Raj-max-pixal):** `amala/departments/leetcode.py`, catalog `config/leetcode-catalog.json` built by
+  `scripts/build_leetcode_catalog.py` (own-words summaries; expected outputs from independent brute-force references, never from the AI).
+  Records `submission_status=NOT_SUBMITTED` and `leetcode_acceptance=UNVERIFIED`; never logs in or touches CAPTCHAs/contests.
+- **QA (15:00 IST, Raj-max-pixal):** `amala/departments/qa_maintenance.py` + `amala/qa/`. Rotates through the owner's public repos
+  (`config/qa.json`). Static checks, OSV.dev dependency advisories, deployment availability, latest Actions result, unit tests for trusted repos only.
+  Fixes are PRs, never direct pushes. Issues/PRs in other repos need the `RAJ_GITHUB_TOKEN` secret; without it findings are reported as NOT_FILED.
+  Possible secrets are counted but never published (value or location).
+- **Public-state guard:** `python -m amala audit-state` runs before every `amala-state` push and aborts it if an email, phone number, secret or
+  `[[PRIVATE]]` marker is present in any file or database column.
+- **Private store for client/outreach data:** `amala/private_store.py`. Business-development departments must call `get_private_store()`;
+  with no `AMALA_PRIVATE_STORE` secret the job is BLOCKED (never falls back to public storage). Dev backend is SQLite outside any git tree.
+  Recommended production backend: free-tier Postgres (Neon or Supabase, TLS) or the Google Drive workbook once connected; Postgres backend is not implemented yet.
+- **Old workflows:** `daily-practice.yml` and `hackerrank-practice.yml` no longer run on a schedule (both were failing every run); manual dispatch still works.
+- **AWS:** disabled in `config/amala.json`; a test fails if any AWS credential/SDK reference appears in Amala code or workflows.

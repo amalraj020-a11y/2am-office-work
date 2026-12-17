@@ -98,6 +98,16 @@ def cmd_probe(args) -> int:
     return 0 if any(r["result"] == "OK" for r in rows) else 1
 
 
+def cmd_audit_state(args) -> int:
+    from .privacy import audit_state_dir
+    directory = Path(args.state_dir or ".amala-state")
+    problems = audit_state_dir(directory)
+    for item in problems:
+        print(f"PRIVACY VIOLATION in public state: {item['kind']} in {item['file']} ({item['where']})")  # never prints the content
+    print("state audit: " + ("FAILED, refusing to publish" if problems else "clean"))
+    return 3 if problems else 0
+
+
 def cmd_plan(args) -> int:
     cfg = load_config(state_dir=args.state_dir)
     for dept in sorted(cfg.departments.values(), key=lambda d: d.ist_time):
@@ -128,6 +138,7 @@ def main(argv=None) -> int:
     r = sub.add_parser("run"); r.add_argument("department"); r.add_argument("--date"); r.add_argument("--now"); r.add_argument("--force", action="store_true"); r.add_argument("--dry-run", action="store_true"); r.set_defaults(fn=cmd_run)
     h = sub.add_parser("health"); h.add_argument("--now"); h.set_defaults(fn=cmd_health)
     sub.add_parser("probe").set_defaults(fn=cmd_probe)
+    sub.add_parser("audit-state").set_defaults(fn=cmd_audit_state)
     sub.add_parser("plan").set_defaults(fn=cmd_plan)
     i = sub.add_parser("identity"); i.add_argument("department"); i.set_defaults(fn=cmd_identity)
     c = sub.add_parser("commit-outputs"); c.add_argument("--no-push", action="store_true"); c.set_defaults(fn=cmd_commit)

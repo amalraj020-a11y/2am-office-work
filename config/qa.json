@@ -1,0 +1,11 @@
+{
+  "owners": ["Raj-max-pixal"],
+  "extra_repos": ["amalraj020-a11y/2am-office-work"],
+  "exclude": ["Raj-max-pixal/Raj-max-pixal"],
+  "deployments": {"Raj-max-pixal/Raj-max-pixal.github.io": "https://raj-max-pixal.github.io/"},
+  "autofix_repos": [],
+  "file_issues": true,
+  "max_repos_per_run": 6,
+  "run_tests_for": ["amalraj020-a11y/2am-office-work"],
+  "slow_response_seconds": 4
+}

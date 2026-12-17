@@ -1,9 +1,7 @@
+# Scheduled runs retired: they failed on every run because HACKERRANK_STORAGE_STATE_B64 is not configured, and overlapped Amala. Kept for manual runs.
 name: HackerRank public practice
 
 on:
-  schedule:
-    - cron: '30 20 * * *' # 02:00 Asia/Kolkata
-    - cron: '30 8 * * *'  # 14:00 Asia/Kolkata
   workflow_dispatch:
     inputs:
       session:
