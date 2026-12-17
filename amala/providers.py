@@ -177,7 +177,7 @@ def probe_all(providers: list[Provider], transport: Callable = urllib_transport)
                 except (ValueError, AttributeError):
                     pass
                 row["result"] = f"HTTP_{http.status}_{err.kind.upper()}"
-                row["detail"] = redact(detail)[:160]
+                row["detail"] = redact(detail.replace(p.api_key, "[REDACTED]") if p.api_key else detail)[:160]
             except ProviderError as err:
                 row["result"] = f"{err.kind.upper()}"; row["detail"] = redact(err)[:120]
         rows.append(row)
