@@ -17,3 +17,10 @@
   generated "A Very Big Sum", 3/3 tests passed, commit a72ddf6 authored as Raj-max-pixal and pushed by Actions.
 - Added LeetCode (17 problems / 89 tests) and QA departments, public-state privacy audit, private-store interface, retired old cron workflows.
 - Tests: 76+ passing across test_amala, test_core, test_leetcode, test_qa, test_ops_safety.
+
+## 2026-12-18 - 03:00 AI research department
+- `amala/research/sources.py`: 8 real collectors (Hacker News, GitHub new repos + releases, Hugging Face, arXiv, 11 RSS/Atom feeds, CISA KEV, DEV). Each source's outcome is recorded; a dead source degrades the run but never hides.
+- `amala/research/pipeline.py`: category-capped selection, dedup index, AI analysis (schema-validated, URLs stripped, license facts from metadata), link re-fetch, evidence-based ranked ideas, quality gate.
+- `amala/departments/research.py`: COMPLETED only if the gate in `config/research.json` is met; otherwise PARTIALLY_COMPLETED (gaps listed) / FAILED / BLOCKED. Items enter the index only after analysis AND a reachable link.
+- Output: `research/reports/DATE.md`, `research/data/DATE.json`, `research/index.json`, `research/INDEX.md`; committed as Raj-max-pixal.
+- Tests: `tests/test_research.py` (18).

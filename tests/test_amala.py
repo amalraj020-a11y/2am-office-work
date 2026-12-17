@@ -82,7 +82,7 @@ class SchedulerTests(Base):
 
     def test_next_slots(self):
         nxt = next_slots(self.cfg, utc("2026-12-17T19:35:00+00:00"), 2)
-        self.assertEqual([s.department.id for s in nxt], ["report_am", "leetcode"])
+        self.assertEqual([s.department.id for s in nxt], ["report_am", "ai_research"])
 
 
 class StateTests(Base):
