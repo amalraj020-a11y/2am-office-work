@@ -64,7 +64,11 @@ def cmd_run(args) -> int:
     if args.force:
         state.clear_provider_blocks()  # a manual override also re-tests providers an earlier run had circuit-broken
     job = run_slot(cfg, state, chain, slot, log, repo=ROOT, now=_now(args), force=args.force, dry_run=args.dry_run)
-    print(json.dumps(job and {"job": job["job_key"], "status": job["status"], "error": job["error"]}, default=str))
+    if job is None:
+        prior = state.get(slot.job_key)
+        print(json.dumps({"job": slot.job_key, "status": "NOT_RUN", "reason": "duplicate protection: " + (f"already {prior['status']}" if prior else "claim refused (running, retry window or attempt limit)")}))
+    else:
+        print(json.dumps({"job": job["job_key"], "status": job["status"], "error": job["error"]}, default=str))
     return 0 if job and job["status"] not in ("FAILED",) else (0 if job is None else 1)
 
 
