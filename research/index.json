@@ -143,6 +143,150 @@
    "title": "adramelech/MyXterm: Free, open-source SSH client and connection manager for macOS, Windows and Linux: tabbed SSH, Telnet",
    "first_seen": "2026-12-18",
    "report": "2026-12-18"
+  },
+  "r4e3134df7e": {
+   "url": "https://github.com/clipy-recorder/clipy",
+   "title": "clipy-recorder/clipy: Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, C",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r0e2b4dd20c": {
+   "url": "https://github.com/priyankavergadia/fde-cookbook",
+   "title": "priyankavergadia/fde-cookbook: How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnab",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r4222cca3c5": {
+   "url": "https://github.com/brunnojob/stackatlas",
+   "title": "brunnojob/stackatlas: Local-first developer control plane & context-switching cockpit. Pick up any project where you lef",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "re863bb2492": {
+   "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+   "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "rf24c876780": {
+   "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.6",
+   "title": "n8n-io/n8n n8n@3.6.6",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r242cb4e120": {
+   "url": "https://github.com/dedimendoza/nsa-ghidra",
+   "title": "dedimendoza/nsa-ghidra: Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries an",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r43c0f01b1d": {
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r3684b3632d": {
+   "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+   "title": "vercel/next.js v16.5.3",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "ra0beaac744": {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "title": "GPT-6.3 Astra",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "rc46a3b3e48": {
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "raddad6b83a": {
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "title": "unsloth/Qwen4-35B-A3B-GGUF (model)",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r7ae2946bb0": {
+   "url": "https://wisdomtable.ai/",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r91250821b1": {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
+   "title": "langchain-ai/langgraph langgraph==1.3.4",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r7379159793": {
+   "url": "https://openai.com/index/global-post-election-report",
+   "title": "Global post-election report",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "rb051117816": {
+   "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+   "title": "A year in milliseconds: 2026 Radar Year in Review",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r4327b527c5": {
+   "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+   "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r1287e8d379": {
+   "url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
+   "title": "langgenius/dify v1.21.0",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r5f9eac6d62": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r66e7b70f03": {
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r671670422a": {
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+   "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "rf01895ac66": {
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (model)",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r3bf7f4bcff": {
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r727ba521d5": {
+   "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+   "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
+  },
+  "r538ea0451c": {
+   "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+   "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+   "first_seen": "2026-12-18",
+   "report": "2026-12-18"
   }
  },
  "reports": [
@@ -152,6 +296,13 @@
    "ideas": 8,
    "top_idea": "ModelRouter Proxy",
    "complete": false
+  },
+  {
+   "date": "2026-12-18-2",
+   "items": 24,
+   "ideas": 7,
+   "top_idea": "ClipyAgent Bug Automator",
+   "complete": true
   }
  ]
 }
