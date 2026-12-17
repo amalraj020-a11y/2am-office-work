@@ -1,0 +1,89 @@
+name: Amala scheduler
+
+# One workflow serves all 14 IST slots. Every trigger runs `amala tick`, which executes any slot that is due
+# (catches up if GitHub delays the cron), skips anything already finished, and records the outcome.
+on:
+  schedule:
+    - cron: '30 18 * * *'  # 00:00 IST cyber_night (department not built; tick skips it)
+    - cron: '30 19 * * *'  # 01:00 IST hackerrank
+    - cron: '30 20 * * *'  # 02:00 IST report_am
+    - cron: '30 21 * * *'  # 03:00 IST ai_research (department not built; tick skips it)
+    - cron: '30 3 * * *'  # 09:00 IST bizdev_am (department not built; tick skips it)
+    - cron: '30 4 * * *'  # 10:00 IST localweb_am (department not built; tick skips it)
+    - cron: '30 5 * * *'  # 11:00 IST app_dev (department not built; tick skips it)
+    - cron: '30 6 * * *'  # 12:00 IST cyber_day (department not built; tick skips it)
+    - cron: '30 7 * * *'  # 13:00 IST leetcode (department not built; tick skips it)
+    - cron: '30 8 * * *'  # 14:00 IST report_pm
+    - cron: '30 9 * * *'  # 15:00 IST qa_maintenance (department not built; tick skips it)
+    - cron: '30 15 * * *'  # 21:00 IST bizdev_pm (department not built; tick skips it)
+    - cron: '30 16 * * *'  # 22:00 IST localweb_pm (department not built; tick skips it)
+    - cron: '30 17 * * *'  # 23:00 IST web_dev (department not built; tick skips it)
+  workflow_dispatch:
+    inputs:
+      department:
+        description: Optional department id to run now (blank = whatever is due)
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: amala-state
+  cancel-in-progress: false
+
+env:
+  AMALA_STATE_DIR: .amala-state
+  GITHUB_REPOSITORY: ${{ github.repository }}
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore persistent state
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/amala_state.sh pull
+      - name: Run due departments
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEEK }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AMALA_DEEPSEEK_FREE_OK: ${{ vars.AMALA_DEEPSEEK_FREE_OK }}
+          AMALA_ALLOW_PAID: ${{ vars.AMALA_ALLOW_PAID }}
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_ID: ${{ secrets.WHATSAPP_PHONE_ID }}
+          WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+          ONLY: ${{ inputs.department }}
+        run: |
+          if [[ -n "$ONLY" ]]; then python -m amala run "$ONLY"; else python -m amala tick; fi
+      - name: Commit and push verified outputs (per-department GitHub identity)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m amala commit-outputs
+      - name: Persist state
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/amala_state.sh push
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: amala-logs-${{ github.run_id }}
+          path: .amala-state/logs
+          retention-days: 7
+          if-no-files-found: ignore

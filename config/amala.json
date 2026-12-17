@@ -1,0 +1,41 @@
+{
+  "timezone": "Asia/Kolkata",
+  "github_accounts": {
+    "raj": {"login": "Raj-max-pixal", "author_name": "Raj-max-pixal", "author_email": "256284238+Raj-max-pixal@users.noreply.github.com", "token_env": "RAJ_GITHUB_TOKEN"},
+    "amala": {"login": "amalraj020-a11y", "author_name": "amalraj020-a11y", "author_email": "amalraj020-a11y@users.noreply.github.com", "token_env": "AMALA_GITHUB_TOKEN"}
+  },
+  "scheduler": {
+    "go_live": "2026-12-18T02:00:00+05:30",
+    "catchup_hours": 6,
+    "missed_grace_minutes": 45,
+    "lock_minutes": 40,
+    "max_attempts": 3,
+    "failed_retry_minutes": 30,
+    "blocked_retry_minutes": 180,
+    "session_report_after_minutes": 55
+  },
+  "departments": [
+    {"id": "cyber_night",       "name": "Cybersecurity Operations: Night Shift",       "ist_time": "00:00", "github_account": "amala", "enabled": false, "module": "pending"},
+    {"id": "hackerrank",        "name": "HackerRank Coding Department",               "ist_time": "01:00", "github_account": "raj",   "enabled": true,  "module": "hackerrank", "timeout_s": 900},
+    {"id": "report_am",         "name": "WhatsApp Daily Report (AM)",                  "ist_time": "02:00", "github_account": "amala", "enabled": true,  "module": "daily_report", "timeout_s": 300},
+    {"id": "ai_research",       "name": "MultiMax AI Intelligence and Innovation Research", "ist_time": "03:00", "github_account": "raj", "enabled": false, "module": "pending"},
+    {"id": "bizdev_am",         "name": "Global Company Discovery and Business Development", "ist_time": "09:00", "github_account": "amala", "enabled": false, "module": "pending"},
+    {"id": "localweb_am",       "name": "Global Local Business Website Development",  "ist_time": "10:00", "github_account": "amala", "enabled": false, "module": "pending"},
+    {"id": "app_dev",           "name": "MultiMax Application Development",           "ist_time": "11:00", "github_account": "amala", "enabled": false, "module": "pending"},
+    {"id": "cyber_day",         "name": "Cybersecurity Operations: Day Shift",         "ist_time": "12:00", "github_account": "amala", "enabled": false, "module": "pending"},
+    {"id": "leetcode",          "name": "LeetCode Coding Department",                  "ist_time": "13:00", "github_account": "raj",   "enabled": false, "module": "pending"},
+    {"id": "report_pm",         "name": "WhatsApp Daily Report (PM)",                  "ist_time": "14:00", "github_account": "amala", "enabled": true,  "module": "daily_report", "timeout_s": 300},
+    {"id": "qa_maintenance",    "name": "MultiMax Quality Assurance and Maintenance",  "ist_time": "15:00", "github_account": "raj",   "enabled": false, "module": "pending"},
+    {"id": "bizdev_pm",         "name": "Global Company Discovery: Evening Shift",     "ist_time": "21:00", "github_account": "amala", "enabled": false, "module": "pending"},
+    {"id": "localweb_pm",       "name": "Global Local Business Website Development: Evening", "ist_time": "22:00", "github_account": "amala", "enabled": false, "module": "pending"},
+    {"id": "web_dev",           "name": "MultiMax Website Development",                "ist_time": "23:00", "github_account": "amala", "enabled": false, "module": "pending"}
+  ],
+  "providers": [
+    {"name": "gemini",   "env": "GEMINI_API_KEY",   "alt_env": "GEMINI",   "gate_env": null,                      "model_env": "GEMINI_MODEL",   "model": "gemini-3.8-flash"},
+    {"name": "groq",     "env": "GROQ_API_KEY",     "alt_env": "GROQ",     "gate_env": null,                      "model_env": "GROQ_MODEL",     "model": "openai/gpt-oss-20b"},
+    {"name": "deepseek", "env": "DEEPSEEK_API_KEY", "alt_env": "DEEPSEEK", "gate_env": "AMALA_DEEPSEEK_FREE_OK",   "model_env": "DEEPSEEK_MODEL", "model": "deepseek-chat"},
+    {"name": "openai",   "env": "OPENAI_API_KEY",   "alt_env": null,       "gate_env": "AMALA_ALLOW_PAID",        "model_env": "AMALA_OPENAI_MODEL", "model": "codex-mini-latest"},
+    {"name": "claude",   "env": "ANTHROPIC_API_KEY","alt_env": null,       "gate_env": "AMALA_ALLOW_PAID",        "model_env": "AMALA_CLAUDE_MODEL", "model": "claude-sonnet-5-5"},
+    {"name": "ollama",   "env": null,               "alt_env": null,       "gate_env": null,                      "model_env": "OLLAMA_MODEL",   "model": "qwen3"}
+  ]
+}

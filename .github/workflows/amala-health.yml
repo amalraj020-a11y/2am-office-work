@@ -1,0 +1,63 @@
+name: Amala health monitor
+
+# Hourly: detect missed schedules, failures, stuck jobs and exhausted AI quotas, and recover missed runs
+# (catch-up tick). A CRITICAL status fails this workflow, so GitHub's own failure notification reaches you.
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: amala-state
+  cancel-in-progress: false
+
+env:
+  AMALA_STATE_DIR: .amala-state
+  GITHUB_REPOSITORY: ${{ github.repository }}
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore persistent state
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/amala_state.sh pull
+      - name: Catch up anything missed (idempotent)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEEK }}
+          AMALA_DEEPSEEK_FREE_OK: ${{ vars.AMALA_DEEPSEEK_FREE_OK }}
+          AMALA_ALLOW_PAID: ${{ vars.AMALA_ALLOW_PAID }}
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_ID: ${{ secrets.WHATSAPP_PHONE_ID }}
+          WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+        run: python -m amala tick || true
+      - name: Commit and push verified outputs
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m amala commit-outputs
+      - name: Health check
+        id: health
+        run: python -m amala health | tee "$GITHUB_STEP_SUMMARY"
+      - name: Persist state
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/amala_state.sh push

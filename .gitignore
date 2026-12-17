@@ -4,3 +4,6 @@ node_modules/
 __pycache__/
 *.py[cod]
 
+.amala-run/
+.amala-state/
+.amala-local/

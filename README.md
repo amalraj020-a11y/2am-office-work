@@ -232,3 +232,6 @@ Project Repository: "Hackarang AI" (https://github.com/amalraj020-a11y/2am-offic
 ⭐ If you find this project interesting, consider starring the repository!
 
 Built to make consistent coding practice smarter, automated, and verifiable.
+
+## Amala scheduler
+The 14-department Amala system lives in `amala/` and runs from `.github/workflows/amala-scheduler.yml`. See [docs/amala-architecture.md](docs/amala-architecture.md).

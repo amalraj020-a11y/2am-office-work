@@ -1,0 +1,113 @@
+"""Command line: tick | run | health | plan | identity | commit-outputs | report."""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import sys
+import tempfile
+from pathlib import Path
+
+from . import gitpublish
+from .config import ROOT, load_config
+from .execlog import ExecLog
+from .health import health_check, write_health
+from .providers import Chain, build_providers
+from .reporting import send_due_session_reports
+from .runner import run_slot
+from .scheduler import Slot, due_slots, next_slots
+from .state import State
+from .timeutil import now_utc, parse_iso, slot_instant, to_ist
+
+
+def _setup(args):
+    sd = tempfile.mkdtemp(prefix="amala-dry-") if getattr(args, "dry_run", False) else args.state_dir
+    cfg = load_config(state_dir=sd)
+    state = State(cfg.state_dir)
+    log = ExecLog(state)
+    chain = Chain(build_providers(cfg.raw["providers"]), state=state)
+    return cfg, state, log, chain
+
+
+def _now(args) -> dt.datetime:
+    return parse_iso(args.now) if getattr(args, "now", None) else now_utc()
+
+
+def cmd_tick(args) -> int:
+    cfg, state, log, chain = _setup(args)
+    now = _now(args)
+    slots = due_slots(cfg, now)
+    if args.only:
+        slots = [s for s in slots if s.department.id == args.only]
+    log.info(f"tick at {to_ist(now).isoformat()} IST: {len(slots)} due slot(s): " + ", ".join(s.job_key for s in slots))
+    ran = []
+    for slot in slots:
+        job = run_slot(cfg, state, chain, slot, log, repo=ROOT, now=now, dry_run=args.dry_run)
+        if job is None:
+            log.info(f"skip {slot.job_key}: already done, locked or retry not yet due")
+        else:
+            ran.append(job)
+    if not args.dry_run:
+        send_due_session_reports(cfg, state, now_utc() if not args.now else now, log)
+    write_health(cfg, health_check(cfg, state, now))
+    bad = [j for j in ran if j["status"] == "FAILED"]
+    print(json.dumps({"ran": [{"job": j["job_key"], "status": j["status"]} for j in ran]}))
+    return 1 if bad else 0
+
+
+def cmd_run(args) -> int:
+    cfg, state, log, chain = _setup(args)
+    dept = cfg.departments[args.department]
+    day = dt.date.fromisoformat(args.date) if args.date else to_ist(_now(args)).date()
+    slot = Slot(dept, slot_instant(day, dept.ist_time))
+    job = run_slot(cfg, state, chain, slot, log, repo=ROOT, now=_now(args), force=args.force, dry_run=args.dry_run)
+    print(json.dumps(job and {"job": job["job_key"], "status": job["status"], "error": job["error"]}, default=str))
+    return 0 if job and job["status"] not in ("FAILED",) else (0 if job is None else 1)
+
+
+def cmd_health(args) -> int:
+    cfg, state, log, _ = _setup(args)
+    report = health_check(cfg, state, _now(args))
+    write_health(cfg, report)
+    print(json.dumps(report, indent=2))
+    return 1 if report["status"] == "CRITICAL" else 0
+
+
+def cmd_plan(args) -> int:
+    cfg = load_config(state_dir=args.state_dir)
+    for dept in sorted(cfg.departments.values(), key=lambda d: d.ist_time):
+        print(f"{dept.ist_time} IST  {dept.id:<15} {'ENABLED ' if dept.enabled else 'disabled'} account={cfg.accounts[dept.github_account]['login']}")
+    return 0
+
+
+def cmd_identity(args) -> int:
+    cfg = load_config(state_dir=args.state_dir)
+    acct = cfg.account_for(args.department)
+    print(json.dumps({"name": acct["author_name"], "email": acct["author_email"], "login": acct["login"]}))
+    return 0
+
+
+def cmd_commit(args) -> int:
+    cfg = load_config(state_dir=args.state_dir)
+    state = State(cfg.state_dir)
+    done = gitpublish.commit_outputs(cfg, state, ROOT, push=not args.no_push)
+    print(json.dumps([{k: v for k, v in d.items() if k != "paths"} for d in done], indent=2))
+    return 0
+
+
+def main(argv=None) -> int:
+    p = argparse.ArgumentParser(prog="amala")
+    p.add_argument("--state-dir", default=None)
+    sub = p.add_subparsers(dest="cmd", required=True)
+    t = sub.add_parser("tick"); t.add_argument("--now"); t.add_argument("--only"); t.add_argument("--dry-run", action="store_true"); t.set_defaults(fn=cmd_tick)
+    r = sub.add_parser("run"); r.add_argument("department"); r.add_argument("--date"); r.add_argument("--now"); r.add_argument("--force", action="store_true"); r.add_argument("--dry-run", action="store_true"); r.set_defaults(fn=cmd_run)
+    h = sub.add_parser("health"); h.add_argument("--now"); h.set_defaults(fn=cmd_health)
+    sub.add_parser("plan").set_defaults(fn=cmd_plan)
+    i = sub.add_parser("identity"); i.add_argument("department"); i.set_defaults(fn=cmd_identity)
+    c = sub.add_parser("commit-outputs"); c.add_argument("--no-push", action="store_true"); c.set_defaults(fn=cmd_commit)
+    args = p.parse_args(argv)
+    return args.fn(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
