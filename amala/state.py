@@ -60,7 +60,7 @@ class State:
                 status = row["status"]
                 if status == "RUNNING" and (row["lock_expires_at"] or "") > now_s and not force:
                     self.db.execute("ROLLBACK"); return None
-                if status in TERMINAL_OK and not force:
+                if status in TERMINAL_OK:  # even a manual force never re-runs finished work (no duplicate commits/messages)
                     self.db.execute("ROLLBACK"); return None
                 if status in RETRYABLE and not force:
                     if row["attempts"] >= max_attempts or (row["next_retry_at"] or "") > now_s:
@@ -126,6 +126,9 @@ class State:
         if row and (row["blocked_until"] or "") > iso(now):
             return dict(row)
         return None
+
+    def clear_provider_blocks(self) -> None:
+        self.db.execute("DELETE FROM provider_status")
 
     def provider_rows(self) -> list[dict]:
         return [dict(r) for r in self.db.execute("SELECT * FROM provider_status ORDER BY provider")]

@@ -24,6 +24,10 @@ on:
         description: Optional department id to run now (blank = whatever is due)
         required: false
         default: ''
+      probe:
+        description: Only probe AI providers and report which secrets exist (no jobs run)
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -68,8 +72,14 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
           ONLY: ${{ inputs.department }}
+          PROBE: ${{ inputs.probe }}
+          LEETCODE_SESSION_B64: ${{ secrets.LEETCODE_SESSION_B64 }}
+          HACKERRANK_STORAGE_STATE_B64: ${{ secrets.HACKERRANK_STORAGE_STATE_B64 }}
+          GEMINI_FALLBACK_MODEL: ${{ vars.GEMINI_FALLBACK_MODEL }}
         run: |
-          if [[ -n "$ONLY" ]]; then python -m amala run "$ONLY"; else python -m amala tick; fi
+          if [[ "$PROBE" == "true" ]]; then python -m amala probe
+          elif [[ -n "$ONLY" ]]; then python -m amala run "$ONLY" --force
+          else python -m amala tick; fi
       - name: Commit and push verified outputs (per-department GitHub identity)
         if: always()
         env:

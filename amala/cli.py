@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import os
 import sys
 import tempfile
 from pathlib import Path
@@ -17,7 +18,7 @@ from .reporting import send_due_session_reports
 from .runner import run_slot
 from .scheduler import Slot, due_slots, next_slots
 from .state import State
-from .timeutil import now_utc, parse_iso, slot_instant, to_ist
+from .timeutil import iso, now_utc, parse_iso, slot_instant, to_ist
 
 
 def _setup(args):
@@ -60,6 +61,8 @@ def cmd_run(args) -> int:
     dept = cfg.departments[args.department]
     day = dt.date.fromisoformat(args.date) if args.date else to_ist(_now(args)).date()
     slot = Slot(dept, slot_instant(day, dept.ist_time))
+    if args.force:
+        state.clear_provider_blocks()  # a manual override also re-tests providers an earlier run had circuit-broken
     job = run_slot(cfg, state, chain, slot, log, repo=ROOT, now=_now(args), force=args.force, dry_run=args.dry_run)
     print(json.dumps(job and {"job": job["job_key"], "status": job["status"], "error": job["error"]}, default=str))
     return 0 if job and job["status"] not in ("FAILED",) else (0 if job is None else 1)
@@ -71,6 +74,28 @@ def cmd_health(args) -> int:
     write_health(cfg, report)
     print(json.dumps(report, indent=2))
     return 1 if report["status"] == "CRITICAL" else 0
+
+
+def cmd_probe(args) -> int:
+    """Secret-safe connectivity check: which keys exist and what each provider answers. No state is changed."""
+    from .providers import probe_all
+    cfg = load_config(state_dir=args.state_dir)
+    rows = probe_all(build_providers(cfg.raw["providers"]))
+    lines = ["## Amala provider probe", "", "| Provider | Model | Key present | Paid gate | Result | Detail |", "|---|---|---|---|---|---|"]
+    lines += [f"| {r['provider']} | `{r['model']}` | {r['key_present']} | {r['paid_gate']} | **{r['result']}** | {r.get('detail', '')} |" for r in rows]
+    other = {n: bool(os.environ.get(n)) for n in ("WHATSAPP_TOKEN", "WHATSAPP_PHONE_ID", "WHATSAPP_TO", "SMTP_HOST", "SMTP_USER", "SMTP_PASS",
+                                                    "REPORT_EMAIL_TO", "HACKERRANK_STORAGE_STATE_B64", "LEETCODE_SESSION_B64")}
+    lines += ["", "Integration secrets present (values never printed): " + ", ".join(f"{k}={'yes' if v else 'NO'}" for k, v in other.items())]
+    text = "\n".join(lines)
+    print(text)
+    out = cfg.state_dir / "status"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "probe.json").write_text(json.dumps({"checked_at": iso(now_utc()), "providers": rows, "secrets_present": other}, indent=2) + "\n")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as handle:
+            handle.write(text + "\n")
+    return 0 if any(r["result"] == "OK" for r in rows) else 1
 
 
 def cmd_plan(args) -> int:
@@ -102,6 +127,7 @@ def main(argv=None) -> int:
     t = sub.add_parser("tick"); t.add_argument("--now"); t.add_argument("--only"); t.add_argument("--dry-run", action="store_true"); t.set_defaults(fn=cmd_tick)
     r = sub.add_parser("run"); r.add_argument("department"); r.add_argument("--date"); r.add_argument("--now"); r.add_argument("--force", action="store_true"); r.add_argument("--dry-run", action="store_true"); r.set_defaults(fn=cmd_run)
     h = sub.add_parser("health"); h.add_argument("--now"); h.set_defaults(fn=cmd_health)
+    sub.add_parser("probe").set_defaults(fn=cmd_probe)
     sub.add_parser("plan").set_defaults(fn=cmd_plan)
     i = sub.add_parser("identity"); i.add_argument("department"); i.set_defaults(fn=cmd_identity)
     c = sub.add_parser("commit-outputs"); c.add_argument("--no-push", action="store_true"); c.set_defaults(fn=cmd_commit)

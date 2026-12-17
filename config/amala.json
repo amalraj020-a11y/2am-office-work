@@ -31,7 +31,7 @@
     {"id": "web_dev",           "name": "MultiMax Website Development",                "ist_time": "23:00", "github_account": "amala", "enabled": false, "module": "pending"}
   ],
   "providers": [
-    {"name": "gemini",   "env": "GEMINI_API_KEY",   "alt_env": "GEMINI",   "gate_env": null,                      "model_env": "GEMINI_MODEL",   "model": "gemini-3.8-flash"},
+    {"name": "gemini",   "env": "GEMINI_API_KEY",   "alt_env": "GEMINI",   "gate_env": null,                      "model_env": "GEMINI_MODEL",   "model": "gemini-3.8-flash", "fallback_model_env": "GEMINI_FALLBACK_MODEL", "fallback_model": "gemini-3.5-flash-lite"},
     {"name": "groq",     "env": "GROQ_API_KEY",     "alt_env": "GROQ",     "gate_env": null,                      "model_env": "GROQ_MODEL",     "model": "openai/gpt-oss-20b"},
     {"name": "deepseek", "env": "DEEPSEEK_API_KEY", "alt_env": "DEEPSEEK", "gate_env": "AMALA_DEEPSEEK_FREE_OK",   "model_env": "DEEPSEEK_MODEL", "model": "deepseek-chat"},
     {"name": "openai",   "env": "OPENAI_API_KEY",   "alt_env": null,       "gate_env": "AMALA_ALLOW_PAID",        "model_env": "AMALA_OPENAI_MODEL", "model": "codex-mini-latest"},

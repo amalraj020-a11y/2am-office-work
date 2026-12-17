@@ -45,9 +45,11 @@ class ProvidersExhausted(Exception):
         super().__init__("; ".join(f"{a['provider']}:{a['outcome']}" for a in attempts))
 
 
-def urllib_transport(url: str, payload: dict, headers: dict, timeout: int = 90) -> dict:
+def urllib_transport(url: str, payload: dict, headers: dict, timeout: int = 60) -> dict:
     data = json.dumps(payload).encode("utf-8")
-    request = urllib.request.Request(url, data=data, headers={**headers, "Content-Type": "application/json"}, method="POST")
+    # Several providers (Groq via Cloudflare) reject urllib's default User-Agent with HTTP 403.
+    request = urllib.request.Request(url, data=data, method="POST", headers={
+        "User-Agent": "Amala-MultiMax/1.0", "Accept": "application/json", **headers, "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(request, timeout=timeout) as response:
             return json.loads(response.read(4_000_000).decode("utf-8"))
@@ -56,6 +58,9 @@ def urllib_transport(url: str, payload: dict, headers: dict, timeout: int = 90) 
         raise HttpError(error.code, error.read(2048).decode("utf-8", "replace"),
                         int(retry_after) if retry_after.isdigit() else None) from None
     except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as error:
+        reason = getattr(error, "reason", error)
+        if isinstance(error, TimeoutError) or isinstance(reason, TimeoutError) or "timed out" in str(reason):
+            raise ProviderError("transient", "timeout") from None
         raise ProviderError("unavailable", f"network: {type(error).__name__}") from None
     except json.JSONDecodeError:
         raise ProviderError("bad_response", "response was not JSON") from None
@@ -144,7 +149,39 @@ def build_providers(cfg_providers: list[dict], env: dict | None = None) -> list[
             key = env.get(item["env"]) or (env.get(item["alt_env"]) if item.get("alt_env") else None)
         model = env.get(item["model_env"]) or item["model"]
         out.append(Provider(item["name"], key or None, model, item.get("gate_env"), requires_key=bool(item.get("env"))))
+        fallback = env.get(item.get("fallback_model_env") or "") or item.get("fallback_model")
+        if fallback and fallback != model:  # same provider, second model: shares the provider's circuit breaker
+            out.append(Provider(item["name"], key or None, fallback, item.get("gate_env"), requires_key=bool(item.get("env"))))
     return out
+
+
+def probe_all(providers: list[Provider], transport: Callable = urllib_transport) -> list[dict]:
+    """One tiny request per configured provider. Reports key presence and outcome class, never secret values."""
+    rows = []
+    for p in providers:
+        row = {"provider": p.name, "model": p.model, "key_present": bool(p.api_key) if p.requires_key else "n/a",
+               "paid_gate": ("closed" if p.gated() else "open") if p.gate_env else "none"}
+        if not p.configured():
+            row["result"] = "NO_KEY"
+        elif p.gated():
+            row["result"] = "SKIPPED_PAID_GATE"
+        else:
+            try:
+                text = p.call([{"role": "user", "content": "Reply with exactly: PROBE_OK"}], transport)
+                row["result"] = "OK" if text and text.strip() else "EMPTY"
+            except HttpError as http:
+                err = classify(http)
+                detail = ""
+                try:
+                    detail = json.loads(http.body).get("error", {}).get("message", "") if http.body.startswith("{") else ""
+                except (ValueError, AttributeError):
+                    pass
+                row["result"] = f"HTTP_{http.status}_{err.kind.upper()}"
+                row["detail"] = redact(detail)[:160]
+            except ProviderError as err:
+                row["result"] = f"{err.kind.upper()}"; row["detail"] = redact(err)[:120]
+        rows.append(row)
+    return rows
 
 
 @dataclass
@@ -187,7 +224,8 @@ class Chain:
                 error = classify(http)
             except ProviderError as perr:
                 error = perr
-            if error.kind == "transient" and attempt < self.max_transient_retries:
+            limit = 1 if str(error) == "timeout" else self.max_transient_retries  # a hung provider is retried once only
+            if error.kind == "transient" and attempt < limit:
                 wait = min(error.retry_after or (2 ** attempt) * 2, 30)
                 self._note(provider, f"retry:{error.kind}:{redact(error)}", attempt=attempt + 1, wait=wait)
                 self.sleep(wait); continue

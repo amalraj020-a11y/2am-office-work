@@ -186,6 +186,12 @@ class ProviderTests(Base):
         self.assertEqual(sum("generativelanguage" in c[0] for c in calls2), 0)
         self.assertEqual(before, 1)
 
+    def test_manual_force_never_reruns_completed_work(self):
+        now = utc("2026-12-18T00:00:00+00:00")
+        self.state.claim(job_key="k", department="x", scheduled_at="t", github_account="a", run_id="r", now=now, lock_minutes=1, max_attempts=3)
+        self.state.finish("k", status="COMPLETED", result={}, error=None, now=now, provider=None, model=None, fallbacks=[], retry_minutes=None)
+        self.assertIsNone(self.state.claim(job_key="k", department="x", scheduled_at="t", github_account="a", run_id="r", now=now, lock_minutes=1, max_attempts=3, force=True))
+
     def test_final_fallback_ollama(self):
         chain, _ = self.chain({"generativelanguage": HttpError(401, ""), "groq": HttpError(401, "")})
         with mock.patch.dict(os.environ, {}, clear=False):
@@ -197,7 +203,36 @@ class ProviderTests(Base):
         provs = build_providers(self.cfg.raw["providers"], {"GEMINI": "abc", "GROQ_API_KEY": "def"})
         by = {p.name: p for p in provs}
         self.assertEqual(by["gemini"].api_key, "abc"); self.assertEqual(by["groq"].api_key, "def"); self.assertIsNone(by["claude"].api_key)
-        self.assertEqual([p.name for p in provs], ["gemini", "groq", "deepseek", "openai", "claude", "ollama"])
+        self.assertEqual([p.name for p in provs], ["gemini", "gemini", "groq", "deepseek", "openai", "claude", "ollama"])
+        self.assertEqual(provs[1].model, "gemini-3.5-flash-lite")  # same provider, second model
+
+    def test_urllib_transport_sends_custom_user_agent_and_maps_timeout(self):
+        import urllib.error
+        from amala import providers
+        seen = {}
+
+        def fake_urlopen(req, timeout=0):
+            seen["ua"] = req.get_header("User-agent"); raise TimeoutError()
+        with mock.patch("urllib.request.urlopen", fake_urlopen):
+            with self.assertRaises(ProviderError) as ctx:
+                providers.urllib_transport("https://x.test", {}, {})
+        self.assertNotIn("urllib", seen["ua"].lower()); self.assertEqual(ctx.exception.kind, "transient")
+
+    def test_timeout_is_retried_only_once_then_next_provider(self):
+        chain, calls = self.chain({"generativelanguage": ProviderError("transient", "timeout")})
+        self.assertEqual(chain.complete([{"role": "user", "content": "q"}]), "hi from groq")
+        self.assertEqual(sum("generativelanguage" in c[0] for c in calls), 2)
+
+    def test_probe_reports_presence_without_secret_values(self):
+        from amala.providers import probe_all
+        provs = [Provider("gemini", "SECRETKEY123456", "m"), Provider("groq", None, "m"), Provider("claude", "k", "m", "AMALA_ALLOW_PAID")]
+
+        def transport(url, payload, headers, timeout=60):
+            raise HttpError(403, json.dumps({"error": {"message": "blocked SECRETKEY123456"}}))
+        with mock.patch.dict(os.environ, {"AMALA_ALLOW_PAID": ""}):
+            rows = probe_all(provs, transport)
+        self.assertEqual([r["result"] for r in rows], ["HTTP_403_AUTH", "NO_KEY", "SKIPPED_PAID_GATE"])
+        self.assertNotIn("SECRETKEY123456", json.dumps(rows))
 
 
 class RedactTests(unittest.TestCase):
