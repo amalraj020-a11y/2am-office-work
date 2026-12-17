@@ -12,7 +12,7 @@ from pathlib import Path
 
 EMAIL = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
 ALLOWED_EMAIL_SUFFIX = ("@users.noreply.github.com",)
-PHONE = re.compile(r"(?<![\w.])\+?\d[\d\s().\-]{8,}\d(?![\w.])")
+PHONE = re.compile(r"(?<![\w./_\-])\+?\d[\d\s().\-]{8,}\d(?![\w./_])")
 SECRET = re.compile(r"(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{30,}|AIza[0-9A-Za-z_\-]{30,}|sk-[A-Za-z0-9]{20,}|gsk_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 TIMESTAMP = re.compile(r"\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(:\d{2})?")
 PRIVATE_MARK = re.compile(r"\[\[PRIVATE\]\]|__PRIVATE__")

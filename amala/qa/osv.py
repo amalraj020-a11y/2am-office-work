@@ -25,7 +25,7 @@ def vulnerable_dependencies(repo: str, deps: list[tuple[str, str, str]], post=os
             for (eco, name, ver), res in zip(chunk, post("https://api.osv.dev/v1/querybatch", body).get("results", [])):
                 ids = [v["id"] for v in res.get("vulns", [])][:5]
                 if ids:
-                    found.append(finding(repo, "dependencies", "high", f"Vulnerable dependency {name}=={ver} ({eco})", "Advisories: " + ", ".join(ids),
+                    found.append(finding(repo, "dependencies", "medium", f"Vulnerable dependency {name}=={ver} ({eco}): " + ", ".join(ids),"OSV advisories (severity not assessed)",
                                          f"{eco}:{name}"))
     except Exception as exc:  # noqa: BLE001
         return [], f"UNAVAILABLE ({type(exc).__name__})"

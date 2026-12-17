@@ -204,7 +204,7 @@ class Department(BaseDepartment):
                 lines.append(f"- Deployment {d['url']}: {'UP' if d['ok'] else 'DOWN'} (status {d.get('status') or d.get('error')}, {d['seconds']}s)")
             if "tests" in res:
                 t = res["tests"]
-                lines.append(f"- Unit tests: {'PASSED' if t.get('passed') else ('NOT RUN: ' + t.get('reason', '') if not t.get('ran') else 'FAILED')}")
+                lines.append(f"- Unit tests: {'PASSED' if t.get('passed') else ('NOT RUN: ' + t.get('reason', '') if not t.get('ran') else 'FAILED: ' + t.get('detail', ''))}")
             lines += [f"- {n}" for n in res["notes"]]
             if "pr" in res:
                 lines.append(f"- Safe-fix pull request: {res['pr']}")

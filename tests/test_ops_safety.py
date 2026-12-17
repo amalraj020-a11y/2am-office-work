@@ -94,10 +94,8 @@ class InfrastructureGuards(unittest.TestCase):
             self.assertNotRegex(text, r"AMALA_DEEPSEEK_FREE_OK:\s*['\"]?1")
 
     def test_only_amala_workflows_are_scheduled(self):
-        import yaml
         for f in (ROOT / ".github/workflows").glob("*.yml"):
-            on = yaml.safe_load(f.read_text())[True]
-            if "schedule" in on:
+            if re.search(r"(?m)^  schedule:", f.read_text()):
                 self.assertTrue(f.name.startswith("amala-"), f"{f.name} still has a cron schedule")
 
 

@@ -73,6 +73,25 @@ class ChecksTests(unittest.TestCase):
         found, status = osv.vulnerable_dependencies("o/r", deps, boom)
         self.assertEqual(found, []); self.assertTrue(status.startswith("UNAVAILABLE"))
 
+    def test_known_false_positives_are_not_flagged(self):
+        t = Path(tempfile.mkdtemp()); self.addCleanup(shutil.rmtree, t, True)
+        (t / "README.md").write_text("x"); (t / "LICENSE").write_text("x"); (t / ".gitignore").write_text("x")
+        (t / "index.html").write_text('<html><head><meta name="viewport" content="a"><title>t</title></head><body>'
+                                      '<script type="module" src="/src/main.tsx"></script><link href="/vite.svg"><script src="flutter_bootstrap.js"></script></body></html>')
+        (t / "tsconfig.json").write_text('{\n // comments are legal in tsconfig\n "a": 1,\n}')
+        (t / "out").mkdir(); (t / "out/bad.json").write_text("{x"); (t / "App.worktrees").mkdir(); (t / "App.worktrees/bad.py").write_text("def x(:\n")
+        titles = [f["title"] for f in checks.scan_repo("o/r", t)]
+        self.assertEqual([x for x in titles if "Broken" in x or "Invalid JSON" in x or "syntax" in x], [])
+        self.assertTrue(any("worktree directory committed" in x for x in titles))
+
+    def test_fingerprints_never_look_like_phone_numbers(self):
+        from amala import privacy
+        for i in range(2000):
+            f = checks.fp("o/r", "c", f"t{i}")
+            self.assertTrue(f[0].isalpha()); self.assertEqual(privacy.scan_text(f"- `{f}`: NOT_FILED"), [])
+        self.assertEqual(privacy.scan_text("- `f9872838902`: NOT_FILED"), [])   # the letter prefix makes the colliding hash safe
+        self.assertEqual(privacy.scan_text("- `9872838902`: NOT_FILED"), ["phone-like number"])  # a bare mobile-looking number is still flagged
+
     def test_safe_fix_adds_viewport_and_finding_disappears(self):
         self.assertEqual(fixes.apply_safe_fixes(self.tmp), {"viewport": ["web/index.html"]})
         after = [f["title"] for f in checks.scan_repo("o/r", self.tmp)]

@@ -11,7 +11,9 @@ import json
 import re
 from pathlib import Path
 
-SKIP_DIRS = {".git", "node_modules", "venv", ".venv", "__pycache__", "dist", "build", ".next", "vendor"}
+SKIP_DIRS = {".git", "node_modules", "venv", ".venv", "__pycache__", "dist", "build", ".next", "vendor", "out", "coverage", ".turbo"}
+JSONC_NAMES = ("tsconfig", "jsconfig", ".eslintrc", "devcontainer", "settings.json", "launch.json", "tasks.json")  # JSON-with-comments files
+GENERATED_REFS = {"flutter_bootstrap.js", "flutter.js", "main.dart.js"}  # created at build time by Flutter
 MAX_FILES, MAX_BYTES = 4000, 600_000
 SECRET_PATTERNS = [
     ("AWS access key id", re.compile(r"\bAKIA[0-9A-Z]{16}\b")),
@@ -25,7 +27,7 @@ PLACEHOLDER = re.compile(r"(?i)example|your[_-]|xxx|changeme|placeholder|dummy|<
 
 
 def fp(repo: str, category: str, title: str, path: str = "") -> str:
-    return hashlib.sha1(f"{repo}|{category}|{title}|{path}".encode()).hexdigest()[:10]
+    return "f" + hashlib.sha1(f"{repo}|{category}|{title}|{path}".encode()).hexdigest()[:10]
 
 
 def finding(repo, category, severity, title, detail="", path="", line=0, sensitive=False, fixable=False) -> dict:
@@ -36,7 +38,7 @@ def finding(repo, category, severity, title, detail="", path="", line=0, sensiti
 def iter_files(root: Path):
     count = 0
     for path in sorted(root.rglob("*")):
-        if any(part in SKIP_DIRS for part in path.relative_to(root).parts) or not path.is_file():
+        if any(part in SKIP_DIRS or part.endswith(".worktrees") for part in path.relative_to(root).parts) or not path.is_file():
             continue
         count += 1
         if count > MAX_FILES:
@@ -66,9 +68,9 @@ def check_html(repo: str, root: Path, path: Path, text: str) -> list[dict]:
         out.append(finding(repo, "accessibility", "low", f"{missing_alt} image(s) without alt text", "", rel))
     for match in re.finditer(r"(?:href|src)=[\"']([^\"'#?]+)", text, flags=re.I):
         ref = match.group(1).strip()
-        if re.match(r"(?i)(https?:|//|mailto:|tel:|javascript:|data:|\{|<|%|\$)", ref) or "{{" in ref or not ref:
-            continue
-        target = (root / ref.lstrip("/")) if ref.startswith("/") else (path.parent / ref)
+        if re.match(r"(?i)(https?:|//|/|mailto:|tel:|javascript:|data:|\{|<|%|\$)", ref) or "{{" in ref or not ref or ref in GENERATED_REFS:
+            continue  # root-absolute (/x) paths depend on the deploy root (Vite/Next/Pages) and cannot be verified from the repo alone
+        target = path.parent / ref
         if not target.exists():
             out.append(finding(repo, "frontend", "medium", f"Broken local reference: {ref}", "", rel))
     return out
@@ -121,6 +123,8 @@ def scan_repo(repo: str, root: Path) -> list[dict]:
                     for p in iter_files(root) if p.suffix in (".py", ".js", ".ts"))
     if not has_tests and any(p.suffix in (".py", ".js", ".ts") for p in iter_files(root)):
         findings.append(finding(repo, "quality", "low", "No automated tests found"))
+    for d in sorted({p.name for p in root.iterdir() if p.is_dir() and p.name.endswith(".worktrees")}):
+        findings.append(finding(repo, "hygiene", "medium", f"Git worktree directory committed: {d}"))
     for path in iter_files(root):
         rel = str(path.relative_to(root))
         if path.name == ".env" or (path.name.startswith(".env.") and not path.name.endswith((".example", ".sample", ".template"))):
@@ -140,7 +144,7 @@ def scan_repo(repo: str, root: Path) -> list[dict]:
                 ast.parse(text)
             except SyntaxError as exc:
                 findings.append(finding(repo, "backend", "high", "Python syntax error", str(exc.msg), rel, exc.lineno or 0))
-        elif suffix == ".json" and path.name != "package-lock.json":
+        elif suffix == ".json" and path.name != "package-lock.json" and not any(n in path.name.lower() or n in rel.lower() for n in JSONC_NAMES):
             try:
                 json.loads(text)
             except ValueError:

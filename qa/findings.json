@@ -1,6 +1,6 @@
 {
  "findings": {
-  "01c2ef1748": {
+  "f01c2ef1748": {
    "first_seen": "2026-12-18",
    "issue": null,
    "last_seen": "2026-12-18",
@@ -9,7 +9,7 @@
    "severity": "high",
    "title": "Vulnerable dependency minimatch==9.0.9 (npm)"
   },
-  "0295b2f359": {
+  "f0295b2f359": {
    "first_seen": "2026-12-18",
    "issue": null,
    "last_seen": "2026-12-18",
@@ -18,7 +18,7 @@
    "severity": "low",
    "title": "No automated tests found"
   },
-  "07cfafec23": {
+  "f07cfafec23": {
    "first_seen": "2026-12-18",
    "issue": null,
    "last_seen": "2026-12-18",
@@ -27,7 +27,7 @@
    "severity": "medium",
    "title": "Broken local reference: /_next/static/chunks/684-899a14cfcb95ff7a.js"
   },
-  "0f9ae31f29": {
+  "f0f9ae31f29": {
    "first_seen": "2026-12-18",
    "issue": null,
    "last_seen": "2026-12-18",
@@ -36,7 +36,7 @@
    "severity": "medium",
    "title": "Broken local reference: /_next/static/chunks/416-c2c6c1b5cdc21cfd.js"
   },
-  "12e8cb905e": {
+  "f12e8cb905e": {
    "first_seen": "2026-12-18",
    "issue": null,
    "last_seen": "2026-12-18",
@@ -45,7 +45,7 @@
    "severity": "medium",
    "title": "Broken local reference: /vite.svg"
   },
-  "156205ad70": {
+  "f156205ad70": {
    "first_seen": "2026-12-18",
    "issue": null,
    "last_seen": "2026-12-18",
@@ -54,7 +54,7 @@
    "severity": "high",
    "title": "Unit tests failing"
   },
-  "1b459da2c1": {
+  "f1b459da2c1": {
    "first_seen": "2026-12-18",
    "issue": null,
    "last_seen": "2026-12-18",
@@ -63,7 +63,7 @@
    "severity": "medium",
    "title": "Broken local reference: /projects/maxie.png"
   },
-  "1c0ccb11d6": {
+  "f1c0ccb11d6": {
    "first_seen": "2026-12-18",
    "issue": null,
    "last_seen": "2026-12-18",
@@ -72,7 +72,7 @@
    "severity": "medium",
    "title": "Broken local reference: flutter_bootstrap.js"
   },
-  "1e35cc8ec9": {
+  "f1e35cc8ec9": {
    "first_seen": "2026-12-18",
    "issue": null,
    "last_seen": "2026-12-18",
@@ -81,7 +81,7 @@
    "severity": "high",
    "title": "Vulnerable dependency websocket-driver==0.7.5 (npm)"
   },
-  "237ca8b30f": {
+  "f237ca8b30f": {
    "first_seen": "2026-12-18",
    "issue": null,
    "last_seen": "2026-12-18",
@@ -89,456 +89,6 @@
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "title": "Broken local reference: /_next/static/chunks/app/page-687924aae5ec1f74.js"
-  },
-  "240097fd87": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:vite",
-   "repo": "Raj-max-pixal/Grayveyard",
-   "severity": "high",
-   "title": "Vulnerable dependency vite==6.4.4 (npm)"
-  },
-  "271a08e166": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/webpack-29a70517f11192e8.js"
-  },
-  "279c3bc03d": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "admin/index.html",
-   "repo": "Raj-max-pixal/Nanjil",
-   "severity": "medium",
-   "title": "Broken local reference: /src/main.tsx"
-  },
-  "2f29aeb758": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "",
-   "repo": "Raj-max-pixal/Grayveyard",
-   "severity": "low",
-   "title": "No automated tests found"
-  },
-  "3599159185": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "Multimax AI Hub.worktrees/agents-multimax-ai-hub-architecture/frontend/tsconfig.json",
-   "repo": "Raj-max-pixal/multimax-ai-hub",
-   "severity": "medium",
-   "title": "Invalid JSON file"
-  },
-  "39579cf06d": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/416-c2c6c1b5cdc21cfd.js"
-  },
-  "39f9210460": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/404.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/css/72e7171c046a287a.css"
-  },
-  "3fbdc5f602": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/404.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/polyfills-42372ed130431b0a.js"
-  },
-  "4444c5aff9": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "frontend/tsconfig.json",
-   "repo": "Raj-max-pixal/multimax-ai-hub",
-   "severity": "medium",
-   "title": "Invalid JSON file"
-  },
-  "5541bfa417": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "Multimax AI Hub.worktrees/agents-multimax-ai-hub-architecture/frontend/index.html",
-   "repo": "Raj-max-pixal/multimax-ai-hub",
-   "severity": "medium",
-   "title": "Broken local reference: /vite.svg"
-  },
-  "5be1b8a272": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/4bd1b696-1962bfe149af46cd.js"
-  },
-  "5ca238e643": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "mobile/web/index.html",
-   "repo": "Raj-max-pixal/Nanjil",
-   "severity": "medium",
-   "title": "Page has no viewport meta tag (not mobile-responsive)"
-  },
-  "5ce4f0f17c": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "",
-   "repo": "Raj-max-pixal/night-shift-burndown-crew",
-   "severity": "low",
-   "title": "No automated tests found"
-  },
-  "5ef0bddd41": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "Multimax AI Hub.worktrees/agents-multimax-ai-hub-architecture/frontend/index.html",
-   "repo": "Raj-max-pixal/multimax-ai-hub",
-   "severity": "medium",
-   "title": "Broken local reference: /src/main.tsx"
-  },
-  "629e8cf0bd": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:minimatch",
-   "repo": "Raj-max-pixal/night-shift-burndown-crew",
-   "severity": "high",
-   "title": "Vulnerable dependency minimatch==10.2.6 (npm)"
-  },
-  "64c6fb3970": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "backend/test_debug3.py",
-   "repo": "Raj-max-pixal/multimax-ai-hub",
-   "severity": "high",
-   "title": "Python syntax error"
-  },
-  "656ebd2771": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/404.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/4bd1b696-1962bfe149af46cd.js"
-  },
-  "6ecdf97c93": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:next",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "high",
-   "title": "Vulnerable dependency next==15.3.4 (npm)"
-  },
-  "6f957cfee9": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "low",
-   "title": "No LICENSE file"
-  },
-  "701b10a496": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/281-d9e75cad907674cf.js"
-  },
-  "72581cd09b": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/main-app-c0651a7878ded44e.js"
-  },
-  "77e6d55bab": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/app/layout-473051c29ae2d6cd.js"
-  },
-  "7f84fed763": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:semver",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "high",
-   "title": "Vulnerable dependency semver==7.8.5 (npm)"
-  },
-  "80ee63ef71": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/polyfills-42372ed130431b0a.js"
-  },
-  "8399a99147": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/404.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/app/layout-473051c29ae2d6cd.js"
-  },
-  "88e2d9ed3e": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /projects/ai-content-platform.png"
-  },
-  "8d8110948f": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/app/not-found-eb4d12c8bd8efd12.js"
-  },
-  "91690728ac": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:postcss",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "high",
-   "title": "Vulnerable dependency postcss==8.4.31 (npm)"
-  },
-  "92a80c55e1": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "index.html",
-   "repo": "Raj-max-pixal/Grayveyard",
-   "severity": "medium",
-   "title": "Broken local reference: /favicon.png"
-  },
-  "96bdcfb30d": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:js-yaml",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "high",
-   "title": "Vulnerable dependency js-yaml==4.3.1 (npm)"
-  },
-  "9872838902": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "public/404-error.json",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Invalid JSON file"
-  },
-  "a2e090ff78": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/404.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/684-899a14cfcb95ff7a.js"
-  },
-  "a62791a1c9": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/404.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/webpack-29a70517f11192e8.js"
-  },
-  "a9e6a1b6e7": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:brace-expansion",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "high",
-   "title": "Vulnerable dependency brace-expansion==1.1.18 (npm)"
-  },
-  "ae64b6a32b": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:re2js",
-   "repo": "Raj-max-pixal/Grayveyard",
-   "severity": "high",
-   "title": "Vulnerable dependency re2js==2.8.6 (npm)"
-  },
-  "b14b98c60e": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "backend/test_simple.py",
-   "repo": "Raj-max-pixal/multimax-ai-hub",
-   "severity": "high",
-   "title": "Python syntax error"
-  },
-  "b7b8a7341d": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/404.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/main-app-c0651a7878ded44e.js"
-  },
-  "c0205d57c6": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:source-map-js",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "high",
-   "title": "Vulnerable dependency source-map-js==1.2.1 (npm)"
-  },
-  "c242faf577": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:brace-expansion",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "high",
-   "title": "Vulnerable dependency brace-expansion==5.0.9 (npm)"
-  },
-  "c57b3cbe70": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:minimatch",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "high",
-   "title": "Vulnerable dependency minimatch==10.2.6 (npm)"
-  },
-  "c63918b4a5": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "frontend/index.html",
-   "repo": "Raj-max-pixal/multimax-ai-hub",
-   "severity": "medium",
-   "title": "Broken local reference: /src/main.tsx"
-  },
-  "ca76de1eb6": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "",
-   "repo": "Raj-max-pixal/multimax-ai-hub",
-   "severity": "medium",
-   "title": "Latest GitHub Actions run failed: CI"
-  },
-  "cab14346b6": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:sharp",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "high",
-   "title": "Vulnerable dependency sharp==0.34.5 (npm)"
-  },
-  "cda8cd1db3": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:cross-spawn",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "high",
-   "title": "Vulnerable dependency cross-spawn==7.0.6 (npm)"
-  },
-  "d21a4239bb": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/404-error.json",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Invalid JSON file"
-  },
-  "d5ebff9a83": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/404.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/chunks/app/not-found-eb4d12c8bd8efd12.js"
-  },
-  "d7beb6dac7": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "",
-   "repo": "Raj-max-pixal/Nanjil",
-   "severity": "low",
-   "title": "No LICENSE file"
-  },
-  "e64ba5ac64": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /_next/static/css/72e7171c046a287a.css"
-  },
-  "e6db9e0d1b": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "npm:semver",
-   "repo": "Raj-max-pixal/Grayveyard",
-   "severity": "high",
-   "title": "Vulnerable dependency semver==6.3.1 (npm)"
-  },
-  "ebb6d2008b": {
-   "first_seen": "2026-12-18",
-   "issue": null,
-   "last_seen": "2026-12-18",
-   "path": "out/index.html",
-   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
-   "severity": "medium",
-   "title": "Broken local reference: /portrait.jpg"
   },
   "f2397469cc": {
    "first_seen": "2026-12-18",
@@ -549,6 +99,105 @@
    "severity": "high",
    "title": "Vulnerable dependency semver==6.3.1 (npm)"
   },
+  "f240097fd87": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:vite",
+   "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "high",
+   "title": "Vulnerable dependency vite==6.4.4 (npm)"
+  },
+  "f271a08e166": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/webpack-29a70517f11192e8.js"
+  },
+  "f279c3bc03d": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "admin/index.html",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "medium",
+   "title": "Broken local reference: /src/main.tsx"
+  },
+  "f2f29aeb758": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "",
+   "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "low",
+   "title": "No automated tests found"
+  },
+  "f3599159185": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "Multimax AI Hub.worktrees/agents-multimax-ai-hub-architecture/frontend/tsconfig.json",
+   "repo": "Raj-max-pixal/multimax-ai-hub",
+   "severity": "medium",
+   "title": "Invalid JSON file"
+  },
+  "f39579cf06d": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/416-c2c6c1b5cdc21cfd.js"
+  },
+  "f39f9210460": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/404.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/css/72e7171c046a287a.css"
+  },
+  "f3fbdc5f602": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/404.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/polyfills-42372ed130431b0a.js"
+  },
+  "f4444c5aff9": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "frontend/tsconfig.json",
+   "repo": "Raj-max-pixal/multimax-ai-hub",
+   "severity": "medium",
+   "title": "Invalid JSON file"
+  },
+  "f5541bfa417": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "Multimax AI Hub.worktrees/agents-multimax-ai-hub-architecture/frontend/index.html",
+   "repo": "Raj-max-pixal/multimax-ai-hub",
+   "severity": "medium",
+   "title": "Broken local reference: /vite.svg"
+  },
+  "f5be1b8a272": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/4bd1b696-1962bfe149af46cd.js"
+  },
   "f5c7fc2fef": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -557,6 +206,123 @@
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "title": "Broken local reference: /favicon.svg"
+  },
+  "f5ca238e643": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "mobile/web/index.html",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "medium",
+   "title": "Page has no viewport meta tag (not mobile-responsive)"
+  },
+  "f5ce4f0f17c": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "",
+   "repo": "Raj-max-pixal/night-shift-burndown-crew",
+   "severity": "low",
+   "title": "No automated tests found"
+  },
+  "f5ef0bddd41": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "Multimax AI Hub.worktrees/agents-multimax-ai-hub-architecture/frontend/index.html",
+   "repo": "Raj-max-pixal/multimax-ai-hub",
+   "severity": "medium",
+   "title": "Broken local reference: /src/main.tsx"
+  },
+  "f629e8cf0bd": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:minimatch",
+   "repo": "Raj-max-pixal/night-shift-burndown-crew",
+   "severity": "high",
+   "title": "Vulnerable dependency minimatch==10.2.6 (npm)"
+  },
+  "f64c6fb3970": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "backend/test_debug3.py",
+   "repo": "Raj-max-pixal/multimax-ai-hub",
+   "severity": "high",
+   "title": "Python syntax error"
+  },
+  "f656ebd2771": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/404.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/4bd1b696-1962bfe149af46cd.js"
+  },
+  "f6ecdf97c93": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:next",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "high",
+   "title": "Vulnerable dependency next==15.3.4 (npm)"
+  },
+  "f6f957cfee9": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "low",
+   "title": "No LICENSE file"
+  },
+  "f701b10a496": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/281-d9e75cad907674cf.js"
+  },
+  "f72581cd09b": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/main-app-c0651a7878ded44e.js"
+  },
+  "f77e6d55bab": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/app/layout-473051c29ae2d6cd.js"
+  },
+  "f7f84fed763": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:semver",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "high",
+   "title": "Vulnerable dependency semver==7.8.5 (npm)"
+  },
+  "f80ee63ef71": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/polyfills-42372ed130431b0a.js"
   },
   "f8280ad6d6": {
    "first_seen": "2026-12-18",
@@ -567,6 +333,87 @@
    "severity": "high",
    "title": "Vulnerable dependency glob==10.5.0 (npm)"
   },
+  "f8399a99147": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/404.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/app/layout-473051c29ae2d6cd.js"
+  },
+  "f88e2d9ed3e": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /projects/ai-content-platform.png"
+  },
+  "f8d8110948f": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/app/not-found-eb4d12c8bd8efd12.js"
+  },
+  "f91690728ac": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:postcss",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "high",
+   "title": "Vulnerable dependency postcss==8.4.31 (npm)"
+  },
+  "f92a80c55e1": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "index.html",
+   "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "medium",
+   "title": "Broken local reference: /favicon.png"
+  },
+  "f96bdcfb30d": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:js-yaml",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "high",
+   "title": "Vulnerable dependency js-yaml==4.3.1 (npm)"
+  },
+  "f9872838902": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "public/404-error.json",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Invalid JSON file"
+  },
+  "fa2e090ff78": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/404.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/684-899a14cfcb95ff7a.js"
+  },
+  "fa62791a1c9": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/404.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/webpack-29a70517f11192e8.js"
+  },
   "fa6c41ee45": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -575,6 +422,159 @@
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "title": "Broken local reference: /favicon.svg"
+  },
+  "fa9e6a1b6e7": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:brace-expansion",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "high",
+   "title": "Vulnerable dependency brace-expansion==1.1.18 (npm)"
+  },
+  "fae64b6a32b": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:re2js",
+   "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "high",
+   "title": "Vulnerable dependency re2js==2.8.6 (npm)"
+  },
+  "fb14b98c60e": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "backend/test_simple.py",
+   "repo": "Raj-max-pixal/multimax-ai-hub",
+   "severity": "high",
+   "title": "Python syntax error"
+  },
+  "fb7b8a7341d": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/404.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/main-app-c0651a7878ded44e.js"
+  },
+  "fc0205d57c6": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:source-map-js",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "high",
+   "title": "Vulnerable dependency source-map-js==1.2.1 (npm)"
+  },
+  "fc242faf577": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:brace-expansion",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "high",
+   "title": "Vulnerable dependency brace-expansion==5.0.9 (npm)"
+  },
+  "fc57b3cbe70": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:minimatch",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "high",
+   "title": "Vulnerable dependency minimatch==10.2.6 (npm)"
+  },
+  "fc63918b4a5": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "frontend/index.html",
+   "repo": "Raj-max-pixal/multimax-ai-hub",
+   "severity": "medium",
+   "title": "Broken local reference: /src/main.tsx"
+  },
+  "fca76de1eb6": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "",
+   "repo": "Raj-max-pixal/multimax-ai-hub",
+   "severity": "medium",
+   "title": "Latest GitHub Actions run failed: CI"
+  },
+  "fcab14346b6": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:sharp",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "high",
+   "title": "Vulnerable dependency sharp==0.34.5 (npm)"
+  },
+  "fcda8cd1db3": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:cross-spawn",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "high",
+   "title": "Vulnerable dependency cross-spawn==7.0.6 (npm)"
+  },
+  "fd21a4239bb": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/404-error.json",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Invalid JSON file"
+  },
+  "fd5ebff9a83": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/404.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/chunks/app/not-found-eb4d12c8bd8efd12.js"
+  },
+  "fd7beb6dac7": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "low",
+   "title": "No LICENSE file"
+  },
+  "fe64ba5ac64": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /_next/static/css/72e7171c046a287a.css"
+  },
+  "fe6db9e0d1b": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "npm:semver",
+   "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "high",
+   "title": "Vulnerable dependency semver==6.3.1 (npm)"
+  },
+  "febb6d2008b": {
+   "first_seen": "2026-12-18",
+   "issue": null,
+   "last_seen": "2026-12-18",
+   "path": "out/index.html",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Broken local reference: /portrait.jpg"
   }
  },
  "last_inspected": {
