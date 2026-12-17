@@ -55,3 +55,10 @@
 {"ts": "2026-12-17T23:39:17+00:00", "job": null, "level": "INFO", "msg": "session report hackerrank:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
 {"ts": "2026-12-17T23:39:17+00:00", "job": null, "level": "INFO", "msg": "session report ai_research:2026-12-18:manual-test-1: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
 {"ts": "2026-12-17T23:39:17+00:00", "job": null, "level": "INFO", "msg": "session report ai_research:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-17T23:47:02+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-18T05:17:02.855656+05:30 IST: 2 due slot(s): report_am:2026-12-18, ai_research:2026-12-18", "data": null}
+{"ts": "2026-12-17T23:47:02+00:00", "job": null, "level": "INFO", "msg": "skip report_am:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-17T23:47:02+00:00", "job": null, "level": "INFO", "msg": "skip ai_research:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-17T23:47:02+00:00", "job": null, "level": "INFO", "msg": "session report cyber_night:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-17T23:47:02+00:00", "job": null, "level": "INFO", "msg": "session report hackerrank:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-17T23:47:02+00:00", "job": null, "level": "INFO", "msg": "session report ai_research:2026-12-18:manual-test-1: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-17T23:47:02+00:00", "job": null, "level": "INFO", "msg": "session report ai_research:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
