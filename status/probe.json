@@ -1,0 +1,67 @@
+{
+  "checked_at": "2026-12-17T20:11:01+00:00",
+  "providers": [
+    {
+      "provider": "gemini",
+      "model": "gemini-3.8-flash",
+      "key_present": true,
+      "paid_gate": "none",
+      "result": "TRANSIENT",
+      "detail": "timeout"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "key_present": true,
+      "paid_gate": "none",
+      "result": "OK"
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "key_present": true,
+      "paid_gate": "none",
+      "result": "OK"
+    },
+    {
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "key_present": true,
+      "paid_gate": "closed",
+      "result": "SKIPPED_PAID_GATE"
+    },
+    {
+      "provider": "openai",
+      "model": "codex-mini-latest",
+      "key_present": false,
+      "paid_gate": "closed",
+      "result": "NO_KEY"
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5-5",
+      "key_present": false,
+      "paid_gate": "closed",
+      "result": "NO_KEY"
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3",
+      "key_present": "n/a",
+      "paid_gate": "none",
+      "result": "UNAVAILABLE",
+      "detail": "network: URLError"
+    }
+  ],
+  "secrets_present": {
+    "WHATSAPP_TOKEN": false,
+    "WHATSAPP_PHONE_ID": false,
+    "WHATSAPP_TO": false,
+    "SMTP_HOST": false,
+    "SMTP_USER": false,
+    "SMTP_PASS": false,
+    "REPORT_EMAIL_TO": false,
+    "HACKERRANK_STORAGE_STATE_B64": false,
+    "LEETCODE_SESSION_B64": false
+  }
+}
