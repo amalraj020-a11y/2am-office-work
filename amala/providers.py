@@ -203,7 +203,9 @@ class Chain:
                 self._note(provider, "skipped:no_credentials"); continue
             if provider.gated():
                 self._note(provider, f"skipped:paid_gate({provider.gate_env}!=1)"); continue
-            blocked = self.state.provider_blocked(provider.name, self.now()) if self.state else None
+            blocked = None
+            if self.state:  # provider-wide (auth/quota) or model-specific (repeated timeouts) breaker
+                blocked = self.state.provider_blocked(provider.name, self.now()) or self.state.provider_blocked(f"{provider.name}:{provider.model}", self.now())
             if blocked:
                 self._note(provider, f"skipped:circuit_open({blocked['kind']} until {blocked['blocked_until']})"); continue
             result = self._try(provider, messages)
@@ -236,6 +238,9 @@ class Chain:
 
     def _trip(self, provider: Provider, error: ProviderError) -> None:
         if not self.state:
+            return
+        if error.kind == "transient" and str(error) == "timeout":  # model keeps hanging: bench just that model for 1h
+            self.state.block_provider(f"{provider.name}:{provider.model}", self.now() + dt.timedelta(hours=1), "timeout", "model timed out twice")
             return
         hours = {"auth": self.auth_block_hours, "quota": self.quota_block_hours}.get(error.kind)
         if hours:

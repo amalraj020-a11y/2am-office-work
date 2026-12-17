@@ -223,6 +223,15 @@ class ProviderTests(Base):
         self.assertEqual(chain.complete([{"role": "user", "content": "q"}]), "hi from groq")
         self.assertEqual(sum("generativelanguage" in c[0] for c in calls), 2)
 
+    def test_hanging_model_is_benched_but_provider_stays_usable(self):
+        chain, calls = self.chain({"generativelanguage": ProviderError("transient", "timeout")})
+        chain.complete([{"role": "user", "content": "q"}])
+        self.assertIsNotNone(self.state.provider_blocked("gemini:m", utc("2026-12-18T00:00:00+00:00")) or self.state.provider_blocked("gemini:m", dt.datetime.now(UTC_)))
+        self.assertIsNone(self.state.provider_blocked("gemini", dt.datetime.now(UTC_)))
+        chain2, calls2 = self.chain({"generativelanguage": ProviderError("transient", "timeout")})
+        chain2.complete([{"role": "user", "content": "q"}])
+        self.assertEqual(sum("generativelanguage" in c[0] for c in calls2), 0)
+
     def test_probe_reports_presence_without_secret_values(self):
         from amala.providers import probe_all
         provs = [Provider("gemini", "SECRETKEY123456", "m"), Provider("groq", None, "m"), Provider("claude", "k", "m", "AMALA_ALLOW_PAID")]
