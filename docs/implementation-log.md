@@ -31,3 +31,10 @@
 - Day shift = code & exposure: Python (ast) and JS static analysis, passive posture of authorized targets (headers, HTTP->HTTPS, TLS expiry), threat intel (GitHub Advisory DB + CISA KEV) matched to our dependencies.
 - Findings tracked in security/findings.json (new / open / resolved); reports in security/reports/DATE-shift.md; commits as amalraj020-a11y.
 - Tests: tests/test_cyber.py (17).
+
+### Verification evidence (2026-12-18, GitHub Actions)
+- Research run 1 (pre-fix): collected 239 items from 19 sources but analysed items came from only 2 sources -> quality gate correctly returned PARTIALLY_COMPLETED. Fixed with round-robin selection + per-source cap; the earlier manual-test job row was renamed `...:manual-test-1` in the state DB (history kept) so the real slot key was free.
+- Research run 2 (run 50164654402): COMPLETED - 24 verified items from 13 sources across all 12 areas, 7 ranked ideas, all 24 links OK, commit e62043a by Raj-max-pixal. Report saved as `2026-12-18-2` because the earlier partial report was not overwritten.
+- Duplicate dispatch (run 50165122182): `NOT_RUN - duplicate protection: already COMPLETED`, no commit.
+- Cyber night (run 50152547486) and day (run 50152745292): COMPLETED on 5 repos each; commits 174dfce / dc75aac as amalraj020-a11y; duplicate dispatch refused.
+- Open observation: the new amala-* cron triggers had not fired by 03:13 IST (the old workflows' crons did fire earlier). GitHub can delay first schedules for new cron workflows; if they still do not fire, `tick` catch-up cannot help because the hourly health cron is the same mechanism. Manual dispatch works.
