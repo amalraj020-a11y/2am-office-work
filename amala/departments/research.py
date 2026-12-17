@@ -28,6 +28,9 @@ class Department(BaseDepartment):
     def run(self, ctx: DeptContext) -> DeptResult:
         cfg = json.loads((ctx.repo / "config" / "research.json").read_text())
         date = to_ist(ctx.slot_time).date().isoformat()
+        label, n = date, 1
+        while (ctx.repo / "research" / "data" / f"{label}.json").exists():  # never overwrite an earlier report of the same day
+            n += 1; label = f"{date}-{n}"
         token = os.environ.get("GITHUB_TOKEN")
         items, source_report = S.collect_all(cfg, ctx.now, GET, token, COLLECTORS)
         ok_sources = [r for r in source_report if r["status"] == "OK" and r["items"]]
@@ -67,22 +70,22 @@ class Department(BaseDepartment):
                 "ideas": ideas, "dropped_dead_links": dead}
         for a in verified:
             index["entries"][a["id"]] = {"url": a["url"], "title": a["title"][:120], "first_seen": date, "report": date}
-        index["reports"] = [r for r in index["reports"] if r["date"] != date] + [
-            {"date": date, "items": len(verified), "ideas": len(ideas), "top_idea": ideas[0]["title"] if ideas else "", "complete": not gaps}]
+        index["reports"] = [r for r in index["reports"] if r["date"] != label] + [
+            {"date": label, "items": len(verified), "ideas": len(ideas), "top_idea": ideas[0]["title"] if ideas else "", "complete": not gaps}]
         if ctx.dry_run:
             return DeptResult("COMPLETED" if not gaps else "PARTIALLY_COMPLETED", f"[dry-run] research report built ({len(verified)} items, {len(ideas)} ideas); nothing written.",
                               {"gaps": gaps})
-        paths = {f"research/reports/{date}.md": md, f"research/data/{date}.json": json.dumps(data, indent=1, ensure_ascii=False) + "\n",
+        paths = {f"research/reports/{label}.md": md, f"research/data/{label}.json": json.dumps(data, indent=1, ensure_ascii=False) + "\n",
                  "research/index.json": json.dumps(index, indent=1, ensure_ascii=False) + "\n", "research/INDEX.md": P.render_index(index)}
         for rel, content in paths.items():
             target = ctx.repo / rel
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(content, encoding="utf-8")
         status = "COMPLETED" if not gaps else "PARTIALLY_COMPLETED"
-        summary = (f"Research report {date}: {len(verified)} verified items from {len({a['source'] for a in verified})} sources, "
+        summary = (f"Research report {label}: {len(verified)} verified items from {len({a['source'] for a in verified})} sources, "
                    f"{len(ideas)} ranked ideas, {len(dead)} dead links dropped." + ("" if not gaps else " Gaps: " + "; ".join(gaps)))
         return DeptResult(status, summary,
                           {"items": len(verified), "ideas": len(ideas), "top_idea": ideas[0]["title"] if ideas else None, "dead_links_dropped": len(dead),
-                           "sources": source_report, "gaps": gaps, "report": f"research/reports/{date}.md"},
+                           "sources": source_report, "gaps": gaps, "report": f"research/reports/{label}.md"},
                           commits=[{"account": ctx.cfg.departments[ctx.dept.id].github_account, "paths": list(paths),
-                                    "message": f"Research report {date}: {len(verified)} items, {len(ideas)} ideas ({'complete' if not gaps else 'partial'})"}])
+                                    "message": f"Research report {label}: {len(verified)} items, {len(ideas)} ideas ({'complete' if not gaps else 'partial'})"}])

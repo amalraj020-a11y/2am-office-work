@@ -113,6 +113,16 @@ class PipelineTests(unittest.TestCase):
         again = P.select_candidates(items, {first[0]["id"]}, {S.normalize_url(first[1]["url"])}, CFG)
         self.assertNotIn(first[0]["id"], [c["id"] for c in again]); self.assertNotIn(first[1]["id"], [c["id"] for c in again])
 
+    def test_selection_spreads_across_sources_and_categories(self):
+        items = []
+        for n in range(30):   # 30 high-popularity GitHub repos would otherwise fill every slot
+            items.append(S.make_item(f"repo{n}", f"https://github.com/o/r{n}", "GitHub", "primary", "agents", "2026-12-16", "", stars=5000 + n))
+        for n in range(6):
+            items.append(S.make_item(f"post{n}", f"https://b{n}.example.org/p", f"Blog{n}", "official", ["cloud", "cyber", "ai", "fullstack", "devtools", "industry"][n], "2026-12-16", ""))
+        chosen = P.select_candidates(items, set(), set(), dict(CFG, per_source_cap=4, per_category_cap=4))
+        self.assertLessEqual(sum(1 for c in chosen if c["source"] == "GitHub"), 4)
+        self.assertEqual({c["category"] for c in chosen}, {"agents", "cloud", "cyber", "ai", "fullstack", "devtools", "industry"})
+
     def test_analysis_drops_unknown_ids_strips_links_and_metadata_overrides_license(self):
         cands = [i for i in self.items() if i["meta"].get("license") == "MIT"][:2]
         out = P.analyze(FakeChain(), cands, CFG)
@@ -198,6 +208,15 @@ class DepartmentTests(unittest.TestCase):
                 self.assertFalse(ids & covered, "an item was reported twice"); covered |= ids
         self.assertEqual(statuses[-1], "SKIPPED", statuses)      # backlog drained -> no duplicate report is written
         self.assertFalse((self.repo / "research/reports/2026-12-24.md").exists())
+
+    def test_same_day_second_report_never_overwrites_the_first(self):
+        self.run_dept(day=18)
+        first = (self.repo / "research/reports/2026-12-18.md").read_text()
+        slot = Slot(self.cfg.departments["ai_research"], slot_instant(dt.date(2026, 12, 18), "03:00"))
+        self.state.db.execute("update jobs set job_key='ai_research:2026-12-18:archived' where job_key='ai_research:2026-12-18'")
+        self.run_dept(day=18)
+        self.assertEqual((self.repo / "research/reports/2026-12-18.md").read_text(), first)
+        self.assertTrue((self.repo / "research/reports/2026-12-18-2.md").exists())
 
     def test_duplicate_slot_is_not_run_twice(self):
         chain = FakeChain(); self.run_dept(chain); calls = chain.calls

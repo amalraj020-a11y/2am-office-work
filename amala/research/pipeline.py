@@ -58,14 +58,32 @@ def popularity(it: dict) -> float:
 def select_candidates(items: list[dict], seen_ids: set, seen_urls: set, cfg: dict) -> list[dict]:
     fresh = [i for i in items if i["id"] not in seen_ids and normalize_url(i["url"]) not in seen_urls]
     fresh.sort(key=lambda i: (TRUST_WEIGHT[i["trust"]] + popularity(i) + (1 if i["published"] else 0)), reverse=True)
-    per_cat, chosen = {}, []
-    for it in fresh:  # category cap keeps one noisy topic from crowding out the other eleven
-        if per_cat.get(it["category"], 0) >= cfg["per_category_cap"]:
-            continue
-        per_cat[it["category"]] = per_cat.get(it["category"], 0) + 1
-        chosen.append(it)
-        if len(chosen) >= cfg["max_candidates_to_analyze"]:
-            break
+    # Round-robin over categories (best remaining item of each in turn) with a per-category and per-source cap, so one noisy
+    # source or topic cannot crowd out the rest of the 12 research areas.
+    queues: dict[str, list] = {}
+    for it in fresh:
+        queues.setdefault(it["category"], []).append(it)
+    per_src: dict[str, int] = {}
+    taken: dict[str, int] = {}
+    chosen: list[dict] = []
+    progress = True
+    while progress and len(chosen) < cfg["max_candidates_to_analyze"]:
+        progress = False
+        for cat in sorted(queues):
+            if taken.get(cat, 0) >= cfg["per_category_cap"]:
+                continue
+            q = queues[cat]
+            while q:
+                it = q.pop(0)
+                fam = it["source"].split(" (")[0]
+                if per_src.get(fam, 0) >= cfg["per_source_cap"]:
+                    continue
+                per_src[fam] = per_src.get(fam, 0) + 1
+                taken[cat] = taken.get(cat, 0) + 1
+                chosen.append(it); progress = True
+                break
+            if len(chosen) >= cfg["max_candidates_to_analyze"]:
+                break
     return chosen
 
 

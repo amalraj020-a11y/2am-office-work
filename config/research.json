@@ -4,6 +4,7 @@
   "max_candidates_to_analyze": 24,
   "batch_size": 6,
   "per_category_cap": 4,
+  "per_source_cap": 4,
   "min_verified_items": 10,
   "min_sources": 4,
   "min_categories": 4,
