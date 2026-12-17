@@ -57,7 +57,7 @@ def commit_outputs(cfg: Config, state: State | None, repo: Path, *, push: bool =
         _git(repo, *auth, "fetch", "origin", branch)
         _git(repo, "rebase", "FETCH_HEAD")
         _git(repo, *auth, "push", "origin", f"HEAD:{branch}")
-        slug = os.environ.get("GITHUB_REPOSITORY", "amalraj020-a11y/Hackerrang-ai")
+        slug = os.environ.get("GITHUB_REPOSITORY", "amalraj020-a11y/2am-office-work")
         for entry in done:  # shas changed by rebase: resolve by message
             sha = _git(repo, "log", "--format=%H", "-1", "--grep", entry["message"], "--fixed-strings").stdout.strip() or entry["sha"]
             entry["sha"], entry["pushed"] = sha, True
