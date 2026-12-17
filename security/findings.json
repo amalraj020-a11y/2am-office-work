@@ -1,5 +1,12 @@
 {
  "last_inspected": {
+  "day": {
+   "Raj-max-pixal/Grayveyard": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/Nanjil": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/multimax-ai-hub": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/night-shift-burndown-crew": "2026-12-17T20:41:05.754259+00:00"
+  },
   "night": {
    "Raj-max-pixal/Grayveyard": "2026-12-17T20:40:04.493812+00:00",
    "Raj-max-pixal/Nanjil": "2026-12-17T20:40:04.493812+00:00",
@@ -9,6 +16,14 @@
   }
  },
  "open": {
+  "f0109eada84": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f0247a0a62c": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -41,6 +56,22 @@
    "shift": "night",
    "title": "1 third-party action(s) not pinned to a commit SHA"
   },
+  "f11247ef900": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f1579acb9ff": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f1a3aae94d6": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -48,6 +79,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency postcss==8.4.31 (npm): GHSA-6g55-p6wh-862q, GHSA-fxqj-rqcc-2cmp, GHSA-qx2v-qp2m-jg93, GHSA-r28c-9q8g-f849"
+  },
+  "f1c5b457379": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f2834c5a265": {
    "first_seen": "2026-12-18",
@@ -64,6 +103,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency websocket-driver==0.7.5 (npm): GHSA-7487-9gcw-9w8w, GHSA-9g4r-f5gq-qjrr, GHSA-c4gv-fww2-jp3r, GHSA-j7r2-xppq-m353 ..."
+  },
+  "f343f5e4e28": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f3771aebc8e": {
    "first_seen": "2026-12-18",
@@ -105,6 +152,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f44857c657f": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f44bdffb8bf": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -145,6 +200,22 @@
    "shift": "night",
    "title": "Vulnerable dependency brace-expansion==5.0.9 (npm): GHSA-6j4f-fj2g-mc7p, GHSA-q2hr-2g5m-vwhr, GHSA-qhr7-859c-m2p7"
   },
+  "f652f13b660": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f6680bc6baa": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "Missing HSTS header"
+  },
   "f67214734aa": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -177,6 +248,30 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f7b2d3ceed7": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "low",
+   "shift": "day",
+   "title": "Missing X-Content-Type-Options"
+  },
+  "f7e251059b7": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "Recent high advisory/KEV CVE-2025-29927 may relate to next"
+  },
+  "f80423484a4": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f84ff8bd28d": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -201,6 +296,14 @@
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
   },
+  "f973ae84a59": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f97c0c28223": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -208,6 +311,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f99b83f2f44": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "low",
+   "shift": "day",
+   "title": "Missing Referrer-Policy"
   },
   "f9e596fa1fa": {
    "first_seen": "2026-12-18",
@@ -233,6 +344,14 @@
    "shift": "night",
    "title": "Vulnerable dependency source-map-js==1.2.1 (npm): GHSA-68fv-2mgg-jv7q"
   },
+  "fab17ecf146": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "high",
+   "shift": "day",
+   "title": "Recent critical advisory/KEV GHSA-p4f5-76q4-ffq7 affects vite"
+  },
   "fadbb63eea5": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -241,6 +360,14 @@
    "shift": "night",
    "title": "Workflow does not declare permissions"
   },
+  "fafc8698d8a": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "low",
+   "shift": "day",
+   "title": "Missing Permissions-Policy"
+  },
   "fd0bf2db452": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -248,6 +375,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency minimatch==10.2.6 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
+  },
+  "fd7bc2e85c5": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fdaa2a0161f": {
    "first_seen": "2026-12-18",
@@ -288,6 +423,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
+  },
+  "ff7f601b38a": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "Missing Content-Security-Policy"
   },
   "ffb6d68f8a9": {
    "first_seen": "2026-12-18",
