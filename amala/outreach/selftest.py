@@ -176,21 +176,116 @@ def pages_check(cfg: dict, http=None) -> tuple[bool, str]:
     return (b"amala-pages-canary-ok" in body), url + (" live" if b"amala-pages-canary-ok" in body else " answered but is not the canary")
 
 
+DKIM_SELECTORS = ["default", "mail", "selector1", "selector2", "google", "resend", "k1", "k2", "s1", "s2", "smtp", "dkim", "mandrill", "mx", "zoho", "protonmail", "protonmail2", "protonmail3"]
+
+
+def doh(name: str, rtype: str, http=None) -> list[str]:
+    """DNS-over-HTTPS (Cloudflare). Returns answer data strings; [] when none."""
+    http = http or discovery.http_get
+    body, _ = http(f"https://cloudflare-dns.com/dns-query?name={name}&type={rtype}", 15, 50000, {"Accept": "application/dns-json"})
+    return [a.get("data", "") for a in json.loads(body).get("Answer", [])]
+
+
+def dns_auth(domain: str, http=None) -> list[tuple[str, bool, str]]:
+    out = []
+    try:
+        mx = doh(domain, "MX", http)
+        out.append((f"DNS: MX/receiving records exist for sending domain", bool(mx), "" if mx else f"add MX records for {domain} (needed to receive replies)"))
+        txt = [x.strip('"') for x in doh(domain, "TXT", http)]
+        spf = [x for x in txt if x.lower().startswith("v=spf1")]
+        out.append(("DNS: SPF record", bool(spf), "" if spf else f"add a TXT record on {domain}: v=spf1 include:<your mail provider> ~all"))
+        dm = [x for x in doh("_dmarc." + domain, "TXT", http) if "v=DMARC1" in x]
+        out.append(("DNS: DMARC record", bool(dm), "" if dm else f"add TXT _dmarc.{domain}: v=DMARC1; p=none; rua=mailto:<your address> (tighten to quarantine later)"))
+        found = next((s for s in DKIM_SELECTORS if doh(f"{s}._domainkey.{domain}", "TXT", http) or doh(f"{s}._domainkey.{domain}", "CNAME", http)), None)
+        out.append(("DNS: DKIM record", bool(found), f"selector '{found}'" if found else f"none found at common selectors; publish the DKIM key your provider gives you at <selector>._domainkey.{domain}"))
+    except Exception as exc:  # noqa: BLE001
+        out.append(("DNS authentication lookup", False, f"lookup failed: {type(exc).__name__}"))
+    return out
+
+
+def smtp_login_check(env) -> tuple[bool, str]:
+    """Connect + authenticate + QUIT. Sends nothing."""
+    try:
+        prov = mailer.provider_from_env(env)
+        if not isinstance(prov, mailer.SmtpProvider):
+            return True, "not using SMTP"
+        s = prov._connect()
+        try:
+            if prov.user:
+                s.login(prov.user, prov.password)
+        finally:
+            try:
+                s.quit()
+            except Exception:  # noqa: BLE001
+                pass
+        return True, "authenticated, nothing sent"
+    except Exception as exc:  # noqa: BLE001
+        return False, f"{type(exc).__name__}: check host, port, security (starttls/ssl), user, password"
+
+
+def imap_login_check(env, factory=None) -> tuple[bool, str]:
+    import imaplib
+    host, user = env.get("OUTREACH_IMAP_HOST"), env.get("OUTREACH_IMAP_USER") or env.get("OUTREACH_SMTP_USER")
+    pw = env.get("OUTREACH_IMAP_PASS") or env.get("OUTREACH_SMTP_PASS")
+    try:
+        c = factory(host) if factory else imaplib.IMAP4_SSL(host, timeout=30)
+        c.login(user, pw); c.select("INBOX", readonly=True)
+        try:
+            c.logout()
+        except Exception:  # noqa: BLE001
+            pass
+        return True, "logged in read-only"
+    except Exception as exc:  # noqa: BLE001
+        return False, f"{type(exc).__name__}: check IMAP host/user/app password and that IMAP is enabled"
+
+
 def preflight(cfg: dict, env, http=None) -> Report:
     r = Report()
-    r.add("AMALA_PRIVATE_STORE set", bool(env.get("AMALA_PRIVATE_STORE")), "private PostgreSQL URL")
+    live_on = env.get("AMALA_OUTREACH_MODE") == "live"
+    r.add("LIVE OUTREACH IS " + ("ENABLED" if live_on else "DISABLED (safe)"), True if not live_on else "skip", "set AMALA_OUTREACH_MODE=live only after you authorise it" if not live_on else "emails to real businesses can be sent")
+    # secrets, named one by one --------------------------------------------------------------------------------------------------------------------
+    for name, why in [("AMALA_PRIVATE_STORE", "private PostgreSQL URL"), ("OUTREACH_FROM_EMAIL", "sender address"), ("OUTREACH_TEST_EMAIL", "your authorised test inbox")]:
+        r.add(f"secret {name}", bool(env.get(name)), "" if env.get(name) else f"missing: {why}")
+    has_smtp = all(env.get(k) for k in ("OUTREACH_SMTP_HOST", "OUTREACH_SMTP_USER", "OUTREACH_SMTP_PASS"))
+    for name in ("OUTREACH_SMTP_HOST", "OUTREACH_SMTP_USER", "OUTREACH_SMTP_PASS"):
+        r.add(f"secret {name}", bool(env.get(name)) or "skip" if env.get("RESEND_API_KEY") else bool(env.get(name)), "" if env.get(name) or env.get("RESEND_API_KEY") else "missing (or use RESEND_API_KEY instead)")
+    r.add("secret RESEND_API_KEY (alternative to SMTP)", bool(env.get("RESEND_API_KEY")) or ("skip" if has_smtp else False), "" if env.get("RESEND_API_KEY") or has_smtp else "missing (only needed if not using SMTP)")
+    for name in ("OUTREACH_IMAP_HOST",):
+        r.add(f"secret {name}", bool(env.get(name)), "" if env.get(name) else "missing: needed to detect replies, bounces and unsubscribes")
+    r.add("email provider selected", mailer.provider_from_env(env) is not None)
+    # connections ------------------------------------------------------------------------------------------------------------------------------------
     if env.get("AMALA_PRIVATE_STORE"):
         try:
-            OutreachStore.open(env["AMALA_PRIVATE_STORE"]).counts()
-            r.add("private store reachable", True)
+            s = OutreachStore.open(env["AMALA_PRIVATE_STORE"])
+            from .db import MIGRATIONS
+            ver = s.db.schema_version()
+            r.add("private database connection", True, f"connected; schema version {ver}/{len(MIGRATIONS)} (migrations apply automatically)")
+            if not env["AMALA_PRIVATE_STORE"].startswith("sqlite:") and "sslmode=disable" in env["AMALA_PRIVATE_STORE"]:
+                r.add("database uses TLS", False, "remove sslmode=disable")
         except Exception as exc:  # noqa: BLE001
-            r.add("private store reachable", False, type(exc).__name__)
-    r.add("email provider (SMTP or Resend)", mailer.provider_from_env(env) is not None)
-    r.add("IMAP for replies/bounces/opt-outs", bool(env.get("OUTREACH_IMAP_HOST") and (env.get("OUTREACH_IMAP_USER") or env.get("OUTREACH_SMTP_USER"))))
-    for g in compliance.sender_identity_problems(cfg, env):
-        r.add("sender identity", False, g[:70])
-    r.add("OUTREACH_TEST_EMAIL set (for self test)", bool(env.get("OUTREACH_TEST_EMAIL")))
-    r.add("AMALA_OUTREACH_MODE=live", env.get("AMALA_OUTREACH_MODE") == "live", "set only after the self test passes")
+            r.add("private database connection", False, f"{type(exc).__name__}: check URL, password, that the host allows GitHub runners, and sslmode")
+    else:
+        r.add("private database connection", "skip", "no AMALA_PRIVATE_STORE")
+    if mailer.provider_from_env(env) and has_smtp:
+        ok, d = smtp_login_check(env); r.add("SMTP login (nothing sent)", ok, d)
+    if env.get("OUTREACH_IMAP_HOST"):
+        ok, d = imap_login_check(env); r.add("IMAP login (read-only)", ok, d)
+    # identity + DNS -----------------------------------------------------------------------------------------------------------------------------------
+    gaps = compliance.sender_identity_problems(cfg, env)
+    for g in gaps:
+        r.add("sender identity", False, g[:90])
+    if not gaps:
+        r.add("sender identity", True)
+    frm = mailer.sender_from_env(env)
+    if frm:
+        for name, ok, d in dns_auth(frm.split("@")[1], http):
+            r.add(name, ok, d)
+    else:
+        r.add("DNS SPF/DKIM/DMARC", "skip", "needs OUTREACH_FROM_EMAIL")
+    # deployment ---------------------------------------------------------------------------------------------------------------------------------------
     ok, detail = pages_check(cfg, http)
     r.add("GitHub Pages serves demo URLs", ok, detail)
+    root = Path(__file__).resolve().parents[2]
+    r.add("docs/.nojekyll present", (root / "docs/.nojekyll").exists())
+    r.add("scheduler workflow polls every 20 min", "7,27,47 * * * *" in (root / ".github/workflows/amala-scheduler.yml").read_text())
     return r

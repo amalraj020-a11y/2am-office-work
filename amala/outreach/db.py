@@ -2,6 +2,7 @@
 SQL is written with `?` placeholders and translated for PostgreSQL. All timestamps are ISO-8601 UTC strings."""
 from __future__ import annotations
 
+import datetime as dt
 import sqlite3
 import threading
 import urllib.parse
@@ -30,6 +31,14 @@ CREATE INDEX IF NOT EXISTS ix_prospects_status ON prospects(status);
 CREATE INDEX IF NOT EXISTS ix_messages_prospect ON messages(prospect_id);
 CREATE INDEX IF NOT EXISTS ix_messages_hdr ON messages(message_id_header);
 """
+
+
+MIGRATIONS = [
+    (1, [s.strip() for s in SCHEMA.split(";") if s.strip()]),
+    (2, ["CREATE INDEX IF NOT EXISTS idx_messages_prospect ON messages(prospect_id)",
+         "CREATE INDEX IF NOT EXISTS idx_prospects_status ON prospects(kind, status)",
+         "CREATE INDEX IF NOT EXISTS idx_events_prospect ON events(prospect_id)"]),
+]
 
 
 class Db:
@@ -78,8 +87,28 @@ class Db:
         return rows[0] if rows else None
 
     def init_schema(self):
-        for stmt in [s.strip() for s in SCHEMA.split(";") if s.strip()]:
-            self.execute(stmt)
+        self.migrate()
+
+    def schema_version(self) -> int:
+        try:
+            r = self.one("SELECT MAX(version) AS v FROM schema_migrations")
+            return int(r["v"] or 0) if r else 0
+        except Exception:  # noqa: BLE001  (table does not exist yet)
+            return 0
+
+    def migrate(self) -> list[int]:
+        """Applies pending migrations in order (idempotent, safe to run on every start). Returns the versions applied."""
+        self.execute("CREATE TABLE IF NOT EXISTS schema_migrations(version INTEGER PRIMARY KEY, applied_at TEXT NOT NULL)")
+        have = {r["version"] for r in self.query("SELECT version FROM schema_migrations")}
+        applied = []
+        for version, statements in MIGRATIONS:
+            if version in have:
+                continue
+            for stmt in statements:
+                self.execute(stmt)
+            self.execute("INSERT INTO schema_migrations(version, applied_at) VALUES(?,?)", (version, dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")))
+            applied.append(version)
+        return applied
 
     def close(self):
         self.conn.close()

@@ -90,7 +90,7 @@ class PreLaunch(unittest.TestCase):
     def test_preflight_lists_every_missing_item_and_leaks_no_secret(self):
         rep = selftest.preflight({**CFG, "sender": {**CFG["sender"], "postal_address": ""}}, {"OUTREACH_SMTP_PASS": "supersecret"}, lambda *a, **k: (_ for _ in ()).throw(OSError("x")))
         names = " | ".join(n for n, s, _ in rep.rows if s == "FAIL")
-        for needle in ("AMALA_PRIVATE_STORE", "email provider", "IMAP", "sender identity", "OUTREACH_TEST_EMAIL", "AMALA_OUTREACH_MODE", "GitHub Pages"):
+        for needle in ("AMALA_PRIVATE_STORE", "email provider", "IMAP", "sender identity", "OUTREACH_TEST_EMAIL", "GitHub Pages"):
             self.assertIn(needle, names)
         self.assertNotIn("supersecret", rep.text())
 
@@ -98,6 +98,44 @@ class PreLaunch(unittest.TestCase):
         d = Path(tempfile.mkdtemp()); (d / "logs").mkdir()
         (d / "logs" / "a.log").write_text("sent to owner@bistro.example.org"); self.assertTrue(audit_state_dir(d))
         (d / "logs" / "a.log").write_text("5 discovered, 3 accepted"); self.assertFalse(audit_state_dir(d))
+
+    def test_preflight_live_flag_is_reported_and_defaults_to_disabled(self):
+        down = lambda *a, **k: (_ for _ in ()).throw(OSError("x"))
+        self.assertIn("DISABLED", selftest.preflight(CFG, {}, down).rows[0][0])
+        self.assertIn("ENABLED", selftest.preflight(CFG, {"AMALA_OUTREACH_MODE": "live"}, down).rows[0][0])
+
+    def test_dns_auth_reports_each_record(self):
+        zone = {("multimax.example", "MX"): ["10 mx"], ("multimax.example", "TXT"): ['"v=spf1 include:x ~all"'],
+                ("_dmarc.multimax.example", "TXT"): ['"v=DMARC1; p=none"'], ("s1._domainkey.multimax.example", "TXT"): ['"k=rsa; p=abc"']}
+        def http(url, *a, **k):
+            q = dict(x.split("=") for x in url.split("?")[1].split("&"))
+            ans = [{"data": d} for d in zone.get((q["name"], q["type"]), [])]
+            return json.dumps({"Answer": ans}).encode(), url
+        got = {n: ok for n, ok, _ in selftest.dns_auth("multimax.example", http)}
+        self.assertTrue(all(got.values()), got)
+        del zone[("_dmarc.multimax.example", "TXT")]; del zone[("s1._domainkey.multimax.example", "TXT")]
+        got = {n: (ok, d) for n, ok, d in selftest.dns_auth("multimax.example", http)}
+        self.assertFalse(got["DNS: DMARC record"][0]); self.assertIn("_dmarc.multimax.example", got["DNS: DMARC record"][1])
+        self.assertFalse(got["DNS: DKIM record"][0])
+
+    def test_preflight_checks_real_connections_without_sending(self):
+        srv = self.srv; port = srv.srv.server_address[1]
+        env = {**ENV, "OUTREACH_SMTP_HOST": "127.0.0.1", "OUTREACH_SMTP_PORT": str(port), "OUTREACH_SMTP_USER": "u", "OUTREACH_SMTP_PASS": "p", "OUTREACH_SMTP_SECURITY": "none",
+               "AMALA_PRIVATE_STORE": "sqlite::memory:"}
+        ok, d = selftest.smtp_login_check(env); self.assertTrue(ok, d); self.assertEqual(srv.received, [])
+        srv.auth_ok = False
+        ok, d = selftest.smtp_login_check(env); self.assertFalse(ok); self.assertNotIn("p", d.split(":")[0])
+        class Bad:
+            def login(self, u, p): raise OSError("auth")
+        self.assertFalse(selftest.imap_login_check({"OUTREACH_IMAP_HOST": "h", "OUTREACH_IMAP_USER": "u", "OUTREACH_IMAP_PASS": "p"}, lambda h: Bad())[0])
+        class Good:
+            def login(self, u, p): pass
+            def select(self, *a, **k): self.ro = k.get("readonly") or (len(a) > 1 and a[1]); return "OK", []
+            def logout(self): pass
+        self.assertTrue(selftest.imap_login_check({"OUTREACH_IMAP_HOST": "h", "OUTREACH_IMAP_USER": "u", "OUTREACH_IMAP_PASS": "p"}, lambda h: Good())[0])
+        rep = selftest.preflight(CFG, env, lambda *a, **k: (b'{"Answer": []}', "u"))
+        row = {n: (s, d) for n, s, d in rep.rows}
+        self.assertEqual(row["private database connection"][0], "PASS"); self.assertIn("schema version 2/2", row["private database connection"][1])
 
 
 if __name__ == "__main__":

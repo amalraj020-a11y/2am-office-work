@@ -45,3 +45,12 @@
 - Actions rehearsals (no send, no persistence): real Overpass discovery returned 10 candidates with public emails, 5 recorded, 1 verified, 1 demo built and passed all checks. Company kind: 3 candidates, 0 verified (correctly strict). Overpass is intermittently rate-limited; failures are reported, mirrors tried.
 - NOT verified: any real email send/delivery (no provider credentials), Pages-hosted demo URL, Drive workbook.
 - Fixed during rehearsal: phone check false positive on opening hours; rehearsal had consumed the real slot (now never persists state).
+
+## 2026-12-18 - Pre-launch verification and infrastructure
+- Added `outreach-selftest` workflow + `amala outreach-selftest/outreach-preflight`: test-address-only end-to-end send, recipient guard, reply/opt-out detection, public-state privacy scan. Unit-tested against a fake SMTP server and fake inbox only; **no real email has been sent or delivered, no real mailbox verified.**
+- Preflight now names every missing secret, tests DB connection + schema version, SMTP login (nothing sent), IMAP login (read-only), SPF/DKIM/DMARC/MX via DoH, Pages canary, deployment files.
+- Versioned DB migrations (`schema_migrations`, v1 schema, v2 indexes); tested upgrade of a legacy DB and idempotence on SQLite and real PostgreSQL 16.
+- Scheduling finding: only 2 of ~14 expected daily `schedule` runs fired for the Amala workflows (hours late); replaced per-slot crons by a 20-minute poll (`7,27,47 * * * *`) relying on idempotent `tick` catch-up. To be re-verified after a day of observation.
+- Pages: `has_pages=false`; token cannot enable (403); the built-in browser is not signed in to GitHub. Manual step documented (docs/outreach-setup.md section F).
+- Excel/Drive: `amala/excel_log.py` + `amala excel-sync` step (service account, existing workbook id only, Google Sheet append or lossless-only .xlsx update, idempotent, counts only). Tested against a fake Google API; **not run against Drive: needs GOOGLE_SERVICE_ACCOUNT_JSON and AMALA_WORKBOOK_FILE_ID.**
+- Tests: 176 OK. Live outreach remains disabled (`AMALA_OUTREACH_MODE` unset).

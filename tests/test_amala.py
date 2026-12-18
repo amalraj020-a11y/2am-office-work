@@ -49,11 +49,9 @@ class SchedulerTests(Base):
         times = sorted(d.ist_time for d in self.cfg.departments.values())
         self.assertEqual(times, ["00:00", "01:00", "02:00", "03:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "21:00", "22:00", "23:00"])
 
-    def test_cron_utc_matches_ist_slots(self):
+    def test_cron_polls_often_enough_to_catch_every_slot(self):
         wf = (ROOT / ".github/workflows/amala-scheduler.yml").read_text()
-        for d in self.cfg.departments.values():
-            ist = slot_instant(dt.date(2026, 12, 18), d.ist_time).astimezone(UTC)
-            self.assertIn(f"'{ist.minute} {ist.hour} * * *'", wf, d.id)
+        self.assertIn("'7,27,47 * * * *'", wf)   # tick is idempotent; 20-min polling + 6h catch-up beats GitHub's dropped/late crons
 
     def test_utc_evening_is_next_ist_day(self):
         now = utc("2026-12-17T19:31:00+00:00")  # 01:01 IST on 18th

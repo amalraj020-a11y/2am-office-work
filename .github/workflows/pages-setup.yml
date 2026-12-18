@@ -33,7 +33,7 @@ jobs:
         if: ${{ inputs.enable }}
         run: |
           if gh api repos/$REPO/pages >/dev/null 2>&1; then echo "Pages already configured"; exit 0; fi
-          gh api -X POST repos/$REPO/pages -f 'source[branch]=main' -f 'source[path]=/docs' 2>&1 | head -c 600 && echo "enable request sent" || echo "REFUSED by GitHub: workflow token lacks admin rights. Manual step: Settings > Pages > Build and deployment > Source: Deploy from a branch > Branch: main, folder: /docs > Save."
+          if gh api -X POST repos/$REPO/pages -f 'source[branch]=main' -f 'source[path]=/docs' >/dev/null 2>&1; then echo "Pages enabled"; else echo "REFUSED by GitHub: workflow token lacks admin rights. Manual step: Settings > Pages > Build and deployment > Source: Deploy from a branch > Branch: main, folder: /docs > Save."; fi
       - name: Probe
         run: |
           sleep 20

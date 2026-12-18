@@ -133,6 +133,24 @@ def cmd_outreach_preflight(args) -> int:
     return 0
 
 
+def cmd_excel_sync(args) -> int:
+    """Append finished jobs of the last 48 h to the owner's existing Drive workbook. Never fails the pipeline."""
+    import os
+    from . import excel_log
+    state = State(Path(args.state_dir or ".amala-state"))
+    jobs = [dict(j) for j in state.jobs_since(iso(now_utc() - dt.timedelta(hours=48)))]
+    try:
+        out = excel_log.sync(os.environ, jobs)
+        print("excel sync:", out)
+    except excel_log.NotConfigured as exc:
+        print(f"excel sync: NOT_CONFIGURED ({exc})")
+    except excel_log.Blocked as exc:
+        print(f"excel sync: BLOCKED ({exc})")
+    except Exception as exc:  # noqa: BLE001
+        print(f"excel sync: FAILED ({type(exc).__name__}: {str(exc)[:160]})")
+    return 0
+
+
 def cmd_plan(args) -> int:
     cfg = load_config(state_dir=args.state_dir)
     for dept in sorted(cfg.departments.values(), key=lambda d: d.ist_time):
@@ -166,6 +184,7 @@ def main(argv=None) -> int:
     sub.add_parser("audit-state").set_defaults(fn=cmd_audit_state)
     s = sub.add_parser("outreach-selftest"); s.add_argument("department", choices=["bizdev_am", "bizdev_pm", "localweb_am", "localweb_pm"]); s.add_argument("--wait-minutes", type=float, default=0); s.set_defaults(fn=cmd_outreach_selftest)
     sub.add_parser("outreach-preflight").set_defaults(fn=cmd_outreach_preflight)
+    sub.add_parser("excel-sync").set_defaults(fn=cmd_excel_sync)
     sub.add_parser("plan").set_defaults(fn=cmd_plan)
     i = sub.add_parser("identity"); i.add_argument("department"); i.set_defaults(fn=cmd_identity)
     c = sub.add_parser("commit-outputs"); c.add_argument("--no-push", action="store_true"); c.set_defaults(fn=cmd_commit)

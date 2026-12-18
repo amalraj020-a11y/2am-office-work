@@ -45,7 +45,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install optional outreach dependency (PostgreSQL driver)
-        run: pip install --quiet pg8000
+        run: pip install --quiet pg8000 cryptography openpyxl
       - name: Restore persistent state
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -97,6 +97,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python -m amala commit-outputs
+      - name: Append finished jobs to the existing Drive workbook (no-op until configured)
+        if: always() && !inputs.rehearsal
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          AMALA_WORKBOOK_FILE_ID: ${{ secrets.AMALA_WORKBOOK_FILE_ID || vars.AMALA_WORKBOOK_FILE_ID }}
+          AMALA_WORKBOOK_TAB: ${{ vars.AMALA_WORKBOOK_TAB }}
+        run: python -m amala excel-sync
       - name: Persist state
         if: always() && !inputs.rehearsal
         env:
