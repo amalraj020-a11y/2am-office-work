@@ -1,0 +1,50 @@
+{
+  "sender": {
+    "name": "Amala",
+    "company": "MultiMax",
+    "website": "https://amalraj020-a11y.github.io/2am-office-work/",
+    "postal_address": "",
+    "signature_role": "Software, AI and website development"
+  },
+  "rules": {
+    "allowed_countries": ["IN", "US", "CA", "AU", "NZ", "SG", "AE", "ZA", "GB"],
+    "blocked_domains": [],
+    "max_emails_per_day": 20,
+    "max_new_emails_per_run": 5,
+    "domain_cooldown_days": 90,
+    "followup_days": [5, 12],
+    "max_followups": 2,
+    "require_live_flag": true
+  },
+  "discovery": {
+    "overpass_url": "https://overpass-api.de/api/interpreter",
+    "radius_m": 12000,
+    "max_candidates_per_run": 40,
+    "max_site_fetches_per_run": 25,
+    "cities": [
+      {"name": "Nagercoil", "country": "IN", "lat": 8.1833, "lon": 77.4119},
+      {"name": "Chennai", "country": "IN", "lat": 13.0827, "lon": 80.2707},
+      {"name": "Bengaluru", "country": "IN", "lat": 12.9716, "lon": 77.5946},
+      {"name": "Dubai", "country": "AE", "lat": 25.2048, "lon": 55.2708},
+      {"name": "Singapore", "country": "SG", "lat": 1.3521, "lon": 103.8198},
+      {"name": "Austin", "country": "US", "lat": 30.2672, "lon": -97.7431},
+      {"name": "Denver", "country": "US", "lat": 39.7392, "lon": -104.9903},
+      {"name": "Toronto", "country": "CA", "lat": 43.6532, "lon": -79.3832},
+      {"name": "Manchester", "country": "GB", "lat": 53.4808, "lon": -2.2426},
+      {"name": "Brisbane", "country": "AU", "lat": -27.4698, "lon": 153.0251},
+      {"name": "Auckland", "country": "NZ", "lat": -36.8485, "lon": 174.7633},
+      {"name": "Cape Town", "country": "ZA", "lat": -33.9249, "lon": 18.4241}
+    ],
+    "local_categories": [
+      ["amenity", "restaurant"], ["amenity", "cafe"], ["tourism", "hotel"], ["tourism", "guest_house"], ["amenity", "clinic"], ["amenity", "dentist"],
+      ["amenity", "school"], ["shop", "hairdresser"], ["shop", "beauty"], ["shop", "clothes"], ["shop", "furniture"], ["office", "travel_agent"], ["office", "estate_agent"]
+    ],
+    "company_categories": [["office", "company"], ["office", "it"], ["office", "consulting"], ["office", "logistics"], ["office", "architect"], ["office", "engineer"],
+                           ["office", "accountant"], ["office", "insurance"], ["craft", "electronics_repair"]]
+  },
+  "demo": {
+    "base_url": "https://amalraj020-a11y.github.io/2am-office-work/demos/",
+    "dir": "docs/demos",
+    "max_new_prototypes_per_run": 3
+  }
+}
