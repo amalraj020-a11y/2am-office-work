@@ -215,8 +215,8 @@ class Department(BaseDepartment):
         try:
             cands = discovery.fetch_candidates(dcfg, kind, city, key, value, POST_OVERPASS)
         except Exception as exc:  # noqa: BLE001
-            stats["discovery_error"] = type(exc).__name__
-            ctx.log.warn(f"discovery query failed: {type(exc).__name__}")
+            stats["discovery_error"] = str(exc)[:200]
+            ctx.log.warn(f"discovery query failed: {str(exc)[:200]}")
             return
         stats["search"] = f"{city['name']}/{key}={value}"
         stats["candidates_with_public_email"] = len(cands)

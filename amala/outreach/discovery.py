@@ -233,7 +233,19 @@ def fetch_candidates(cfg: dict, kind: str, city: dict, key: str, value: str, pos
     if post:
         data = post(q)
     else:
-        req = urllib.request.Request(cfg["overpass_url"], urllib.parse.urlencode({"data": q}).encode(), {"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=90) as resp:
-            data = json.loads(resp.read().decode())
+        errors = []
+        data = None
+        for url in [cfg["overpass_url"], *cfg.get("overpass_mirrors", [])]:
+            try:
+                req = urllib.request.Request(url, urllib.parse.urlencode({"data": q}).encode(),
+                                             {"User-Agent": UA, "Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded"})
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    data = json.loads(resp.read().decode())
+                break
+            except urllib.error.HTTPError as exc:
+                errors.append(f"{urllib.parse.urlparse(url).hostname}:HTTP{exc.code}")
+            except Exception as exc:  # noqa: BLE001
+                errors.append(f"{urllib.parse.urlparse(url).hostname}:{type(exc).__name__}")
+        if data is None:
+            raise RuntimeError("overpass unavailable: " + ", ".join(errors))
     return parse_overpass(data, kind, city, f"{key}={value}")
