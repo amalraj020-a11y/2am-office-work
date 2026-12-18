@@ -104,12 +104,12 @@ jobs:
           elif [[ -n "$ONLY" ]]; then python -m amala run "$ONLY" --force
           else python -m amala tick; fi
       - name: Commit and push verified outputs (per-department GitHub identity)
-        if: always()
+        if: always() && !inputs.rehearsal
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python -m amala commit-outputs
       - name: Persist state
-        if: always()
+        if: always() && !inputs.rehearsal
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: scripts/amala_state.sh push
