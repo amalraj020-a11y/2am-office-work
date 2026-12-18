@@ -42,6 +42,25 @@ def open_store(env, rehearsal: bool) -> OutreachStore:
     return OutreachStore.open(spec)
 
 
+EVIDENCE_MAX_AGE_DAYS = 30
+
+
+def golive_gaps(store, cfg, now, http=None) -> list[str]:
+    """Extra safety: even with mode=live, sending needs recorded REAL evidence (written by `amala outreach-selftest` into the private store):
+    a self-test email replied to (proves receipt), an unsubscribe reply detected, and demo hosting answering right now."""
+    gaps = []
+    ev = store.get_meta("golive_evidence", {}) or {}
+    for key, label in (("reply_detected_at", "self-test reply detection not yet proven"), ("optout_detected_at", "self-test unsubscribe detection not yet proven")):
+        at = ev.get(key)
+        if not at or dt.datetime.fromisoformat(at) < now - dt.timedelta(days=EVIDENCE_MAX_AGE_DAYS):
+            gaps.append(label)
+    from ..outreach import selftest
+    ok, _ = selftest.pages_check(cfg, http or discovery.http_get)
+    if not ok:
+        gaps.append("demo hosting not live")
+    return gaps
+
+
 def code_only(detail: str) -> str:
     """Public-safe failure reason: strips anything that could echo an address or provider text."""
     return EMAIL_IN_TEXT.sub("[addr]", detail)[:60]
@@ -58,9 +77,10 @@ class Department(BaseDepartment):
         provider = PROVIDER or mailer.provider_from_env(env)
         sender_email = mailer.sender_from_env(env)
         identity_gaps = compliance.sender_identity_problems(cfg, env)
-        live = env.get("AMALA_OUTREACH_MODE") == "live" and provider is not None and not identity_gaps and not rehearsal
+        gate_gaps = golive_gaps(store, cfg, now, HTTP_GET) if env.get("AMALA_OUTREACH_MODE") == "live" and not rehearsal else ["mode is not live"]
+        live = env.get("AMALA_OUTREACH_MODE") == "live" and provider is not None and not identity_gaps and not gate_gaps and not rehearsal
         stats = {"synced": {}, "followups_sent": 0, "emails_attempted": 0, "accepted": 0, "failed": 0, "queued_drafts": 0, "blocked_by_compliance": {},
-                 "discovered": 0, "verified": 0, "rejected": 0, "prototypes": 0, "replies": 0, "opt_outs": 0, "bounces": 0, "followups_scheduled": 0,
+                 "discovered": 0, "verified": 0, "rejected": 0, "prototypes": 0, "replies": 0, "opt_outs": 0, "bounces": 0, "followups_scheduled": 0, "delivered": 0,
                  "failure_codes": {}, "demo_urls": []}
         commits_paths: list[str] = []
 
@@ -72,6 +92,7 @@ class Department(BaseDepartment):
                     c = inbox.process_raw(store, IMAP_FETCH(env), now)
                     stats["synced"].update(c); stats["replies"], stats["opt_outs"], stats["bounces"] = c["replies"], c["opt_outs"], c["hard_bounces"]
                 stats["synced"]["delivery"] = inbox.sync_delivery_status(store, provider, now)
+                stats["delivered"] = stats["synced"]["delivery"].get("delivered", 0)
             except Exception as exc:  # noqa: BLE001
                 stats["synced"]["error"] = type(exc).__name__
                 ctx.log.warn(f"mailbox sync failed: {type(exc).__name__}")
@@ -98,7 +119,7 @@ class Department(BaseDepartment):
         store.set_meta(f"digest:{ctx.job_key}", self.private_digest(store, now))
         status, summary = self.judge(kind, stats, live, provider, identity_gaps, rehearsal)
         details = {k: v for k, v in stats.items()}
-        details.update({"mode": "rehearsal" if rehearsal else ("live" if live else "draft-only"), "sending_blocked_by": [g[:60] for g in identity_gaps] + ([] if provider else ["no email provider secrets"])})
+        details.update({"mode": "rehearsal" if rehearsal else ("live" if live else "draft-only"), "sending_blocked_by": [g[:60] for g in identity_gaps] + ([] if provider else ["no email provider secrets"]) + [g[:60] for g in gate_gaps if g != "mode is not live"]})
         return DeptResult(status, summary, details, commits=[{"account": ctx.cfg.departments[ctx.dept.id].github_account, "paths": commits_paths,
                                                             "message": f"Outreach demos {to_ist(ctx.slot_time).date().isoformat()} ({kind}): {stats['prototypes']} new"}] if commits_paths and not rehearsal else [])
 

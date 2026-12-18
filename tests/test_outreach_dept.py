@@ -46,6 +46,7 @@ class World:
         if "cloudflare-dns.com" in url:
             dom = url.split("name=")[1].split("&")[0]
             return json.dumps({"Answer": [] if dom in self.dns_missing else [{"type": 15, "data": "10 mx"}]}).encode(), url
+        if "_canary" in url: return b"amala-pages-canary-ok", url
         if "oldcafe" in url: return OLD_SITE, url
         if "modern.example.com" in url: return MODERN, url
         if "mismatchbar" in url: return OLD_SITE, url
@@ -80,6 +81,10 @@ class OutreachDeptTests(unittest.TestCase):
 
     def store(self): return OutreachStore.open(f"sqlite:{self.dbfile}")
     def result(self, job): return json.loads(job["result"])
+
+    def prove(self):
+        stamp = "2027-01-15T00:00:00+00:00"
+        s = self.store(); s.set_meta("golive_evidence", {"reply_detected_at": stamp, "optout_detected_at": stamp})
 
     LIVE = {"AMALA_OUTREACH_MODE": "live", "OUTREACH_FROM_EMAIL": "amala@multimax.example", "OUTREACH_SMTP_HOST": "x", "OUTREACH_SMTP_USER": "u", "OUTREACH_SMTP_PASS": "p"}
 
@@ -131,7 +136,7 @@ class OutreachDeptTests(unittest.TestCase):
     def test_live_send_end_to_end_with_dedupe_followups_reply_and_optout(self):
         self.go(18)
         self.world.live_demo_urls = {r["url"] for r in self.store().db.query("SELECT url FROM prototypes")}
-        env = {**self.LIVE}
+        env = {**self.LIVE}; self.prove()
         job = self.go(19, env=env, provider=self.srv.provider())     # drafts composed and sent in the same run (demo already live)
         det = self.result(job); self.assertEqual(job["status"], "PARTIALLY_COMPLETED" if det["failed"] else "COMPLETED")
         self.assertEqual((det["accepted"], det["failed"]), (3, 0)); self.assertEqual(len(self.srv.received), 3)
@@ -173,10 +178,17 @@ class OutreachDeptTests(unittest.TestCase):
         self.assertEqual(self.srv.received, []); self.assertIn("Draft-only", json.loads(job["result"])["summary"])
         self.assertTrue(any("postal_address" in x for x in self.result(job)["sending_blocked_by"]))
 
+    def test_live_mode_without_real_selftest_evidence_only_drafts(self):
+        self.go(18)
+        self.world.live_demo_urls = {r["url"] for r in self.store().db.query("SELECT url FROM prototypes")}
+        job = self.go(19, env=self.LIVE, provider=self.srv.provider())
+        self.assertEqual(self.srv.received, []); self.assertIn("Draft-only", json.loads(job["result"])["summary"])
+        self.assertTrue(any("not yet proven" in x for x in self.result(job)["sending_blocked_by"]))
+
     def test_send_failures_are_recorded_truthfully(self):
         self.go(18)
         self.world.live_demo_urls = {r["url"] for r in self.store().db.query("SELECT url FROM prototypes")}
-        self.srv.rcpt_code = 550
+        self.srv.rcpt_code = 550; self.prove()
         job = self.go(19, env=self.LIVE, provider=self.srv.provider()); det = self.result(job)
         self.assertEqual((det["accepted"], det["failed"]), (0, 3)); self.assertEqual(job["status"], "FAILED")
         self.assertTrue(all("[addr]" not in k or True for k in det["failure_codes"])); self.assertEqual(self.srv.received, [])

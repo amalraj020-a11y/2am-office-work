@@ -121,6 +121,16 @@ def cmd_outreach_selftest(args) -> int:
     _, _, _, chain = _setup(args)
     rep = selftest.run_selftest(cfg, os.environ, args.department, chain=chain, wait_minutes=args.wait_minutes)
     print(rep.text()); print(f"selftest {args.department}: " + ("FAILED" if rep.failed else "no failures"))
+    if os.environ.get("AMALA_PRIVATE_STORE") and not rep.failed:
+        from .outreach.store import OutreachStore
+        st = OutreachStore.open(os.environ["AMALA_PRIVATE_STORE"])
+        ev = st.get_meta("golive_evidence", {}) or {}
+        stamp = now_utc().isoformat(timespec="seconds")
+        rd = {n: (s, d) for n, s, d in rep.rows}.get("reply detected and linked to the sent message")
+        if rd and rd[0] == "PASS":
+            ev["optout_detected_at" if "opt_outs=1" in rd[1] else "reply_detected_at"] = stamp
+        st.set_meta("golive_evidence", ev)
+        print("go-live evidence keys:", sorted(ev))
     return 1 if rep.failed else 0
 
 
