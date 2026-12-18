@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RepoBoard Agent</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface-hover: #334155;
+    --border: #334155;
+    --text: #f8fafc;
+    --text-muted: #94a3b8;
+    --primary: #38bdf8;
+    --primary-hover: #0ea5e9;
+    --agent: #c084fc;
+    --human: #34d399;
+    --font: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.5; padding: 1.5rem; }
+  header { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
+  @media(min-width: 768px) { header { flex-direction: row; justify-content: space-between; align-items: center; } }
+  h1 { font-size: 1.5rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+  h1 span { font-size: 0.8rem; background: #0369a1; color: #e0f2fe; padding: 0.2rem 0.5rem; border-radius: 4px; }
+  .controls { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+  button, .btn { background: var(--surface); color: var(--text); border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; font-size: 0.875rem; font-weight: 500; transition: background 0.2s, border-color 0.2s; }
+  button:hover, .btn:hover { background: var(--surface-hover); border-color: var(--text-muted); }
+  button.primary { background: var(--primary); color: #0f172a; border: none; font-weight: 600; }
+  button.primary:hover { background: var(--primary-hover); }
+  
+  .tabs { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+  .tab { background: none; border: none; color: var(--text-muted); padding: 0.5rem 1rem; cursor: pointer; border-radius: 6px; font-weight: 600; }
+  .tab.active { background: var(--surface); color: var(--text); }
+  
+  .view-section { display: none; }
+  .view-section.active { display: block; }
+
+  /* Kanban Board */
+  .kanban { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .column { background: rgba(30, 41, 59, 0.5); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; display: flex; flex-direction: column; min-height: 400px; }
+  .column-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; font-weight: 600; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  .task-list { display: flex; flex-direction: column; gap: 0.75rem; flex-grow: 1; }
+  .task-card { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 0.875rem; cursor: pointer; transition: transform 0.1s, border-color 0.2s; }
+  .task-card:hover { border-color: var(--primary); transform: translateY(-1px); }
+  .task-title { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.5rem; }
+  .task-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: var(--text-muted); }
+  .badge { padding: 0.1rem 0.4rem; border-radius: 4px; font-weight: 500; text-transform: uppercase; font-size: 0.65rem; }
+  .badge-human { background: rgba(52, 211, 153, 0.15); color: var(--human); border: 1px solid rgba(52, 211, 153, 0.3); }
+  .badge-agent { background: rgba(192, 132, 252, 0.15); color: var(--agent); border: 1px solid rgba(192, 132, 252, 0.3); }
+  
+  /* Markdown Raw View & CLI */
+  .code-container { background: #090d16; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; font-family: monospace; font-size: 0.875rem; overflow-x: auto; white-space: pre-wrap; color: #38bdf8; margin-bottom: 1rem; max-height: 500px; overflow-y: auto; }
+  .cli-output { background: #000; color: #4ade80; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; font-family: monospace; font-size: 0.875rem; min-height: 200px; max-height: 350px; overflow-y: auto; margin-bottom: 1rem; }
+  .cli-input-row { display: flex; gap: 0.5rem; }
+  .cli-input { flex-grow: 1; background: var(--surface); border: 1px solid var(--border); color: var(--text); padding: 0.75rem; border-radius: 6px; font-family: monospace; font-size: 0.875rem; }
+  .cli-input:focus { outline: none; border-color: var(--primary); }
+
+  /* Modal */
+  .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: flex; justify-content: center; align-items: center; z-index: 100; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+  .modal-overlay.open { opacity: 1; pointer-events: auto; }
+  .modal { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; width: 100%; max-width: 500px; padding: 1.5rem; }
+  .modal h2 { margin-bottom: 1rem; font-size: 1.25rem; }
+  .form-group { margin-bottom: 1rem; }
+  label { display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.3rem; color: var(--text-muted); }
+  input[type="text"], textarea, select { width: 100%; background: var(--bg); border: 1px solid var(--border); color: var(--text); padding: 0.6rem; border-radius: 6px; font-size: 0.875rem; }
+  input:focus, textarea:focus, select:focus { outline: none; border-color: var(--primary); }
+  textarea { min-height: 100px; resize: vertical; }
+  .modal-actions { display: flex; justify-content: flex-end; gap: 0.5rem; margin-top: 1.5rem; }
+
+  .info-box { background: rgba(56, 189, 248, 0.1); border-left: 4px solid var(--primary); padding: 0.75rem; border-radius: 0 6px 6px 0; margin-bottom: 1.5rem; font-size: 0.875rem; color: var(--text-muted); }
+  .info-box strong { color: var(--text); }
+</style>
+</head>
+<body><div style="background:#14213d;color:#fff;font:14px system-ui;padding:8px 14px">Concept prototype generated by Amala (MultiMax). Experimental: not production software, collects no data.</div>
+
+  <header>
+    <h1>RepoBoard Agent <span>v1.2.0-git</span></h1>
+    <div class="controls">
+      <button onclick="app.simulateAgentRun()">🤖 Run AI Agent Step</button>
+      <button class="primary" onclick="app.openNewTaskModal()">+ New Task</button>
+    </div>
+  </header>
+
+  <div class="info-box">
+    <strong>Git-Native & Agent Ready:</strong> Tasks are synchronized directly with <code>.repoboard/tasks.md</code> in your local workspace. Humans use UI/CLI, while Claude Code & MCP agents read/write tasks programmatically.
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" onclick="app.switchTab('kanban')">Kanban Board</button>
+    <button class="tab" onclick="app.switchTab('markdown')">Markdown Source (.md)</button>
+    <button class="tab" onclick="app.switchTab('cli')">CLI & MCP Console</button>
+  </div>
+
+  <!-- KANBAN VIEW -->
+  <div id="view-kanban" class="view-section active">
+    <div class="kanban">
+      <div class="column">
+        <div class="column-header">Backlog <span id="count-backlog">0</span></div>
+        <div class="task-list" id="list-backlog" ondragover="event.preventDefault()" ondrop="app.dropTask(event, 'backlog')"></div>
+      </div>
+      <div class="column">
+        <div class="column-header">In Progress <span id="count-in-progress">0</span></div>
+        <div class="task-list" id="list-in-progress" ondragover="event.preventDefault()" ondrop="app.dropTask(event, 'in-progress')"></div>
+      </div>
+      <div class="column">
+        <div class="column-header">Review / QA <span id="count-review">0</span></div>
+        <div class="task-list" id="list-review" ondragover="event.preventDefault()" ondrop="app.dropTask(event, 'review')"></div>
+      </div>
+      <div class="column">
+        <div class="column-header">Done <span id="count-done">0</span></div>
+        <div class="task-list" id="list-done" ondragover="event.preventDefault()" ondrop="app.dropTask(event, 'done')"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MARKDOWN VIEW -->
+  <div id="view-markdown" class="view-section">
+    <p style="margin-bottom: 0.5rem; font-size: 0.85rem; color: var(--text-muted);">Live preview of <code>.repoboard/tasks.md</code> committed in repository history:</p>
+    <div class="code-container" id="markdown-source"></div>
+    <button onclick="app.copyMarkdown()">Copy Markdown</button>
+  </div>
+
+  <!-- CLI VIEW -->
+  <div id="view-cli" class="view-section">
+    <p style="margin-bottom: 0.5rem; font-size: 0.85rem; color: var(--text-muted);">Interactive shell emulator for CLI commands or MCP Agent bridge calls:</p>
+    <div class="cli-output" id="cli-output">
+Welcome to RepoBoard CLI v1.2.0
+Type 'help' to see available commands or 'mcp agent-run' to simulate autonomous execution.
+$ 
+    </div>
+    <div class="cli-input-row">
+      <input type="text" class="cli-input" id="cli-command-input" placeholder="e.g. repoboard add 'Fix auth timeout' --assignee agent" onkeydown="if(event.key==='Enter') app.handleCliInput()">
+      <button onclick="app.handleCliInput()">Run</button>
+    </div>
+  </div>
+
+  <!-- NEW/EDIT TASK MODAL -->
+  <div class="modal-overlay" id="task-modal">
+    <div class="modal">
+      <h2 id="modal-title">Create Task</h2>
+      <input type="hidden" id="task-id">
+      <div class="form-group">
+        <label for="task-title-input">Title</label>
+        <input type="text" id="task-title-input" placeholder="e.g. Refactor API endpoints">
+      </div>
+      <div class="form-group">
+        <label for="task-desc-input">Description / Acceptance Criteria</label>
+        <textarea id="task-desc-input" placeholder="Markdown supported..."></textarea>
+      </div>
+      <div class="form-group">
+        <label for="task-status-input">Status</label>
+        <select id="task-status-input">
+          <option value="backlog">Backlog</option>
+          <option value="in-progress">In Progress</option>
+          <option value="review">Review / QA</option>
+          <option value="done">Done</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="task-assignee-input">Assignee</label>
+        <select id="task-assignee-input">
+          <option value="human">👤 Human</option>
+          <option value="agent">🤖 AI Agent (MCP)</option>
+        </select>
+      </div>
+      <div class="modal-actions">
+        <button onclick="app.closeModal()">Cancel</button>
+        <button class="primary" onclick="app.saveTaskModal()">Save Task</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+class RepoBoardApp {
+  constructor() {
+    this.tasks = [
+      { id: 'task-1', title: 'Setup MCP server bridge config', description: 'Configure stdio transport for Claude Code agent integration.', status: 'done', assignee: 'human' },
+      { id: 'task-2', title: 'Implement JWT refresh token rotation', description: 'Secure token endpoint against replay attacks.', status: 'in-progress', assignee: 'agent' },
+      { id: 'task-3', title: 'Add dark mode contrast accessibility tests', description: 'Ensure WCAG AA compliance across all dashboard widgets.', status: 'backlog', assignee: 'human' },
+      { id: 'task-4', title: 'Generate unit tests for payment webhook', description: 'Auto-scaffolded via prompt runner.', status: 'review', assignee: 'agent' }
+    ];
+    this.render();
+  }
+
+  switchTab(tabId) {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.view-section').forEach(v => v.classList.remove('active'));
+    
+    if (tabId === 'kanban') {
+      document.querySelectorAll('.tab')[0].classList.add('active');
+      document.getElementById('view-kanban').classList.add('active');
+    } else if (tabId === 'markdown') {
+      document.querySelectorAll('.tab')[1].classList.add('active');
+      document.getElementById('view-markdown').classList.add('active');
+      this.updateMarkdownView();
+    } else if (tabId === 'cli') {
+      document.querySelectorAll('.tab')[2].classList.add('active');
+      document.getElementById('view-cli').classList.add('active');
+    }
+  }
+
+  render() {
+    const columns = ['backlog', 'in-progress', 'review', 'done'];
+    columns.forEach(col => {
+      const container = document.getElementById(`list-${col}`);
+      const colTasks = this.tasks.filter(t => t.status === col);
+      document.getElementById(`count-${col}`).innerText = colTasks.length;
+      
+      container.innerHTML = colTasks.map(t => `
+        <div class="task-card" draggable="true" ondragstart="app.drag(event, '${t.id}')" onclick="app.openEditTaskModal('${t.id}')">
+          <div class="task-title">${this.escapeHtml(t.title)}</div>
+          <div class="task-meta">
+            <span class="badge badge-${t.assignee}">${t.assignee === 'agent' ? '🤖 Agent' : '👤 Human'}</span>
+            <span>#${t.id}</span>
+          </div>
+        </div>
+      `).join('');
+    });
+  }
+
+  drag(event, id) {
+    event.dataTransfer.setData('text/plain', id);
+  }
+
+  dropTask(event, newStatus) {
+    event.preventDefault();
+    const id = event.dataTransfer.getData('text/plain');
+    const task = this.tasks.find(t => t.id === id);
+    if (task) {
+      task.status = newStatus;
+      this.render();
+    }
+  }
+
+  openNewTaskModal() {
+    document.getElementById('modal-title').innerText = 'Create Task';
+    document.getElementById('task-id').value = '';
+    document.getElementById('task-title-input').value = '';
+    document.getElementById('task-desc-input').value = '';
+    document.getElementById('task-status-input').value = 'backlog';
+    document.getElementById('task-assignee-input').value = 'human';
+    document.getElementById('task-modal').classList.add('open');
+  }
+
+  openEditTaskModal(id) {
+    const task = this.tasks.find(t => t.id === id);
+    if (!task) return;
+    document.getElementById('modal-title').innerText = 'Edit Task #' + task.id;
+    document.getElementById('task-id').value = task.id;
+    document.getElementById('task-title-input').value = task.title;
+    document.getElementById('task-desc-input').value = task.description;
+    document.getElementById('task-status-input').value = task.status;
+    document.getElementById('task-assignee-input').value = task.assignee;
+    document.getElementById('task-modal').classList.add('open');
+  }
+
+  closeModal() {
+    document.getElementById('task-modal').classList.remove('open');
+  }
+
+  saveTaskModal() {
+    const id = document.getElementById('task-id').value;
+    const title = document.getElementById('task-title-input').value.trim();
+    const description = document.getElementById('task-desc-input').value.trim();
+    const status = document.getElementById('task-status-input').value;
+    const assignee = document.getElementById('task-assignee-input').value;
+
+    if (!title) { alert('Title is required'); return; }
+
+    if (id) {
+      const task = this.tasks.find(t => t.id === id);
+      if (task) {
+        task.title = title;
+        task.description = description;
+        task.status = status;
+        task.assignee = assignee;
+      }
+    } else {
+      const newId = 'task-' + (this.tasks.length + 1);
+      this.tasks.push({ id: newId, title, description, status, assignee });
+    }
+
+    this.closeModal();
+    this.render();
+  }
+
+  generateMarkdown() {
+    let md = `# RepoBoard Tasks\n\nGenerated automatically from local git repo.\n\n`;
+    const cols = [
+      { key: 'backlog', name: 'Backlog' },
+      { key: 'in-progress', name: 'In Progress' },
+      { key: 'review', name: 'Review / QA' },
+      { key: 'done', name: 'Done' }
+    ];
+
+    cols.forEach(col => {
+      md += `## ${col.name}\n\n`;
+      const colTasks = this.tasks.filter(t => t.status === col.key);
+      if (colTasks.length === 0) {
+        md += `*No tasks*\n\n`;
+      } else {
+        colTasks.forEach(t => {
+          const check = t.status === 'done' ? 'x' : ' ';
+          md += `- [${check}] **${t.title}** (ID: ${t.id} | Assignee: @${t.assignee})\n`;
+          if (t.description) {
+            md += `  > ${t.description.replace(/\n/g, '\n  > ')}\n`;
+          }
+        });
+        md += `\n`;
+      }
+    });
+    return md;
+  }
+
+  updateMarkdownView() {
+    document.getElementById('markdown-source').innerText = this.generateMarkdown();
+  }
+
+  copyMarkdown() {
+    navigator.clipboard.writeText(this.generateMarkdown()).catch(() => {});
+    alert('Markdown copied to clipboard!');
+  }
+
+  simulateAgentRun() {
+    // Find an agent task or move backlog to in-progress
+    const backlogTask = this.tasks.find(t => t.status === 'backlog');
+    if (backlogTask) {
+      backlogTask.status = 'in-progress';
+      backlogTask.assignee = 'agent';
+      this.render();
+      this.logCli(`[MCP Agent] Picked up task #${backlogTask.id}: "${backlogTask.title}" and moved to In Progress.`);
+      this.switchTab('kanban');
+    } else {
+      const wipTask = this.tasks.find(t => t.status === 'in-progress' && t.assignee === 'agent');
+      if (wipTask) {
+        wipTask.status = 'review';
+        this.render();
+        this.logCli(`[MCP Agent] Completed code generation & tests for #${wipTask.id}. Moved to Review.`);
+        this.switchTab('kanban');
+      } else {
+        alert('No pending backlog tasks for agents to pick up.');
+      }
+    }
+  }
+
+  logCli(text) {
+    const out = document.getElementById('cli-output');
+    out.innerText += '\n' + text + '\n$ ';
+    out.scrollTop = out.scrollHeight;
+  }
+
+  handleCliInput() {
+    const inputEl = document.getElementById('cli-command-input');
+    const cmd = inputEl.value.trim();
+    if (!cmd) return;
+    
+    this.logCli(cmd);
+    inputEl.value = '';
+
+    const parts = cmd.split(' ');
+    const base = parts[0];
+
+    if (base === 'help') {
+      this.logCli('Available commands:\n  repoboard list              - List all tasks\n  repoboard add "Title"       - Create new task\n  mcp agent-run               - Trigger AI agent step\n  clear                       - Clear console');
+    } else if (base === 'clear') {
+      document.getElementById('cli-output').innerText = '$ ';
+    } else if (base === 'mcp' && parts[1] === 'agent-run') {
+      this.simulateAgentRun();
+    } else if (base === 'repoboard' && parts[1] === 'list') {
+      const summary = this.tasks.map(t => `[${t.status}] #${t.id}: ${t.title} (@${t.assignee})`).join('\n');
+      this.logCli(summary);
+    } else if (base === 'repoboard' && parts[1] === 'add') {
+      const titleMatch = cmd.match(/"([^"]+)"|'([^']+)'/);
+      const title = titleMatch ? (titleMatch[1] || titleMatch[2]) : 'CLI Generated Task';
+      const newId = 'task-' + (this.tasks.length + 1);
+      this.tasks.push({ id: newId, title, description: 'Created via CLI', status: 'backlog', assignee: 'agent' });
+      this.render();
+      this.logCli(`Created task #${newId}: ${title}`);
+    } else {
+      this.logCli(`Unknown command: ${cmd}. Type 'help' for options.`);
+    }
+  }
+
+  escapeHtml(str) {
+    return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+}
+
+const app = new RepoBoardApp();
+</script>
+</body>
+</html>

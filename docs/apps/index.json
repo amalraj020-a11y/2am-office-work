@@ -1,0 +1,24 @@
+{
+ "apps": [
+  {
+   "slug": "repoboard-agent-aaa159",
+   "name": "RepoBoard Agent",
+   "tagline": "Unified Git-native Markdown task board for humans and AI coding agents",
+   "idea_key": "RepoBoard Agent|Software teams using AI coding agents lack unified project boards that both huma",
+   "idea_title": "RepoBoard Agent",
+   "built_on": "2026-12-18",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
+  }
+ ]
+}
