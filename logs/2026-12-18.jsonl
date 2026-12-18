@@ -212,3 +212,5 @@
 {"ts": "2026-12-18T15:34:40+00:00", "job": "6977ecece509", "level": "INFO", "msg": "END bizdev_pm status=PARTIALLY_COMPLETED provider=None :: Draft-only (AMALA_OUTREACH_MODE is not 'live'): 0 discovered, 0 verified, 0 demos built, 0 emails attempted, 0 accepted by provider, 0 drafts queued.", "data": null}
 {"ts": "2026-12-18T15:49:44+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-18T21:19:44.623157+05:30 IST: 1 due slot(s): bizdev_pm:2026-12-18", "data": null}
 {"ts": "2026-12-18T15:49:44+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-18T16:06:54+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-18T21:36:54.214390+05:30 IST: 1 due slot(s): bizdev_pm:2026-12-18", "data": null}
+{"ts": "2026-12-18T16:06:54+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-18: already done, locked or retry not yet due", "data": null}
