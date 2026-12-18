@@ -352,6 +352,21 @@ class GitPublishTests(Base):
         self.assertTrue(self.state.get("hackerrank:2026-12-18")["commit_url"].startswith("https://github.com/"))
         self.assertFalse((work / ".amala-run/commits.json").exists())
 
+    def test_lost_push_race_rebases_without_configured_identity(self):
+        remote = self.tmp / "r2.git"; a = self.tmp / "wa"; b = self.tmp / "wb"
+        self.sh("git", "init", "--bare", "-b", "main", str(remote))
+        self.sh("git", "init", "-b", "main", str(a)); self.sh("git", "remote", "add", "origin", str(remote), cwd=a)
+        self.sh("git", "-c", "user.name=t", "-c", "user.email=t@t", "commit", "--allow-empty", "-m", "init", cwd=a); self.sh("git", "push", "origin", "main", cwd=a)
+        self.sh("git", "clone", str(remote), str(b))
+        (b / "other.txt").write_text("o"); self.sh("git", "add", ".", cwd=b)
+        self.sh("git", "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-m", "other dept", cwd=b); self.sh("git", "push", "origin", "main", cwd=b)   # remote moved on
+        (a / "a.txt").write_text("x"); (a / ".amala-run").mkdir()
+        (a / ".amala-run/commits.json").write_text(json.dumps([{"account": "amala", "paths": ["a.txt"], "message": "mine", "job_key": "k"}]))
+        env = {"HOME": str(self.tmp / "nohome"), "GIT_CONFIG_NOSYSTEM": "1", "GIT_CONFIG_GLOBAL": "/dev/null", "PATH": os.environ["PATH"]}
+        with mock.patch.dict(os.environ, env, clear=True):
+            done = gitpublish.commit_outputs(self.cfg, self.state, a, push=True)
+        self.assertTrue(done[0]["pushed"]); self.assertEqual(self.sh("git", "show", "main:other.txt", cwd=remote), "o"); self.assertEqual(self.sh("git", "show", "main:a.txt", cwd=remote), "x")
+
     def test_push_failure_keeps_queue_and_records_no_commit_url(self):
         work = self.tmp / "work2"; self.sh("git", "init", "-b", "main", str(work))
         self.sh("git", "remote", "add", "origin", str(self.tmp / "nope.git"), cwd=work)

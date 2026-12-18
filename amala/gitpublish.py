@@ -9,6 +9,7 @@ import base64
 import json
 import os
 import subprocess
+import time
 from pathlib import Path
 
 from .config import Config
@@ -54,9 +55,17 @@ def commit_outputs(cfg: Config, state: State | None, repo: Path, *, push: bool =
         done.append({**item, "sha": sha, "pushed": False})
     if push and done:
         auth = _auth_args()
-        _git(repo, *auth, "fetch", "origin", branch)
-        _git(repo, "rebase", "FETCH_HEAD")
-        _git(repo, *auth, "push", "origin", f"HEAD:{branch}")
+        last = cfg.accounts[done[-1]["account"]]   # rebase rewrites commits and needs a committer identity (the runner has none configured)
+        rident = {"GIT_COMMITTER_NAME": last["author_name"], "GIT_COMMITTER_EMAIL": last["author_email"]}
+        for attempt in range(1, 5):   # concurrent departments push to the same branch: re-fetch and retry on a lost race
+            _git(repo, *auth, "fetch", "origin", branch)
+            _git(repo, "rebase", "FETCH_HEAD", env=rident)
+            pushed = _git(repo, *auth, "push", "origin", f"HEAD:{branch}", check=False)
+            if pushed.returncode == 0:
+                break
+            if attempt == 4:
+                raise RuntimeError(redact(f"git push failed after {attempt} attempts: {pushed.stderr.strip()[:300]}"))
+            time.sleep(2 * attempt)
         slug = os.environ.get("GITHUB_REPOSITORY", "amalraj020-a11y/2am-office-work")
         for entry in done:  # shas changed by rebase: resolve by message
             sha = _git(repo, "log", "--format=%H", "-1", "--grep", entry["message"], "--fixed-strings").stdout.strip() or entry["sha"]
