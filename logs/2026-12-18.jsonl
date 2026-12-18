@@ -70,3 +70,5 @@
 {"ts": "2026-12-18T08:32:53+00:00", "job": "f2c9bbeb5d84", "level": "INFO", "msg": "END report_pm status=PARTIALLY_COMPLETED provider=None :: Report built; WhatsApp NOT_CONFIGURED: missing secrets: WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TO. Not delivered.", "data": null}
 {"ts": "2026-12-18T08:32:53+00:00", "job": null, "level": "INFO", "msg": "session report app_dev:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
 {"ts": "2026-12-18T08:32:53+00:00", "job": null, "level": "INFO", "msg": "session report leetcode:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-18T08:36:03+00:00", "job": "4ec3b252ff8f", "level": "INFO", "msg": "START web_dev slot=2026-12-18T23:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-18T08:36:03+00:00", "job": "4ec3b252ff8f", "level": "INFO", "msg": "END web_dev status=COMPLETED provider=None :: Site rebuilt and validated (1 prototypes, 6 research links); live URL last answered: HTTP 404.", "data": null}
