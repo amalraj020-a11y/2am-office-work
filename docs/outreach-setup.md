@@ -53,3 +53,20 @@ WhatsApp, LinkedIn, `RAJ_GITHUB_TOKEN`, report-email SMTP secrets.
 
 ## What is enforced in code
 Test mode can only address `OUTREACH_TEST_EMAIL` (guard refuses anything else); missing credentials never send; public sources only; MX/DNS and domain checks before a contact is verified; opt-out, country, daily-cap, domain-cooldown and follow-up rules checked before every send; claim-before-send plus idempotency key prevents duplicates; unknown outcomes are never auto-retried; "accepted" means the provider took the message, "delivered" only with delivery evidence; all public logs/state hold counts only and are audited for addresses before every push. Many email providers forbid cold email in their acceptable-use policy; use your own domain's mailbox.
+
+## I. Exact secret formats (copy this list; never commit values)
+| Name | Kind | Format / example shape |
+|---|---|---|
+| `AMALA_PRIVATE_STORE` | secret | `postgresql://USER:PASSWORD@HOST/DBNAME?sslmode=require` (Neon: copy "Connection string", pooled or direct both work) |
+| `OUTREACH_FROM_EMAIL` | secret | `amala@yourdomain.tld` |
+| `OUTREACH_REPLY_TO` | secret (optional) | monitored mailbox, may equal the from address |
+| `OUTREACH_SMTP_HOST` / `_PORT` / `_USER` / `_PASS` | secret | e.g. `smtp.yourprovider.com` / `587` / mailbox login / app password |
+| `OUTREACH_SMTP_SECURITY` | variable | `starttls` (587) or `ssl` (465) |
+| `OUTREACH_IMAP_HOST` (+ `_USER`, `_PASS` if different) | secret | e.g. `imap.yourprovider.com` (SSL, port 993) |
+| `RESEND_API_KEY` | secret | alternative to SMTP: `re_...` |
+| `OUTREACH_TEST_EMAIL` | secret | the one inbox the self test may email |
+| `GOOGLE_SERVICE_ACCOUNT_JSON` | secret | whole JSON key file contents |
+| `AMALA_WORKBOOK_FILE_ID` | secret or variable | id from `https://docs.google.com/spreadsheets/d/<ID>/edit` |
+
+## J. Go-live gate (current state, 2026-12-18)
+Both scheduler and self-test workflows are **pinned to `AMALA_OUTREACH_MODE: test`** in the workflow files; the repository variable of the same name is ignored (it still holds `live` because GitHub required an email-verification step to edit it). To go live after you confirm: change the pinned line in `.github/workflows/amala-scheduler.yml` to `${{ vars.AMALA_OUTREACH_MODE }}` and set the variable to `live`.
