@@ -5,3 +5,6 @@
 {"ts": "2026-12-18T00:55:00+00:00", "job": null, "level": "INFO", "msg": "session report hackerrank:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
 {"ts": "2026-12-18T00:55:00+00:00", "job": null, "level": "INFO", "msg": "session report ai_research:2026-12-18:manual-test-1: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
 {"ts": "2026-12-18T00:55:00+00:00", "job": null, "level": "INFO", "msg": "session report ai_research:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-18T04:43:50+00:00", "job": "53e274fa38c2", "level": "INFO", "msg": "START localweb_am slot=2026-12-18T10:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-18T04:43:51+00:00", "job": "53e274fa38c2", "level": "WARN", "msg": "discovery query failed: HTTPError", "data": null}
+{"ts": "2026-12-18T04:43:51+00:00", "job": "53e274fa38c2", "level": "INFO", "msg": "END localweb_am status=PARTIALLY_COMPLETED provider=None :: REHEARSAL (nothing sent, nothing persisted): 0 discovered, 0 verified, 0 demos built, 0 emails attempted, 0 accepted by provider.", "data": null}
