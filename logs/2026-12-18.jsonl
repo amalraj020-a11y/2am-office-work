@@ -187,3 +187,6 @@
 {"ts": "2026-12-18T13:14:21+00:00", "job": null, "level": "INFO", "msg": "skip leetcode:2026-12-18: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-18T13:14:21+00:00", "job": null, "level": "INFO", "msg": "skip report_pm:2026-12-18: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-18T13:14:21+00:00", "job": null, "level": "INFO", "msg": "skip qa_maintenance:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-18T13:31:40+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-18T19:01:40.419675+05:30 IST: 2 due slot(s): report_pm:2026-12-18, qa_maintenance:2026-12-18", "data": null}
+{"ts": "2026-12-18T13:31:40+00:00", "job": null, "level": "INFO", "msg": "skip report_pm:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-18T13:31:40+00:00", "job": null, "level": "INFO", "msg": "skip qa_maintenance:2026-12-18: already done, locked or retry not yet due", "data": null}
