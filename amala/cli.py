@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import re
 import json
 import os
 import sys
@@ -126,9 +127,23 @@ def cmd_outreach_selftest(args) -> int:
         st = OutreachStore.open(os.environ["AMALA_PRIVATE_STORE"])
         ev = st.get_meta("golive_evidence", {}) or {}
         stamp = now_utc().isoformat(timespec="seconds")
-        rd = {n: (s, d) for n, s, d in rep.rows}.get("reply detected and linked to the sent message")
+        rows = {n: (s, d) for n, s, d in rep.rows}
+        rd = rows.get("reply detected and linked to the sent message")
         if rd and rd[0] == "PASS":
             ev["optout_detected_at" if "opt_outs=1" in rd[1] else "reply_detected_at"] = stamp
+        sup = rows.get("opted-out address is blocked by compliance gate")
+        if sup and sup[0] == "PASS":
+            ev["suppression_at"] = stamp
+        if st.db.dialect == "postgres":   # real write-then-read round trip on the private PostgreSQL
+            st.set_meta("persist_probe", stamp)
+            if st.get_meta("persist_probe") == stamp:
+                ev["db_persist_at"] = stamp
+        pre = {n: s for n, s, _ in selftest.preflight(cfg, os.environ).rows}
+        dns_ok = all(pre.get(n) == "PASS" for n in ("DNS: MX/receiving records exist for sending domain", "DNS: SPF record", "DNS: DKIM record", "DNS: DMARC record"))
+        login_ok = (pre.get("SMTP login (nothing sent)") == "PASS") if os.environ.get("OUTREACH_SMTP_HOST") else bool(os.environ.get("RESEND_API_KEY"))
+        imap_ok = pre.get("IMAP login (read-only)") == "PASS"
+        if dns_ok and login_ok and imap_ok:
+            ev["provider_auth_at"] = stamp
         st.set_meta("golive_evidence", ev)
         print("go-live evidence keys:", sorted(ev))
     return 1 if rep.failed else 0

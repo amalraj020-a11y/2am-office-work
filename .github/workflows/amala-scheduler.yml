@@ -69,8 +69,10 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
-          # PINNED to test by owner instruction (2026-12-18). The repository variable is deliberately ignored until the owner gives final confirmation.
-          AMALA_OUTREACH_MODE: test
+          # "auto" = the owner's FINAL AUTHORIZATION (2026-12-18 13:49 IST): go live by itself once every mandatory go-live condition is verified
+          # (amala/departments/outreach.py GATE_KEYS + PostgreSQL + Pages HTTP 200). Without real evidence in the private store nothing is sent: drafts only.
+          # The repository variable AMALA_OUTREACH_MODE (still 'live') is deliberately ignored; the gate, not a variable, decides.
+          AMALA_OUTREACH_MODE: auto
           AMALA_OUTREACH_REHEARSAL: ${{ inputs.rehearsal && '1' || '' }}
           AMALA_SCREENSHOTS: ${{ vars.AMALA_SCREENSHOTS }}
           OUTREACH_FROM_EMAIL: ${{ secrets.OUTREACH_FROM_EMAIL }}

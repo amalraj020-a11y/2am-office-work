@@ -84,7 +84,28 @@ class OutreachDeptTests(unittest.TestCase):
 
     def prove(self):
         stamp = "2027-01-15T00:00:00+00:00"
-        s = self.store(); s.set_meta("golive_evidence", {"reply_detected_at": stamp, "optout_detected_at": stamp})
+        s = self.store(); s.set_meta("golive_evidence", {k: stamp for k, _ in outreach.GATE_KEYS})
+        real = outreach.golive_gaps   # tests run on SQLite; only the PostgreSQL-dialect condition is waived here (it has its own test below)
+        p = mock.patch.object(outreach, "golive_gaps", lambda *a, **k: [g for g in real(*a, **k) if g != "private store is not PostgreSQL"]); p.start(); self.addCleanup(p.stop)
+
+    def test_gate_requires_every_mandatory_condition_and_auto_mode_obeys_it(self):
+        O = outreach
+        s = self.store(); now = dt.datetime(2027, 1, 15, tzinfo=dt.timezone.utc); stamp = "2027-01-15T00:00:00+00:00"
+        ok_http = lambda *a, **k: (b"amala-pages-canary-ok", "u")
+        cfg = json.loads((ROOT / "config/outreach.json").read_text())
+        self.assertEqual(len(O.golive_gaps(s, cfg, now, ok_http)), len(O.GATE_KEYS) + 1)           # nothing proven + sqlite is not PostgreSQL
+        for k, _ in O.GATE_KEYS:
+            s.set_meta("golive_evidence", {kk: stamp for kk, _ in O.GATE_KEYS if kk != k})
+            self.assertEqual(len(O.golive_gaps(s, cfg, now, ok_http)), 2, k)                        # exactly the missing key + sqlite
+        s.set_meta("golive_evidence", {k: stamp for k, _ in O.GATE_KEYS})
+        self.assertEqual(O.golive_gaps(s, cfg, now, ok_http), ["private store is not PostgreSQL"])
+        class PgView:   # reads like a PostgreSQL-backed store (no real PostgreSQL here; the real one is exercised by the preflight/selftest workflow)
+            db = type("D", (), {"dialect": "postgres"})()
+            get_meta = staticmethod(s.get_meta)
+        self.assertEqual(O.golive_gaps(PgView, cfg, now, ok_http), [])
+        self.assertEqual(len(O.golive_gaps(PgView, cfg, now + dt.timedelta(days=40), ok_http)), len(O.GATE_KEYS))   # evidence expires
+        def down(*a, **k): raise OSError("404")
+        self.assertIn("demo hosting not live (HTTP 200 required)", O.golive_gaps(PgView, cfg, now, down))
 
     LIVE = {"AMALA_OUTREACH_MODE": "live", "OUTREACH_FROM_EMAIL": "amala@multimax.example", "OUTREACH_SMTP_HOST": "x", "OUTREACH_SMTP_USER": "u", "OUTREACH_SMTP_PASS": "p"}
 
@@ -181,9 +202,9 @@ class OutreachDeptTests(unittest.TestCase):
     def test_live_mode_without_real_selftest_evidence_only_drafts(self):
         self.go(18)
         self.world.live_demo_urls = {r["url"] for r in self.store().db.query("SELECT url FROM prototypes")}
-        job = self.go(19, env=self.LIVE, provider=self.srv.provider())
+        job = self.go(19, env={**self.LIVE, "AMALA_OUTREACH_MODE": "auto"}, provider=self.srv.provider())   # auto = authorised, but only through the evidence gate
         self.assertEqual(self.srv.received, []); self.assertIn("Draft-only", json.loads(job["result"])["summary"])
-        self.assertTrue(any("not yet proven" in x for x in self.result(job)["sending_blocked_by"]))
+        self.assertTrue(any("not yet" in x for x in self.result(job)["sending_blocked_by"]))
 
     def test_send_failures_are_recorded_truthfully(self):
         self.go(18)

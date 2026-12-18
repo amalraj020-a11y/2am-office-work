@@ -45,19 +45,32 @@ def open_store(env, rehearsal: bool) -> OutreachStore:
 EVIDENCE_MAX_AGE_DAYS = 30
 
 
+GATE_KEYS = (("reply_detected_at", "real test email not yet confirmed received (reply detection unproven)"),
+             ("optout_detected_at", "unsubscribe reply detection not yet proven"),
+             ("suppression_at", "suppression mechanism not yet verified"),
+             ("db_persist_at", "private PostgreSQL persistence not yet verified"),
+             ("provider_auth_at", "email provider authentication (login + SPF/DKIM/DMARC/MX) not yet verified"))
+
+
 def golive_gaps(store, cfg, now, http=None) -> list[str]:
-    """Extra safety: even with mode=live, sending needs recorded REAL evidence (written by `amala outreach-selftest` into the private store):
-    a self-test email replied to (proves receipt), an unsubscribe reply detected, and demo hosting answering right now."""
+    """All mandatory go-live conditions. Evidence is written ONLY by `amala outreach-selftest` after a genuine passing run against real services; nothing else
+    writes these keys. Evidence expires after EVIDENCE_MAX_AGE_DAYS. Live PostgreSQL and demo hosting are re-checked on every run."""
     gaps = []
     ev = store.get_meta("golive_evidence", {}) or {}
-    for key, label in (("reply_detected_at", "self-test reply detection not yet proven"), ("optout_detected_at", "self-test unsubscribe detection not yet proven")):
+    for key, label in GATE_KEYS:
         at = ev.get(key)
-        if not at or dt.datetime.fromisoformat(at) < now - dt.timedelta(days=EVIDENCE_MAX_AGE_DAYS):
+        try:
+            stale = not at or dt.datetime.fromisoformat(at) < now - dt.timedelta(days=EVIDENCE_MAX_AGE_DAYS)
+        except ValueError:
+            stale = True
+        if stale:
             gaps.append(label)
+    if getattr(store.db, "dialect", "") != "postgres":
+        gaps.append("private store is not PostgreSQL")
     from ..outreach import selftest
     ok, _ = selftest.pages_check(cfg, http or discovery.http_get)
     if not ok:
-        gaps.append("demo hosting not live")
+        gaps.append("demo hosting not live (HTTP 200 required)")
     return gaps
 
 
@@ -77,8 +90,9 @@ class Department(BaseDepartment):
         provider = PROVIDER or mailer.provider_from_env(env)
         sender_email = mailer.sender_from_env(env)
         identity_gaps = compliance.sender_identity_problems(cfg, env)
-        gate_gaps = golive_gaps(store, cfg, now, HTTP_GET) if env.get("AMALA_OUTREACH_MODE") == "live" and not rehearsal else ["mode is not live"]
-        live = env.get("AMALA_OUTREACH_MODE") == "live" and provider is not None and not identity_gaps and not gate_gaps and not rehearsal
+        wants_live = env.get("AMALA_OUTREACH_MODE") in ("live", "auto")   # "auto" = authorised to go live by itself, but only through the evidence gate
+        gate_gaps = golive_gaps(store, cfg, now, HTTP_GET) if wants_live and not rehearsal else ["mode is not live"]
+        live = wants_live and provider is not None and not identity_gaps and not gate_gaps and not rehearsal
         stats = {"synced": {}, "followups_sent": 0, "emails_attempted": 0, "accepted": 0, "failed": 0, "queued_drafts": 0, "blocked_by_compliance": {},
                  "discovered": 0, "verified": 0, "rejected": 0, "prototypes": 0, "replies": 0, "opt_outs": 0, "bounces": 0, "followups_scheduled": 0, "delivered": 0,
                  "failure_codes": {}, "demo_urls": []}
