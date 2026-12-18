@@ -240,7 +240,8 @@ class ComplianceTests(unittest.TestCase):
         self.assertFalse(compliance.check_send(self.store, self.store.prospect(pid), CFG, NOW + dt.timedelta(days=20), 1)[0])
 
     def test_identity_gate_flags_placeholders(self):
-        probs = compliance.sender_identity_problems(CFG, {})
+        placeholder = dict(CFG, sender=dict(CFG["sender"], postal_address="Your postal address"))
+        probs = compliance.sender_identity_problems(placeholder, {})
         self.assertTrue(any("postal_address" in x for x in probs)); self.assertTrue(any("OUTREACH_FROM_EMAIL" in x for x in probs))
         ok = dict(CFG, sender=dict(CFG["sender"], postal_address="12 Anna Salai, Nagercoil, Tamil Nadu 629001, India"))
         self.assertEqual(compliance.sender_identity_problems(ok, {"OUTREACH_FROM_EMAIL": "a@x.org"}), [])
