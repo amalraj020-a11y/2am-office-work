@@ -56,3 +56,4 @@
 - Tests: 176 OK. Live outreach remains disabled (`AMALA_OUTREACH_MODE` unset).
 - Pages enabled (main, /docs) through the owner's signed-in Chrome; canary URL HTTP 200 from Actions. Scheduler poll not yet observed firing (checked 05:56 UTC, change pushed ~05:42); re-check scheduled.
 - 2026-12-18 06:54 UTC: the 20-min cron produced 0 of 7 expected runs. Added `amala-heartbeat` (self-dispatching loop every ~17 min that triggers the idempotent scheduler; hourly cron revives it). First beat verified: it dispatched a scheduler run that succeeded. Continuity of the chain to be verified.
+- 07:22 UTC: heartbeat chain verified over 2 beats (06:55 -> 07:12, scheduler succeeded each time, ~17 min cadence).
