@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-18T08:21:21+00:00",
-  "checked_at_ist": "2026-12-18T13:51:21.960741+05:30",
+  "checked_at": "2026-12-18T08:32:53+00:00",
+  "checked_at_ist": "2026-12-18T14:02:53.709438+05:30",
   "status": "DEGRADED",
   "issues": [
     {
@@ -16,11 +16,11 @@
       "detail": "missing integration: AMALA_PRIVATE_STORE is not set. Outreach records must live in a private database (e.g. a free Neon/Supabase PostgreSQL URL postgresql://user:pass@host/db) stored as a GitHub secret; refusing to use public storage."
     }
   ],
-  "jobs_last_26h": 11,
+  "jobs_last_26h": 14,
   "next_slots": [
-    "report_pm 2026-12-18T14:00:00+05:30",
     "qa_maintenance 2026-12-18T15:00:00+05:30",
     "bizdev_pm 2026-12-18T21:00:00+05:30",
-    "localweb_pm 2026-12-18T22:00:00+05:30"
+    "localweb_pm 2026-12-18T22:00:00+05:30",
+    "web_dev 2026-12-18T23:00:00+05:30"
   ]
 }
