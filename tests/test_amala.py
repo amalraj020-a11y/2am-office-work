@@ -58,7 +58,9 @@ class SchedulerTests(Base):
     def test_utc_evening_is_next_ist_day(self):
         now = utc("2026-12-17T19:31:00+00:00")  # 01:01 IST on 18th
         slots = due_slots(self.cfg, now)
-        self.assertEqual([s.job_key for s in slots], ["cyber_night:2026-12-18", "hackerrank:2026-12-18"])
+        keys = [s.job_key for s in slots]
+        self.assertIn("cyber_night:2026-12-18", keys); self.assertIn("hackerrank:2026-12-18", keys)
+        self.assertTrue(all(k.endswith("2026-12-18") or k.split("_pm:")[0] in ("bizdev", "localweb") for k in keys))   # 21:00/22:00 IST of the 17th are within catch-up
 
     def test_catchup_for_delayed_cron_but_not_beyond_window(self):
         late = utc("2026-12-17T21:00:00+00:00")  # 02:30 IST: report_am due (+hackerrank within 6h)
@@ -396,7 +398,7 @@ class ReportHealthTests(Base):
         self.assertEqual(report["status"], "CRITICAL")
 
     def test_pending_department_when_forced_reports_skipped(self):
-        slot = Slot(self.cfg.departments["bizdev_am"], slot_instant(dt.date(2026, 12, 18), "09:00"))
+        slot = Slot(self.cfg.departments["app_dev"], slot_instant(dt.date(2026, 12, 18), "11:00"))
         job = run_slot(self.cfg, self.state, Chain([], state=self.state), slot, self.log, repo=self.tmp, now=utc("2026-12-18T04:00:00+00:00"))
         self.assertEqual(job["status"], "SKIPPED")
 

@@ -24,6 +24,10 @@ on:
         description: Optional department id to run now (blank = whatever is due)
         required: false
         default: ''
+      rehearsal:
+        description: Outreach only - rehearse with an ephemeral store; sends nothing and publishes nothing
+        type: boolean
+        default: false
       probe:
         description: Only probe AI providers and report which secrets exist (no jobs run)
         type: boolean
@@ -51,6 +55,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install optional outreach dependency (PostgreSQL driver)
+        run: pip install --quiet pg8000
       - name: Restore persistent state
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -74,6 +80,20 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+          AMALA_OUTREACH_MODE: ${{ vars.AMALA_OUTREACH_MODE }}
+          AMALA_OUTREACH_REHEARSAL: ${{ inputs.rehearsal && '1' || '' }}
+          AMALA_SCREENSHOTS: ${{ vars.AMALA_SCREENSHOTS }}
+          OUTREACH_FROM_EMAIL: ${{ secrets.OUTREACH_FROM_EMAIL }}
+          OUTREACH_REPLY_TO: ${{ secrets.OUTREACH_REPLY_TO }}
+          OUTREACH_SMTP_HOST: ${{ secrets.OUTREACH_SMTP_HOST }}
+          OUTREACH_SMTP_PORT: ${{ secrets.OUTREACH_SMTP_PORT }}
+          OUTREACH_SMTP_USER: ${{ secrets.OUTREACH_SMTP_USER }}
+          OUTREACH_SMTP_PASS: ${{ secrets.OUTREACH_SMTP_PASS }}
+          OUTREACH_SMTP_SECURITY: ${{ vars.OUTREACH_SMTP_SECURITY }}
+          OUTREACH_IMAP_HOST: ${{ secrets.OUTREACH_IMAP_HOST }}
+          OUTREACH_IMAP_USER: ${{ secrets.OUTREACH_IMAP_USER }}
+          OUTREACH_IMAP_PASS: ${{ secrets.OUTREACH_IMAP_PASS }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           ONLY: ${{ inputs.department }}
           PROBE: ${{ inputs.probe }}
           LEETCODE_SESSION_B64: ${{ secrets.LEETCODE_SESSION_B64 }}
