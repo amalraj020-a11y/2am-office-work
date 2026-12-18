@@ -4,20 +4,9 @@ name: Amala scheduler
 # (catches up if GitHub delays the cron), skips anything already finished, and records the outcome.
 on:
   schedule:
-    - cron: '30 18 * * *'  # 00:00 IST cyber_night
-    - cron: '30 19 * * *'  # 01:00 IST hackerrank
-    - cron: '30 20 * * *'  # 02:00 IST report_am
-    - cron: '30 21 * * *'  # 03:00 IST ai_research
-    - cron: '30 3 * * *'  # 09:00 IST bizdev_am (department not built; tick skips it)
-    - cron: '30 4 * * *'  # 10:00 IST localweb_am (department not built; tick skips it)
-    - cron: '30 5 * * *'  # 11:00 IST app_dev (department not built; tick skips it)
-    - cron: '30 6 * * *'  # 12:00 IST cyber_day
-    - cron: '30 7 * * *'  # 13:00 IST leetcode (department not built; tick skips it)
-    - cron: '30 8 * * *'  # 14:00 IST report_pm
-    - cron: '30 9 * * *'  # 15:00 IST qa_maintenance (department not built; tick skips it)
-    - cron: '30 15 * * *'  # 21:00 IST bizdev_pm (department not built; tick skips it)
-    - cron: '30 16 * * *'  # 22:00 IST localweb_pm (department not built; tick skips it)
-    - cron: '30 17 * * *'  # 23:00 IST web_dev (department not built; tick skips it)
+    # GitHub drops/delays scheduled runs (observed: 2 of 14 fired, 5h late). `tick` is idempotent and catches up for 6h,
+    # so we poll every 20 min at off-peak minutes instead of relying on 14 exact crons.
+    - cron: '7,27,47 * * * *'
   workflow_dispatch:
     inputs:
       department:

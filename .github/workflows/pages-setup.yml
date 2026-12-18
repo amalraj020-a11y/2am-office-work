@@ -1,0 +1,42 @@
+name: pages-setup
+# Diagnoses why demo URLs 404 and tries to enable GitHub Pages (main:/docs). Uses only the workflow token; if GitHub refuses
+# (it normally requires repository admin), the log prints the exact manual step.
+on:
+  workflow_dispatch:
+    inputs:
+      enable:
+        description: Try to enable Pages (main /docs) if it is not enabled
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  pages: write
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Diagnose
+        run: |
+          echo "visibility: $(gh api repos/$REPO --jq '.visibility')  default_branch: $(gh api repos/$REPO --jq '.default_branch')"
+          echo "has_pages flag: $(gh api repos/$REPO --jq '.has_pages')"
+          gh api repos/$REPO/pages 2>&1 | head -c 600 || true; echo
+          ls docs | head -20; test -f docs/.nojekyll && echo ".nojekyll present"; test -f docs/demos/_canary/index.html && echo "canary page present"
+          echo "owner type: $(gh api repos/$REPO --jq '.owner.type')"
+          echo "plan note: Pages on a public repo is free; private repos need a paid plan."
+      - name: Try to enable
+        if: ${{ inputs.enable }}
+        run: |
+          if gh api repos/$REPO/pages >/dev/null 2>&1; then echo "Pages already configured"; exit 0; fi
+          gh api -X POST repos/$REPO/pages -f 'source[branch]=main' -f 'source[path]=/docs' 2>&1 | head -c 600 && echo "enable request sent" || echo "REFUSED by GitHub: workflow token lacks admin rights. Manual step: Settings > Pages > Build and deployment > Source: Deploy from a branch > Branch: main, folder: /docs > Save."
+      - name: Probe
+        run: |
+          sleep 20
+          code=$(curl -s -o /dev/null -w '%{http_code}' "https://${GITHUB_REPOSITORY_OWNER}.github.io/${REPO#*/}/demos/_canary/" || true)
+          echo "canary URL HTTP $code"
+          echo "root site HTTP $(curl -s -o /dev/null -w '%{http_code}' "https://${GITHUB_REPOSITORY_OWNER}.github.io/${REPO#*/}/" || true)"
