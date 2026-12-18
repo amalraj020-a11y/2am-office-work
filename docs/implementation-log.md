@@ -75,3 +75,8 @@
 - web_dev: freed the 2026-12-18 slot (its first commit failed on the runner-identity bug), re-dispatched: run 50258225307 succeeded and committed `docs/site/`. The deployed page renders at `.../2am-office-work/site/` (read in a browser; I did not read an HTTP status code).
 - outreach-selftest preflight on Actions: Pages canary PASS; every database, email, IMAP, DNS and identity row FAIL or SKIPPED because no secrets exist; nothing sent. The self-test exits non-zero in that state by design.
 - Free Postgres comparison and Render check: see docs/infrastructure-status.md. No account or credential was created. The authorised Gmail and Render connectors were deliberately NOT used for outreach: they belong to the owner's personal accounts and are not available to scheduled runs.
+
+## 2026-12-18 14:25 IST - Neon connected
+- Neon connector authorised by the owner; project `mute-bread-45443716`, branch `br-autumn-bird-aqd6hxe6` ("production", Postgres 18, empty, region chosen by owner).
+- Verified on the REAL Neon branch: every Amala migration statement (7 tables incl. schema_migrations created by the app, 6 indexes) executes on Postgres 18; run inside a block that raises to roll back, so the database was left empty. This is a DDL check only; persistence is not yet verified.
+- NOT done: secret `AMALA_PRIVATE_STORE` (entering a database password into a form is a credential entry that I do not do). Owner must paste the connection string into the GitHub secret; then bizdev/localweb runs migrate on first connect and `outreach-selftest` records `db_persist_at`.
