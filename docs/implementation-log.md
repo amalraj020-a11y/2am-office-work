@@ -38,3 +38,10 @@
 - Duplicate dispatch (run 50165122182): `NOT_RUN - duplicate protection: already COMPLETED`, no commit.
 - Cyber night (run 50152547486) and day (run 50152745292): COMPLETED on 5 repos each; commits 174dfce / dc75aac as amalraj020-a11y; duplicate dispatch refused.
 - Open observation: the new amala-* cron triggers had not fired by 03:13 IST (the old workflows' crons did fire earlier). GitHub can delay first schedules for new cron workflows; if they still do not fire, `tick` catch-up cannot help because the hourly health cron is the same mechanism. Manual dispatch works.
+
+## 2026-12-18 - Client outreach system (bizdev_am/pm, localweb_am/pm)
+- Built: provider abstraction (SMTP/Resend/sink), private store (SQLite/PostgreSQL), compliance gate, claim-before-send sender, IMAP reply/bounce/opt-out sync, OSM discovery + site analysis + contact verification, tested demo generator, email composer, department module, workflow secrets. See docs/outreach-setup.md.
+- Verified: 39 outreach tests (incl. real PostgreSQL 16); full suite 154 OK.
+- Actions rehearsals (no send, no persistence): real Overpass discovery returned 10 candidates with public emails, 5 recorded, 1 verified, 1 demo built and passed all checks. Company kind: 3 candidates, 0 verified (correctly strict). Overpass is intermittently rate-limited; failures are reported, mirrors tried.
+- NOT verified: any real email send/delivery (no provider credentials), Pages-hosted demo URL, Drive workbook.
+- Fixed during rehearsal: phone check false positive on opening hours; rehearsal had consumed the real slot (now never persists state).
