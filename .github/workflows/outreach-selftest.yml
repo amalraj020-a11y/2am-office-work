@@ -1,0 +1,65 @@
+name: outreach-selftest
+# Pre-launch verification. Sends ONLY to the secret OUTREACH_TEST_EMAIL, never to a business, never touches the real prospect store,
+# never persists state or commits. Output contains PASS/FAIL lines only (no addresses).
+on:
+  workflow_dispatch:
+    inputs:
+      department:
+        description: Outreach department to exercise
+        type: choice
+        options: [localweb_am, bizdev_am, localweb_pm, bizdev_pm]
+        default: localweb_am
+      wait_minutes:
+        description: Minutes to wait for you to reply to (or "unsubscribe") the test email
+        default: '0'
+
+permissions:
+  contents: read
+
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AMALA_STATE_DIR: .amala-state
+      GITHUB_REPOSITORY: ${{ github.repository }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ }}
+      AMALA_PRIVATE_STORE: ${{ secrets.AMALA_PRIVATE_STORE }}
+      OUTREACH_TEST_EMAIL: ${{ secrets.OUTREACH_TEST_EMAIL }}
+      OUTREACH_FROM_EMAIL: ${{ secrets.OUTREACH_FROM_EMAIL }}
+      OUTREACH_REPLY_TO: ${{ secrets.OUTREACH_REPLY_TO }}
+      OUTREACH_SMTP_HOST: ${{ secrets.OUTREACH_SMTP_HOST }}
+      OUTREACH_SMTP_PORT: ${{ secrets.OUTREACH_SMTP_PORT }}
+      OUTREACH_SMTP_USER: ${{ secrets.OUTREACH_SMTP_USER }}
+      OUTREACH_SMTP_PASS: ${{ secrets.OUTREACH_SMTP_PASS }}
+      OUTREACH_SMTP_SECURITY: ${{ vars.OUTREACH_SMTP_SECURITY }}
+      OUTREACH_IMAP_HOST: ${{ secrets.OUTREACH_IMAP_HOST }}
+      OUTREACH_IMAP_USER: ${{ secrets.OUTREACH_IMAP_USER }}
+      OUTREACH_IMAP_PASS: ${{ secrets.OUTREACH_IMAP_PASS }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      AMALA_OUTREACH_MODE: ${{ vars.AMALA_OUTREACH_MODE }}
+      AMALA_SCREENSHOTS: ${{ vars.AMALA_SCREENSHOTS }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pg8000
+      - name: Unit tests (all outreach modules)
+        run: python -m unittest tests.test_outreach_core tests.test_outreach_dept tests.test_outreach_prelaunch
+      - name: Preflight (what is still missing, Pages canary)
+        run: python -m amala outreach-preflight
+      - name: End-to-end self test (test address only)
+        run: python -m amala outreach-selftest "${{ inputs.department }}" --wait-minutes "${{ inputs.wait_minutes }}"
+      - name: Public state branch must contain no private client data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          scripts/amala_state.sh pull
+          python -m amala --state-dir .amala-state audit-state
+          if grep -rEIl "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}" .amala-state --include='*' --exclude-dir=.git; then echo "email-like text found in public state"; exit 1; fi
+          if strings .amala-state/*.db | grep -Eq "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"; then echo "email-like text inside state database"; exit 1; fi
+          echo "public state branch: no email addresses found"

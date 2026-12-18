@@ -25,7 +25,7 @@ class FakeSmtpServer:
     """Minimal scriptable SMTP server (smtpd was removed from Python 3.12)."""
 
     def __init__(self, rcpt_code=250, data_mode="ok", auth_ok=True):
-        self.rcpt_code, self.data_mode, self.auth_ok, self.received = rcpt_code, data_mode, auth_ok, []
+        self.rcpt_code, self.data_mode, self.auth_ok, self.received, self.rcpts = rcpt_code, data_mode, auth_ok, [], []
         outer = self
 
         class H(socketserver.StreamRequestHandler):
@@ -40,7 +40,7 @@ class FakeSmtpServer:
                     if cmd in ("EHLO", "HELO"): self.reply("250-fake"); self.reply("250 AUTH PLAIN")
                     elif cmd == "AUTH": self.reply("235 ok" if outer.auth_ok else "535 5.7.8 bad credentials")
                     elif cmd == "MAIL": self.reply("250 ok")
-                    elif cmd == "RCPT": self.reply(f"{outer.rcpt_code} recipient result")
+                    elif cmd == "RCPT": outer.rcpts.append(line.split(":", 1)[1].strip().strip("<>")); self.reply(f"{outer.rcpt_code} recipient result")
                     elif cmd == "DATA":
                         self.reply("354 go")
                         buf = b""

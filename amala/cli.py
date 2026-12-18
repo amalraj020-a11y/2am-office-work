@@ -112,6 +112,27 @@ def cmd_audit_state(args) -> int:
     return 3 if problems else 0
 
 
+def cmd_outreach_selftest(args) -> int:
+    import json as _json, os
+    from .outreach import selftest
+    from .providers import Chain
+    cfg = _json.loads((Path(__file__).resolve().parent.parent / "config" / "outreach.json").read_text())
+    args.dry_run = True    # throw-away state dir: the self test never touches real state
+    _, _, _, chain = _setup(args)
+    rep = selftest.run_selftest(cfg, os.environ, args.department, chain=chain, wait_minutes=args.wait_minutes)
+    print(rep.text()); print(f"selftest {args.department}: " + ("FAILED" if rep.failed else "no failures"))
+    return 1 if rep.failed else 0
+
+
+def cmd_outreach_preflight(args) -> int:
+    import json as _json, os
+    from .outreach import selftest
+    cfg = _json.loads((Path(__file__).resolve().parent.parent / "config" / "outreach.json").read_text())
+    rep = selftest.preflight(cfg, os.environ)
+    print(rep.text()); print(f"preflight: {len(rep.failed)} item(s) still to configure")
+    return 0
+
+
 def cmd_plan(args) -> int:
     cfg = load_config(state_dir=args.state_dir)
     for dept in sorted(cfg.departments.values(), key=lambda d: d.ist_time):
@@ -143,6 +164,8 @@ def main(argv=None) -> int:
     h = sub.add_parser("health"); h.add_argument("--now"); h.set_defaults(fn=cmd_health)
     sub.add_parser("probe").set_defaults(fn=cmd_probe)
     sub.add_parser("audit-state").set_defaults(fn=cmd_audit_state)
+    s = sub.add_parser("outreach-selftest"); s.add_argument("department", choices=["bizdev_am", "bizdev_pm", "localweb_am", "localweb_pm"]); s.add_argument("--wait-minutes", type=float, default=0); s.set_defaults(fn=cmd_outreach_selftest)
+    sub.add_parser("outreach-preflight").set_defaults(fn=cmd_outreach_preflight)
     sub.add_parser("plan").set_defaults(fn=cmd_plan)
     i = sub.add_parser("identity"); i.add_argument("department"); i.set_defaults(fn=cmd_identity)
     c = sub.add_parser("commit-outputs"); c.add_argument("--no-push", action="store_true"); c.set_defaults(fn=cmd_commit)
