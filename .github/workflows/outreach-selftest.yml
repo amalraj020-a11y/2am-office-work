@@ -38,7 +38,7 @@ jobs:
       OUTREACH_IMAP_USER: ${{ secrets.OUTREACH_IMAP_USER }}
       OUTREACH_IMAP_PASS: ${{ secrets.OUTREACH_IMAP_PASS }}
       RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-      AMALA_OUTREACH_MODE: ${{ vars.AMALA_OUTREACH_MODE }}
+      AMALA_OUTREACH_MODE: test
       AMALA_SCREENSHOTS: ${{ vars.AMALA_SCREENSHOTS }}
     steps:
       - uses: actions/checkout@v4

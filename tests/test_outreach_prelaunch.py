@@ -137,6 +137,10 @@ class PreLaunch(unittest.TestCase):
         row = {n: (s, d) for n, s, d in rep.rows}
         self.assertEqual(row["private database connection"][0], "PASS"); self.assertIn("schema version 2/2", row["private database connection"][1])
 
+    def test_scheduler_pins_outreach_mode_to_test_until_owner_confirms(self):
+        wf = (ROOT / ".github/workflows/amala-scheduler.yml").read_text()
+        self.assertIn("AMALA_OUTREACH_MODE: test", wf); self.assertNotIn("vars.AMALA_OUTREACH_MODE", wf)
+
 
 if __name__ == "__main__":
     unittest.main()

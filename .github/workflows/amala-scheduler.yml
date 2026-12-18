@@ -69,7 +69,8 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
-          AMALA_OUTREACH_MODE: ${{ vars.AMALA_OUTREACH_MODE }}
+          # PINNED to test by owner instruction (2026-12-18). The repository variable is deliberately ignored until the owner gives final confirmation.
+          AMALA_OUTREACH_MODE: test
           AMALA_OUTREACH_REHEARSAL: ${{ inputs.rehearsal && '1' || '' }}
           AMALA_SCREENSHOTS: ${{ vars.AMALA_SCREENSHOTS }}
           OUTREACH_FROM_EMAIL: ${{ secrets.OUTREACH_FROM_EMAIL }}
