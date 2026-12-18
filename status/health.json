@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-18T21:16:51+00:00",
-  "checked_at_ist": "2026-12-19T02:46:51.321371+05:30",
+  "checked_at": "2026-12-18T21:34:26+00:00",
+  "checked_at_ist": "2026-12-19T03:04:26.420941+05:30",
   "status": "DEGRADED",
   "issues": [
     {
@@ -14,13 +14,19 @@
       "type": "JOB_BLOCKED",
       "job": "localweb_am:2026-12-18",
       "detail": "missing integration: AMALA_PRIVATE_STORE is not set. Outreach records must live in a private database (e.g. a free Neon/Supabase PostgreSQL URL postgresql://user:pass@host/db) stored as a GitHub secret; refusing to use public storage."
+    },
+    {
+      "severity": "warning",
+      "type": "AI_PROVIDER_TIMEOUT",
+      "job": null,
+      "detail": "gemini:gemini-3.8-flash blocked until 2026-12-18T22:36:44+00:00: model timed out twice"
     }
   ],
   "jobs_last_26h": 19,
   "next_slots": [
-    "ai_research 2026-12-19T03:00:00+05:30",
     "bizdev_am 2026-12-19T09:00:00+05:30",
     "localweb_am 2026-12-19T10:00:00+05:30",
-    "app_dev 2026-12-19T11:00:00+05:30"
+    "app_dev 2026-12-19T11:00:00+05:30",
+    "cyber_day 2026-12-19T12:00:00+05:30"
   ]
 }
