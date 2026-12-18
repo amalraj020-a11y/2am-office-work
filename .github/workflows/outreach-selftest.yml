@@ -52,8 +52,6 @@ jobs:
         run: python -m unittest tests.test_outreach_core tests.test_outreach_dept tests.test_outreach_prelaunch
       - name: Preflight (what is still missing, Pages canary)
         run: python -m amala outreach-preflight
-      - name: End-to-end self test (test address only)
-        run: python -m amala outreach-selftest "${{ inputs.department }}" --wait-minutes "${{ inputs.wait_minutes }}"
       - name: Public state branch must contain no private client data
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -63,3 +61,6 @@ jobs:
           if grep -rEIl "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}" .amala-state --include='*' --exclude-dir=.git; then echo "email-like text found in public state"; exit 1; fi
           if strings .amala-state/*.db | grep -Eq "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"; then echo "email-like text inside state database"; exit 1; fi
           echo "public state branch: no email addresses found"
+
+      - name: End-to-end self test (test address only; fails safely while credentials are missing)
+        run: python -m amala outreach-selftest "${{ inputs.department }}" --wait-minutes "${{ inputs.wait_minutes }}"
