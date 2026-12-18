@@ -15,7 +15,7 @@ Check progress any time: Actions -> **outreach-selftest** -> Run workflow. It ru
 ## B. Configuration
 - [ ] `config/outreach.json` -> `sender.postal_address`: a real physical address (legally required in commercial email in many countries). Live sending is blocked while empty.
 - [ ] Review `rules.allowed_countries` (default IN, US, CA, AU, NZ, SG, AE, ZA, GB) against the anti-spam laws that apply to you. Not legal advice.
-- [ ] GitHub Pages: Settings -> Pages -> Source "Deploy from a branch" -> `main` / `/docs`. Verify: the preflight line "GitHub Pages serves demo URLs" turns PASS (it fetches `/demos/_canary/`). I cannot change this repo setting from here.
+- [x] (done) GitHub Pages: Settings -> Pages -> Source "Deploy from a branch" -> `main` / `/docs`. Verify: the preflight line "GitHub Pages serves demo URLs" turns PASS (it fetches `/demos/_canary/`). I cannot change this repo setting from here.
 - [ ] Optional variable `AMALA_SCREENSHOTS=1` to attach a preview PNG.
 
 ## C. Prove it, then go live
@@ -40,7 +40,8 @@ Check progress any time: Actions -> **outreach-selftest** -> Run workflow. It ru
 6. The run also scans the public `amala-state` branch for email addresses; it must print "no email addresses found".
 Guarantees: the recipient guard refuses any address other than `OUTREACH_TEST_EMAIL`; the store is a throw-away in-memory database; nothing is committed or persisted. SMTP only proves the provider *accepted* the message; "delivered" is claimed only with Resend delivery events.
 
-## F. Why the demo URL returned 404, and the exact fix
+## F. GitHub Pages - DONE 2026-12-18 (kept for reference)
+Enabled via the repository settings (main, /docs); the canary URL returns HTTP 200 (checked from Actions). Earlier cause of the 404:
 GitHub Pages is not enabled on this repository (`has_pages: false`; the workflow token gets HTTP 403 when it tries to enable it - only a repository admin can). Fix, 30 seconds:
 Repository -> **Settings** -> **Pages** -> *Build and deployment* -> Source **Deploy from a branch** -> Branch **main**, folder **/docs** -> **Save**. After about a minute `https://amalraj020-a11y.github.io/2am-office-work/demos/_canary/` must return 200. Verify by running the **pages-setup** workflow (prints the HTTP code) or the preflight line "GitHub Pages serves demo URLs".
 
