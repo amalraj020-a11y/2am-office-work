@@ -211,15 +211,21 @@ class Department(BaseDepartment):
 
     def discover(self, ctx, store, cfg, kind, now, stats):
         dcfg = cfg["discovery"]
-        city, key, value = discovery.next_search(store, dcfg, kind)
-        try:
-            cands = discovery.fetch_candidates(dcfg, kind, city, key, value, POST_OVERPASS)
-        except Exception as exc:  # noqa: BLE001
-            stats["discovery_error"] = str(exc)[:200]
-            ctx.log.warn(f"discovery query failed: {str(exc)[:200]}")
-            return
-        stats["search"] = f"{city['name']}/{key}={value}"
+        cands, tried = [], []
+        for _ in range(dcfg.get("max_searches_per_run", 4)):
+            city, key, value = discovery.next_search(store, dcfg, kind)
+            tried.append(f"{city['name']}/{key}={value}")
+            try:
+                cands = discovery.fetch_candidates(dcfg, kind, city, key, value, POST_OVERPASS)
+            except Exception as exc:  # noqa: BLE001
+                stats["discovery_error"] = str(exc)[:200]
+                ctx.log.warn(f"discovery query failed: {str(exc)[:200]}")
+                break
+            if cands:
+                break
+        stats["search"] = tried
         stats["candidates_with_public_email"] = len(cands)
+        ctx.log.info(f"discovery searches={len(tried)} candidates_with_public_email={len(cands)}")
         fetches = 0
         for p in cands:
             if store.known_source_ref("osm", p["source_ref"]):
