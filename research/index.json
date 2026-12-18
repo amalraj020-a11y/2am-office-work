@@ -287,6 +287,150 @@
    "title": "How AWS and OpenAI created a more secure training environment for frontier models",
    "first_seen": "2026-12-18",
    "report": "2026-12-18"
+  },
+  "rb169228a15": {
+   "url": "https://github.com/mrnote-ai/MRNote",
+   "title": "mrnote-ai/MRNote: There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that bring",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r4cb5b77e50": {
+   "url": "https://github.com/commithillproxy/arturia-augmented-voices",
+   "title": "commithillproxy/arturia-augmented-voices: Blends sampled vocal recordings with synthesized layers and morphs between the",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "rcbe84dfa9d": {
+   "url": "https://github.com/forkrail/forkrail",
+   "title": "forkrail/forkrail: The open-source Vercel and Netlify alternative that runs in your own AWS account",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "rd0540ace55": {
+   "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
+   "title": "What to do when you suspect a security event in your AWS account",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r3b2dc6427d": {
+   "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.8",
+   "title": "n8n-io/n8n n8n@3.6.8",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "rb7a2e07c36": {
+   "url": "https://github.com/Semyon487/red-giant-universe-2026",
+   "title": "Semyon487/red-giant-universe-2026: Red Giant Universe 2026 collects Maxon's GPU-accelerated effects and transitions for ",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r73873f474f": {
+   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "title": "Adding custom CodeQL queries to Code Scanning",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r2e39a81e11": {
+   "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
+   "title": "vitejs/vite v8.4.4",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r2dca75d021": {
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r99279744a8": {
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r6dd2adaed7": {
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (model)",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r0496d1737e": {
+   "url": "https://github.com/plainprince/pwb",
+   "title": "Show HN: Building a peer to peer \"internet\"",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r7a860e8425": {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
+   "title": "langchain-ai/langgraph langgraph==1.3.5",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r7937d54a3b": {
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r8c3a8c7f78": {
+   "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+   "title": "Observing BGP during an RPKI outage",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r9cd0d8dc85": {
+   "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
+   "title": "Accelerating PQC migration on AWS",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r08e3e53c0b": {
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0",
+   "title": "All-Hands-AI/OpenHands v1.57.0",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "rcd6ee4f63c": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+   "title": "CVE-2026-152070: Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r91706a6749": {
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r6f00881092": {
+   "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+   "title": "Nobody Talks About the Boring Parts of Being a Developer",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "r270b7d44dd": {
+   "url": "https://status.hashicorp.com",
+   "title": "HashiCorp HCP Terraform is still down after the weekend",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "ra7cb6d0d3c": {
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (model)",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "rd7e1ba763c": {
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
+  },
+  "rac34910a54": {
+   "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+   "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+   "first_seen": "2026-12-19",
+   "report": "2026-12-19"
   }
  },
  "reports": [
@@ -302,6 +446,13 @@
    "items": 24,
    "ideas": 7,
    "top_idea": "ClipyAgent Bug Automator",
+   "complete": true
+  },
+  {
+   "date": "2026-12-19",
+   "items": 24,
+   "ideas": 7,
+   "top_idea": "Vite Self-Hosted Cloud Deployer",
    "complete": true
   }
  ]
