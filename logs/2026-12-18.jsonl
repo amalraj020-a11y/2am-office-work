@@ -257,3 +257,16 @@
 {"ts": "2026-12-18T18:24:36+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-18: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-18T18:24:36+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-18: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-18T18:24:36+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-18T18:41:47+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-19T00:11:47.509150+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-18, localweb_pm:2026-12-18, web_dev:2026-12-18, cyber_night:2026-12-19", "data": null}
+{"ts": "2026-12-18T18:41:47+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-18T18:41:47+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-18T18:41:47+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-18T18:41:47+00:00", "job": "ad1e6711b46c", "level": "INFO", "msg": "START cyber_night slot=2026-12-19T00:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-18T18:41:48+00:00", "job": "ad1e6711b46c", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Lumi", "data": null}
+{"ts": "2026-12-18T18:41:57+00:00", "job": "ad1e6711b46c", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/MultiStore", "data": null}
+{"ts": "2026-12-18T18:41:58+00:00", "job": "ad1e6711b46c", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Cleanweather", "data": null}
+{"ts": "2026-12-18T18:41:58+00:00", "job": "ad1e6711b46c", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Cybersecurity-Fundamentals", "data": null}
+{"ts": "2026-12-18T18:41:59+00:00", "job": "ad1e6711b46c", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/firewatch-ai-nasa", "data": null}
+{"ts": "2026-12-18T18:42:00+00:00", "job": "ad1e6711b46c", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 6H/6M/10L findings (22 new, 0 resolved)", "data": null}
+{"ts": "2026-12-18T18:42:00+00:00", "job": null, "level": "INFO", "msg": "session report web_dev:2026-12-18:commit-failed-1: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-18T18:42:00+00:00", "job": null, "level": "INFO", "msg": "session report web_dev:2026-12-18: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
