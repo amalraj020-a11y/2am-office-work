@@ -1,3 +1,4 @@
+import dataclasses
 import datetime as dt
 import json
 import os
@@ -58,7 +59,7 @@ class SchedulerTests(Base):
         slots = due_slots(self.cfg, now)
         keys = [s.job_key for s in slots]
         self.assertIn("cyber_night:2026-12-18", keys); self.assertIn("hackerrank:2026-12-18", keys)
-        self.assertTrue(all(k.endswith("2026-12-18") or k.split("_pm:")[0] in ("bizdev", "localweb") for k in keys))   # 21:00/22:00 IST of the 17th are within catch-up
+        self.assertTrue(all(k.endswith("2026-12-18") or k.split("_pm:")[0] in ("bizdev", "localweb") or k.startswith("web_dev:") for k in keys))   # 21:00/22:00 IST of the 17th are within catch-up
 
     def test_catchup_for_delayed_cron_but_not_beyond_window(self):
         late = utc("2026-12-17T21:00:00+00:00")  # 02:30 IST: report_am due (+hackerrank within 6h)
@@ -395,8 +396,11 @@ class ReportHealthTests(Base):
         self.assertIn("MISSED_SCHEDULE", types); self.assertIn("AI_PROVIDER_QUOTA", types)
         self.assertEqual(report["status"], "CRITICAL")
 
-    def test_pending_department_when_forced_reports_skipped(self):
-        slot = Slot(self.cfg.departments["app_dev"], slot_instant(dt.date(2026, 12, 18), "11:00"))
+    def test_pending_module_when_forced_reports_skipped(self):
+        d = self.cfg.departments["app_dev"]
+        d2 = dataclasses.replace(d, module="pending")
+        self.cfg.departments["app_dev"] = d2
+        slot = Slot(d2, slot_instant(dt.date(2026, 12, 18), "11:00"))
         job = run_slot(self.cfg, self.state, Chain([], state=self.state), slot, self.log, repo=self.tmp, now=utc("2026-12-18T04:00:00+00:00"))
         self.assertEqual(job["status"], "SKIPPED")
 

@@ -22,14 +22,14 @@
       "timeout_s": 1500},
     {"id": "bizdev_am",         "name": "Global Company Discovery and Business Development", "ist_time": "09:00", "github_account": "amala", "enabled": true, "module": "outreach", "timeout_s": 1500},
     {"id": "localweb_am",       "name": "Global Local Business Website Development",  "ist_time": "10:00", "github_account": "amala", "enabled": true, "module": "outreach", "timeout_s": 1500},
-    {"id": "app_dev",           "name": "MultiMax Application Development",           "ist_time": "11:00", "github_account": "amala", "enabled": false, "module": "pending"},
+    {"id": "app_dev",           "name": "MultiMax Application Development",           "ist_time": "11:00", "github_account": "amala", "enabled": true, "module": "app_dev", "timeout_s": 900},
     {"id": "cyber_day",         "name": "Cybersecurity Operations: Day Shift",         "ist_time": "12:00", "github_account": "amala", "enabled": true, "module": "cyber_ops", "timeout_s": 1500},
     {"id": "leetcode",          "name": "LeetCode Coding Department",                  "ist_time": "13:00", "github_account": "raj",   "enabled": true,  "module": "leetcode", "timeout_s": 900},
     {"id": "report_pm",         "name": "WhatsApp Daily Report (PM)",                  "ist_time": "14:00", "github_account": "amala", "enabled": true,  "module": "daily_report", "timeout_s": 300},
     {"id": "qa_maintenance",    "name": "MultiMax Quality Assurance and Maintenance",  "ist_time": "15:00", "github_account": "raj",   "enabled": true,  "module": "qa_maintenance", "timeout_s": 1500},
     {"id": "bizdev_pm",         "name": "Global Company Discovery: Evening Shift",     "ist_time": "21:00", "github_account": "amala", "enabled": true, "module": "outreach", "timeout_s": 1500},
     {"id": "localweb_pm",       "name": "Global Local Business Website Development: Evening", "ist_time": "22:00", "github_account": "amala", "enabled": true, "module": "outreach", "timeout_s": 1500},
-    {"id": "web_dev",           "name": "MultiMax Website Development",                "ist_time": "23:00", "github_account": "amala", "enabled": false, "module": "pending"}
+    {"id": "web_dev",           "name": "MultiMax Website Development",                "ist_time": "23:00", "github_account": "amala", "enabled": true, "module": "web_dev", "timeout_s": 900}
   ],
   "infrastructure": {"primary": "github_actions", "aws": {"enabled": false, "reason": "no workload requires it yet; enable only with explicit approval and a cost estimate"}},
   "providers": [
