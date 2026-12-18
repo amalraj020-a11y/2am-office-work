@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amalraj020-a11y.github.io/2am-office-work/site/sitemap.xml
