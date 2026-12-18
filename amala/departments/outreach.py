@@ -255,7 +255,9 @@ class Department(BaseDepartment):
             ops = json.loads(p["analysis"] or "{}").get("opportunities", [])
             p["facts"] = json.loads(p["facts"] or "{}")
             demo = prototype.build_demo(p, ops, ctx.chain, cfg, out_root)
-            if demo is None:
+            if demo is None or demo.get("failed"):
+                stats.setdefault("demo_failed_checks", []).extend((demo or {}).get("failed", ["unknown"]))
+                ctx.log.warn(f"demo failed checks: {(demo or {}).get('failed')}")
                 store.set_status(p["id"], "REJECTED", None, None, now, opportunity="demo failed automated tests")
                 continue
             shot = None

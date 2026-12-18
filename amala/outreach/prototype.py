@@ -208,7 +208,7 @@ def build_demo(p: dict, ops: list[dict], chain, cfg: dict, out_root: Path, node:
         page = render_local(p, copy, sender) if p["kind"] == "local" else render_company(p, copy, ops, sender)
         tests = test_demo(page, p["facts"], {sender["website"]}, node)
     if not tests["passed"]:
-        return None
+        return {"failed": [k for k, v in tests.items() if k != "passed" and v is not True and v != "skipped"]}
     token = "d-" + uuid.uuid4().hex[:10]
     d = out_root / token
     d.mkdir(parents=True, exist_ok=True)
