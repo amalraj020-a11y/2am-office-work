@@ -1,0 +1,28 @@
+name: Amala heartbeat
+# GitHub's `schedule` trigger is unreliable here (0 of 7 expected polls fired). This workflow keeps itself alive: it waits ~17 minutes,
+# dispatches the idempotent scheduler (`tick`), then dispatches itself. An hourly cron (best effort) revives the chain if it ever breaks.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '12 * * * *'
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: amala-heartbeat
+  cancel-in-progress: false
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Run the scheduler now
+        run: gh api -X POST repos/$REPO/actions/workflows/amala-scheduler.yml/dispatches -f ref=main
+      - name: Wait
+        run: sleep 1020
+      - name: Continue the chain
+        if: always()
+        run: gh api -X POST repos/$REPO/actions/workflows/amala-heartbeat.yml/dispatches -f ref=main
