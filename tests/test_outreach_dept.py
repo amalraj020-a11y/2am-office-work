@@ -195,6 +195,12 @@ class OutreachDeptTests(unittest.TestCase):
         self.assertEqual(by["Gmail Grill"]["status"], "REJECTED")                     # no website / free-mail: not a company prospect
         self.assertEqual(by["Bistro One"]["status"], "REJECTED")
 
+    def test_phone_check_ignores_opening_hours_but_catches_invented_numbers(self):
+        from amala.outreach.prototype import test_demo
+        h = '<!doctype html><html lang="en"><body><p>Mon-Sat 09:00-21:00</p><p>Phone +91 98765 43210; +91 98765 43211</p></body></html>'
+        self.assertTrue(test_demo(h, {"phone": "+91 98765 43210;+91 98765 43211"}, set())["only_known_phone_numbers"])
+        self.assertFalse(test_demo(h, {"phone": "+91 98765 43210"}, set())["only_known_phone_numbers"])
+
 
 if __name__ == "__main__":
     unittest.main()

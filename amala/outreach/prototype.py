@@ -160,8 +160,10 @@ def test_demo(html: str, facts: dict, allowed_links: set[str], node: str | None 
     """Returns {check: True/False/'skipped'} plus 'passed'. These are the checks a demo must pass before it can be published or emailed."""
     v = _V(); v.feed(html)
     visible = " ".join(v.text)
-    phone_digits = re.sub(r"\D", "", facts.get("phone") or "")
-    nums = re.findall(r"\d[\d\s().+-]{5,}\d", visible)
+    known = {re.sub(r"\D", "", x) for x in re.split(r"[;,/]", facts.get("phone") or "") if x.strip()}
+    known |= {re.sub(r"\D", "", facts.get("phone") or "")}
+    addr_digits = re.sub(r"\D", "", str(facts.get("address") or ""))
+    nums = re.findall(r"\d[\d\s().+-]{5,}\d", re.sub(r"\d{1,2}[:.]\d{2}\s*[-\u2013]\s*\d{1,2}[:.]\d{2}", " ", visible))   # opening-hour ranges are not phone numbers
     t = {
         "doctype_and_lang": html.lstrip().lower().startswith("<!doctype html") and bool(v.lang),
         "title_and_description": "title" in v.tags and bool(v.meta.get("description")),
@@ -175,7 +177,7 @@ def test_demo(html: str, facts: dict, allowed_links: set[str], node: str | None 
         "links_allowed": all(h.startswith(("#", "tel:")) or h in allowed_links for h in v.hrefs),
         "anchors_resolve": all(h[1:] in v.ids for h in v.hrefs if h.startswith("#") and len(h) > 1),
         "no_email_addresses": not re.search(r"[\w.+-]+@[\w-]+\.\w+", html),
-        "only_known_phone_numbers": all(re.sub(r"\D", "", n) == phone_digits for n in nums if len(re.sub(r"\D", "", n)) >= 7),
+        "only_known_phone_numbers": all(re.sub(r"\D", "", n) in known or re.sub(r"\D", "", n) in addr_digits for n in nums if len(re.sub(r"\D", "", n)) >= 7),
         "no_invented_claims": not BANNED.search(re.sub(r"(?i)(https?://\S+|OpenStreetMap contributors|not affiliated)", "", visible)),
         "script_policy": all(not FORBIDDEN_JS.search(s) for s in v.scripts),
         "banner_present": "Concept demo prepared by MultiMax" in html,
