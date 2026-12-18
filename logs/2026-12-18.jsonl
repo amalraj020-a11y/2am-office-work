@@ -205,3 +205,8 @@
 {"ts": "2026-12-18T14:58:14+00:00", "job": null, "level": "INFO", "msg": "skip qa_maintenance:2026-12-18: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-18T15:15:22+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-18T20:45:22.043166+05:30 IST: 1 due slot(s): qa_maintenance:2026-12-18", "data": null}
 {"ts": "2026-12-18T15:15:22+00:00", "job": null, "level": "INFO", "msg": "skip qa_maintenance:2026-12-18: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-18T15:32:33+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-18T21:02:33.171026+05:30 IST: 1 due slot(s): bizdev_pm:2026-12-18", "data": null}
+{"ts": "2026-12-18T15:32:33+00:00", "job": "6977ecece509", "level": "INFO", "msg": "START bizdev_pm slot=2026-12-18T21:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-18T15:34:39+00:00", "job": "6977ecece509", "level": "WARN", "msg": "discovery query failed: overpass unavailable: overpass-api.de:HTTP502, overpass.kumi.systems:JSONDecodeError, maps.mail.ru:HTTP504", "data": null}
+{"ts": "2026-12-18T15:34:39+00:00", "job": "6977ecece509", "level": "INFO", "msg": "discovery searches=2 candidates_with_public_email=0", "data": null}
+{"ts": "2026-12-18T15:34:40+00:00", "job": "6977ecece509", "level": "INFO", "msg": "END bizdev_pm status=PARTIALLY_COMPLETED provider=None :: Draft-only (AMALA_OUTREACH_MODE is not 'live'): 0 discovered, 0 verified, 0 demos built, 0 emails attempted, 0 accepted by provider, 0 drafts queued.", "data": null}
