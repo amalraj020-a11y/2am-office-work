@@ -14,10 +14,15 @@
    "Raj-max-pixal/Lumi": "2026-12-18T18:41:47.509150+00:00",
    "Raj-max-pixal/MultiStore": "2026-12-18T18:41:47.509150+00:00",
    "Raj-max-pixal/Nanjil": "2026-12-17T20:40:04.493812+00:00",
+   "Raj-max-pixal/PromiseOs": "2026-12-18T20:07:46.438954+00:00",
    "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-17T20:40:04.493812+00:00",
+   "Raj-max-pixal/Rajasaranya-3d-portfolio": "2026-12-18T20:07:46.438954+00:00",
+   "Raj-max-pixal/Saarthi-Voice": "2026-12-18T20:07:46.438954+00:00",
+   "Raj-max-pixal/daily-leetcode": "2026-12-18T20:07:46.438954+00:00",
    "Raj-max-pixal/firewatch-ai-nasa": "2026-12-18T18:41:47.509150+00:00",
    "Raj-max-pixal/multimax-ai-hub": "2026-12-17T20:40:04.493812+00:00",
-   "Raj-max-pixal/night-shift-burndown-crew": "2026-12-17T20:40:04.493812+00:00"
+   "Raj-max-pixal/night-shift-burndown-crew": "2026-12-17T20:40:04.493812+00:00",
+   "Raj-max-pixal/virtual-retail-database-design": "2026-12-18T20:07:46.438954+00:00"
   }
  },
  "open": {
@@ -69,6 +74,14 @@
    "shift": "night",
    "title": "1 third-party action(s) not pinned to a commit SHA"
   },
+  "f0b5e68b31a": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "repo": "Raj-max-pixal/PromiseOs",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
   "f0e1bb26cc0": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -109,6 +122,14 @@
    "shift": "night",
    "title": "Vulnerable dependency body-parser==2.3.0 (npm): GHSA-27r3-jxmh-p828"
   },
+  "f189eb24b30": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "repo": "Raj-max-pixal/daily-leetcode",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
   "f1a3aae94d6": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -124,6 +145,14 @@
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f1f1960a5cd": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "repo": "Raj-max-pixal/Rajasaranya-3d-portfolio",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
   },
   "f2834c5a265": {
    "first_seen": "2026-12-18",
@@ -301,6 +330,14 @@
    "shift": "night",
    "title": "Vulnerable dependency @opentelemetry/core==1.30.1 (npm): GHSA-8988-4f7v-96qf"
   },
+  "f6f6a055824": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "repo": "Raj-max-pixal/Saarthi-Voice",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
   "f6fb3eb6f6f": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -385,6 +422,14 @@
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f8ed0908e17": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "repo": "Raj-max-pixal/virtual-retail-database-design",
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
@@ -501,6 +546,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "fbcb238b90a": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "repo": "Raj-max-pixal/PromiseOs",
+   "severity": "low",
+   "shift": "night",
+   "title": "Dependabot (automatic dependency updates) is not configured"
+  },
   "fbfff855aca": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -580,6 +633,14 @@
    "severity": "low",
    "shift": "night",
    "title": "Workflow does not declare permissions"
+  },
+  "fe741432bcf": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "repo": "Raj-max-pixal/Rajasaranya-3d-portfolio",
+   "severity": "low",
+   "shift": "night",
+   "title": "Dependabot (automatic dependency updates) is not configured"
   },
   "fe88468656e": {
    "first_seen": "2026-12-19",
