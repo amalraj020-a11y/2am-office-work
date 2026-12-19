@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-19T19:58:51+00:00",
-  "checked_at_ist": "2026-12-20T01:28:51.242552+05:30",
+  "checked_at": "2026-12-19T20:16:17+00:00",
+  "checked_at_ist": "2026-12-20T01:46:17.455956+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -15,7 +15,7 @@
       "type": "JOB_FAILED",
       "job": "hackerrank:2026-12-20",
       "detail": null,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "severity": "warning",
