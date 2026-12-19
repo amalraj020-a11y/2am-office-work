@@ -385,3 +385,10 @@
 {"ts": "2026-12-19T19:43:24+00:00", "job": "a24ba0880a10", "level": "WARN", "msg": "attempt 2 failed verification", "data": {"report": [{"test": 1, "passed": true, "returncode": 0, "stderr": ""}, {"test": 2, "passed": true, "returncode": 0, "stderr": ""}, {"test": 3, "passed": false, "returncode": 0, "stderr": ""}]}}
 {"ts": "2026-12-19T19:43:24+00:00", "job": "a24ba0880a10", "level": "INFO", "msg": "END hackerrank status=FAILED provider=gemini :: No verified solution for diagonal-difference after repair attempt.", "data": null}
 {"ts": "2026-12-19T19:43:24+00:00", "job": null, "level": "INFO", "msg": "session report cyber_night:2026-12-20: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-19T19:46:12+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-20T01:16:12.782835+05:30 IST: 5 due slot(s): bizdev_pm:2026-12-19, localweb_pm:2026-12-19, web_dev:2026-12-19, cyber_night:2026-12-20, hackerrank:2026-12-20", "data": null}
+{"ts": "2026-12-19T19:46:12+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T19:46:12+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T19:46:12+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T19:46:12+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-20: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T19:46:12+00:00", "job": null, "level": "INFO", "msg": "skip hackerrank:2026-12-20: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T19:46:12+00:00", "job": null, "level": "INFO", "msg": "session report cyber_night:2026-12-20: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
