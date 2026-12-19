@@ -431,6 +431,150 @@
    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
    "first_seen": "2026-12-19",
    "report": "2026-12-19"
+  },
+  "rd8ce408c40": {
+   "url": "https://github.com/future-agi/omega",
+   "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent ",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r3aeade938f": {
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r80d9ca7cfa": {
+   "url": "https://github.com/ZeeMaicee/project-blueprint",
+   "title": "ZeeMaicee/project-blueprint: Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Curso",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "rc2bd6b1ed4": {
+   "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+   "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r7a47995e9a": {
+   "url": "https://github.com/Bit-group61/global-mapper",
+   "title": "Bit-group61/global-mapper: Blue Marble Geographics offers Global Mapper as a GIS data conversion and mapping tool for Wi",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r1741f50e6b": {
+   "url": "https://github.com/mingzi206-gh/GemBridge",
+   "title": "mingzi206-gh/GemBridge: Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote M",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "rcaf606a703": {
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.3",
+   "title": "fastapi/fastapi 0.168.3",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "rc8674f293d": {
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r2468dc43ad": {
+   "url": "https://vurt.org/articles/leaving-canonical/",
+   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r5133a256bb": {
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (model)",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r4dd9438ca9": {
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r1570a318af": {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54",
+   "title": "crewAIInc/crewAI 1.15.54",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r82e2ef08ec": {
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r8392378e24": {
+   "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+   "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "rfb51a6e3fb": {
+   "url": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
+   "title": "Managing vulnerabilities across the software lifecycle on AWS",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r79661c01de": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+   "title": "CVE-2026-152079: Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "r8afff22342": {
+   "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+   "title": "oven-sh/bun Bun v1.5",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "rbede4d75d7": {
+   "url": "https://www.bxfoundry.com/bx3d/",
+   "title": "BX3D Engine for NES",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "re67566669a": {
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+   "title": "ideogram-ai/Ideogram-4.6-dev-Comfy (model)",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "rf185a6907f": {
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+   "title": "ollama/ollama v0.40.25",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "rd0c14dbf5a": {
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "rf8fa86859d": {
+   "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+   "title": "Programmable Flow Protection is now generally available",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "ra228ddf7f3": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+   "title": "CVE-2026-146888: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
+  },
+  "raa9608e086": {
+   "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+   "first_seen": "2026-12-20",
+   "report": "2026-12-20"
   }
  },
  "reports": [
@@ -453,6 +597,13 @@
    "items": 24,
    "ideas": 7,
    "top_idea": "Vite Self-Hosted Cloud Deployer",
+   "complete": true
+  },
+  {
+   "date": "2026-12-20",
+   "items": 24,
+   "ideas": 6,
+   "top_idea": "ProjectBlueprintGenerator",
    "complete": true
   }
  ]
