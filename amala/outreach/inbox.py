@@ -10,6 +10,7 @@ import email
 import email.policy
 import imaplib
 import re
+from html import unescape
 from email.utils import parseaddr
 
 from .store import OutreachStore, email_domain
@@ -40,9 +41,27 @@ def fetch_imap(env, since_days: int = 14, limit: int = 300, imap_factory=None) -
             pass
 
 
+BLOCKQUOTE_RE = re.compile(r"(?is)<blockquote.*?</blockquote>")
+SCRIPT_RE = re.compile(r"(?is)<(script|style)\b.*?</\1>")
+BREAK_RE = re.compile(r"(?i)<(br\s*/?|/p|/div|/li|/tr)\s*>")
+TAG_RE = re.compile(r"(?s)<[^>]+>")
+
+
+def _html_to_text(html: str) -> str:
+    """Plain text of an HTML-only reply. Quoted blocks go first, the way '>' lines do for text/plain."""
+    html = SCRIPT_RE.sub(" ", BLOCKQUOTE_RE.sub(" ", html))
+    return unescape(TAG_RE.sub(" ", BREAK_RE.sub("\n", html)))
+
+
 def _body_text(msg) -> str:
+    """Reply text for opt-out and auto-reply matching. Falls back to the HTML part: some clients (and Gmail's own API)
+    send a reply with no text/plain part at all, and reading only text/plain there silently misses 'unsubscribe'."""
     part = msg.get_body(preferencelist=("plain",))
-    text = part.get_content() if part else ""
+    if part is not None:
+        text = part.get_content()
+    else:
+        html_part = msg.get_body(preferencelist=("html",))
+        text = _html_to_text(html_part.get_content()) if html_part is not None else ""
     lines = [l for l in text.splitlines() if not l.lstrip().startswith(">")]
     return "\n".join(lines)[:1500]
 

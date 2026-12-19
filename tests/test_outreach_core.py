@@ -270,6 +270,23 @@ class InboxTests(unittest.TestCase):
         self.assertEqual(c["opt_outs"], 1); self.assertTrue(self.store.is_opted_out("owner@bistro.example.org"))
         self.assertEqual(self.store.prospect(self.pid)["status"], "OPTED_OUT")
 
+    def test_html_only_unsubscribe_opts_out(self):
+        """Some clients (and Gmail's own API) send a reply with no text/plain part; reading only text/plain missed the opt-out."""
+        html = ('From: Owner <owner@bistro.example.org>\r\nTo: amala@multimax.example\r\nSubject: Re: Idea for Bistro\r\n'
+                'Message-ID: <html1@x>\r\nIn-Reply-To: <m1@multimax.example>\r\nMIME-Version: 1.0\r\n'
+                'Content-Type: text/html; charset=UTF-8\r\n\r\n<div dir="ltr">unsubscribe<br><br>Please remove me.</div>\r\n').encode()
+        c = inbox.process_raw(self.store, [html], NOW)
+        self.assertEqual((c["replies"], c["opt_outs"]), (0, 1)); self.assertEqual(self.store.prospect(self.pid)["status"], "OPTED_OUT")
+
+    def test_html_quoted_footer_does_not_trigger_opt_out(self):
+        """Our own footer says 'unsubscribe'; quoted back inside a blockquote it must not opt the prospect out."""
+        html = ('From: Owner <owner@bistro.example.org>\r\nTo: amala@multimax.example\r\nSubject: Re: Idea for Bistro\r\n'
+                'Message-ID: <html2@x>\r\nIn-Reply-To: <m1@multimax.example>\r\nMIME-Version: 1.0\r\n'
+                'Content-Type: text/html; charset=UTF-8\r\n\r\n<div>Sounds good, tell me more.</div>'
+                '<blockquote class="gmail_quote">Reply "unsubscribe" at any time and we will not contact you again.</blockquote>\r\n').encode()
+        c = inbox.process_raw(self.store, [html], NOW)
+        self.assertEqual((c["replies"], c["opt_outs"]), (1, 0))
+
     def test_quoted_text_does_not_trigger_opt_out(self):
         c = inbox.process_raw(self.store, [raw(body="Yes please send details\r\n> To unsubscribe reply STOP")], NOW)
         self.assertEqual((c["replies"], c["opt_outs"]), (1, 0))
