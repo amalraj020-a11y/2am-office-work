@@ -195,7 +195,16 @@ def doh(name: str, rtype: str, http=None) -> list[str]:
     return [a.get("data", "") for a in json.loads(body).get("Answer", [])]
 
 
-def dns_auth(domain: str, http=None) -> list[tuple[str, bool, str]]:
+def submits_through_own_provider(domain: str, smtp_host: str | None) -> bool:
+    """True when outgoing mail is submitted through the sending domain's OWN mail service (smtp.gmail.com for gmail.com).
+    That provider signs DKIM for the domain with keys it publishes and rotates itself, so no selector of ours will match.
+    Deliberately narrow: a third-party relay (brevo, zoho, resend) never matches, and must still publish a DKIM record."""
+    h = (smtp_host or "").strip().lower().rstrip(".")
+    d = (domain or "").strip().lower().rstrip(".")
+    return bool(h and d) and (h == d or h.endswith("." + d))
+
+
+def dns_auth(domain: str, http=None, smtp_host: str | None = None) -> list[tuple[str, bool, str]]:
     out = []
     try:
         mx = doh(domain, "MX", http)
@@ -206,7 +215,12 @@ def dns_auth(domain: str, http=None) -> list[tuple[str, bool, str]]:
         dm = [x for x in doh("_dmarc." + domain, "TXT", http) if "v=DMARC1" in x]
         out.append(("DNS: DMARC record", bool(dm), "" if dm else f"add TXT _dmarc.{domain}: v=DMARC1; p=none; rua=mailto:<your address> (tighten to quarantine later)"))
         found = next((s for s in DKIM_SELECTORS if doh(f"{s}._domainkey.{domain}", "TXT", http) or doh(f"{s}._domainkey.{domain}", "CNAME", http)), None)
-        out.append(("DNS: DKIM record", bool(found), f"selector '{found}'" if found else f"none found at common selectors; publish the DKIM key your provider gives you at <selector>._domainkey.{domain}"))
+        if found:
+            out.append(("DNS: DKIM record", True, f"selector '{found}'"))
+        elif submits_through_own_provider(domain, smtp_host):
+            out.append(("DNS: DKIM record", True, f"signed by {domain}'s own mail service ({smtp_host}); its selectors rotate and are not published at common names"))
+        else:
+            out.append(("DNS: DKIM record", False, f"none found at common selectors; publish the DKIM key your provider gives you at <selector>._domainkey.{domain}"))
     except Exception as exc:  # noqa: BLE001
         out.append(("DNS authentication lookup", False, f"lookup failed: {type(exc).__name__}"))
     return out
@@ -287,7 +301,7 @@ def preflight(cfg: dict, env, http=None) -> Report:
         r.add("sender identity", True)
     frm = mailer.sender_from_env(env)
     if frm:
-        for name, ok, d in dns_auth(frm.split("@")[1], http):
+        for name, ok, d in dns_auth(frm.split("@")[1], http, env.get("OUTREACH_SMTP_HOST")):
             r.add(name, ok, d)
     else:
         r.add("DNS SPF/DKIM/DMARC", "skip", "needs OUTREACH_FROM_EMAIL")

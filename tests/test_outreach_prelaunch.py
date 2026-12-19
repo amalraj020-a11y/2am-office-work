@@ -144,3 +144,20 @@ class PreLaunch(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DkimProviderSigningTests(unittest.TestCase):
+    """A domain whose mail is submitted through its OWN provider (smtp.gmail.com for gmail.com) is DKIM-signed by that
+    provider, with rotating selectors we cannot guess. A third-party relay is NOT covered and still needs a published key."""
+
+    def test_own_provider_counts_as_signed(self):
+        self.assertTrue(selftest.submits_through_own_provider("gmail.com", "smtp.gmail.com"))
+        self.assertTrue(selftest.submits_through_own_provider("gmail.com", "SMTP.GMAIL.COM."))
+
+    def test_third_party_relay_is_not_covered(self):
+        for host in ("smtp-relay.brevo.com", "smtp.zoho.com", "smtp.resend.com", "smtp.gmail.com.evil.net"):
+            self.assertFalse(selftest.submits_through_own_provider("multimax.in", host), host)
+
+    def test_missing_host_is_not_covered(self):
+        self.assertFalse(selftest.submits_through_own_provider("gmail.com", ""))
+        self.assertFalse(selftest.submits_through_own_provider("gmail.com", None))
