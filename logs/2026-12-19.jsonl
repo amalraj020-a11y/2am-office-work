@@ -51,3 +51,5 @@
 {"ts": "2026-12-19T03:35:40+00:00", "job": "8fc59a25ef25", "level": "INFO", "msg": "START bizdev_am slot=2026-12-19T09:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
 {"ts": "2026-12-19T03:39:29+00:00", "job": "8fc59a25ef25", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=40", "data": null}
 {"ts": "2026-12-19T03:40:25+00:00", "job": "8fc59a25ef25", "level": "INFO", "msg": "END bizdev_am status=PARTIALLY_COMPLETED provider=gemini :: Draft-only (AMALA_OUTREACH_MODE is not 'live'): 23 discovered, 9 verified, 3 demos built, 0 emails attempted, 0 accepted by provider, 3 drafts queued.", "data": null}
+{"ts": "2026-12-19T03:53:03+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-19T09:23:03.196968+05:30 IST: 1 due slot(s): bizdev_am:2026-12-19", "data": null}
+{"ts": "2026-12-19T03:53:03+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-19: already done, locked or retry not yet due", "data": null}
