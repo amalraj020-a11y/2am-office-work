@@ -68,3 +68,6 @@
 {"ts": "2026-12-19T05:01:52+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-19: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-19T05:01:52+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-19: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-19T05:01:52+00:00", "job": null, "level": "INFO", "msg": "session report bizdev_am:2026-12-19: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-19T05:19:01+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-19T10:49:01.415598+05:30 IST: 2 due slot(s): bizdev_am:2026-12-19, localweb_am:2026-12-19", "data": null}
+{"ts": "2026-12-19T05:19:01+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T05:19:01+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-19: already done, locked or retry not yet due", "data": null}
