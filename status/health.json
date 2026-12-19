@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-19T21:42:36+00:00",
-  "checked_at_ist": "2026-12-20T03:12:36.209291+05:30",
+  "checked_at": "2026-12-19T21:59:37+00:00",
+  "checked_at_ist": "2026-12-20T03:29:37.859703+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -16,12 +16,6 @@
       "job": "hackerrank:2026-12-20",
       "detail": null,
       "attempts": 3
-    },
-    {
-      "severity": "warning",
-      "type": "AI_PROVIDER_TIMEOUT",
-      "job": null,
-      "detail": "gemini:gemini-3.8-flash blocked until 2026-12-19T21:53:12+00:00: model timed out twice"
     }
   ],
   "jobs_last_26h": 16,
