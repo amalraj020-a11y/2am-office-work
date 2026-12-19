@@ -15,6 +15,22 @@
       "model": "gemini-3.5-flash-lite",
       "solution_path": "solutions/python/leetcode-two-sum.py",
       "job_key": "leetcode:2026-12-18"
+    },
+    {
+      "slug": "valid-parentheses",
+      "title": "Valid Parentheses",
+      "url": "https://leetcode.com/problems/valid-parentheses/",
+      "difficulty": "easy",
+      "date_ist": "2026-12-19",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 8,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "solution_path": "solutions/python/leetcode-valid-parentheses.py",
+      "job_key": "leetcode:2026-12-19"
     }
   ]
 }
