@@ -164,7 +164,7 @@ class OutreachDeptTests(unittest.TestCase):
         s = self.store()
         for m in s.db.query("SELECT * FROM messages"):
             self.assertEqual(m["status"], "ACCEPTED"); self.assertIn("queued as ABC123", m["provider_message_id"]); self.assertIsNone(m["delivery_status"])
-            self.assertIn("unsubscribe", m["body_text"].lower()); self.assertIn("AI assistant at MultiMax", m["body_text"]); self.assertIn("Anna Salai", m["body_text"])
+            self.assertIn("unsubscribe", m["body_text"].lower()); self.assertIn("an AI assistant at MultiMax", m["body_text"]); self.assertIn("Anna Salai", m["body_text"])
         # same slot again, and another run later the same day: nobody is emailed twice
         self.go(19, env=env, provider=self.srv.provider(), now_offset_days=0); self.go(19, dept="localweb_pm", env=env, provider=self.srv.provider())
         self.assertEqual(len(self.srv.received), 3)

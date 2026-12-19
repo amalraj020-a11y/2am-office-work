@@ -46,6 +46,7 @@
   "demo": {
     "base_url": "https://amalraj020-a11y.github.io/2am-office-work/demos/",
     "dir": "docs/demos",
+    "source_base_url": "https://github.com/amalraj020-a11y/2am-office-work/tree/main/docs/demos",
     "max_new_prototypes_per_run": 3
   }
 }

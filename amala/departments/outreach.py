@@ -42,6 +42,28 @@ def open_store(env, rehearsal: bool) -> OutreachStore:
     return OutreachStore.open(spec)
 
 
+def shot_files(stored: str) -> list[tuple[str, str]]:
+    """[(attachment filename, path relative to the demo dir)] for the screenshots that belong to one prototype."""
+    token = stored.split("/")[0]
+    return [("desktop.png", f"{token}/desktop.png"), ("mobile.png", f"{token}/mobile.png")]
+
+
+def shot_urls(cfg: dict, proto: dict) -> list[str]:
+    """Public URLs of the screenshots. Same Pages folder as the demo, so they stay inside the allowed-link rule."""
+    if not proto or not proto.get("screenshot"):
+        return []
+    token = proto["screenshot"].split("/")[0]
+    return [f"{cfg['demo']['base_url']}{token}/{k}.png" for k in ("desktop", "mobile")]
+
+
+def source_url(cfg: dict, proto: dict) -> str | None:
+    """Link to the generated page's source in the public repository, when a base is configured."""
+    base = cfg["demo"].get("source_base_url")
+    if not base or not proto or not proto.get("url"):
+        return None
+    return base.rstrip("/") + "/" + proto["url"].rstrip("/").rsplit("/", 1)[-1] + "/"
+
+
 EVIDENCE_MAX_AGE_DAYS = 30
 
 
@@ -166,8 +188,11 @@ class Department(BaseDepartment):
     def outgoing_from_row(self, m, p, cfg, env, sender_email, demo_dir: Path | None):
         attachments = []
         t = p.get("_proto")
-        if t and t.get("screenshot") and demo_dir and (demo_dir / cfg["demo"]["dir"] / t["screenshot"]).exists():
-            attachments.append(("preview.png", "image/png", (demo_dir / cfg["demo"]["dir"] / t["screenshot"]).read_bytes()))
+        if t and t.get("screenshot") and demo_dir:
+            for name, rel in shot_files(t["screenshot"]):
+                f = demo_dir / cfg["demo"]["dir"] / rel
+                if f.exists():
+                    attachments.append((name, "image/png", f.read_bytes()))
         reply = env.get("OUTREACH_REPLY_TO") or sender_email
         return mailer.Outgoing(to=p["email"], subject=m["subject"], text=m["body_text"], html=m["body_html"], message_id=m["message_id_header"], sender_email=sender_email,
                                sender_name=f"{cfg['sender']['name']} ({cfg['sender']['company']})", reply_to=reply, in_reply_to=m["in_reply_to"], references=m["in_reply_to"],
@@ -228,7 +253,7 @@ class Department(BaseDepartment):
                 continue
             store.mark_prototype_live(t["id"], now)
             ops = json.loads(p["analysis"] or "{}").get("opportunities", [])
-            em = compose.initial_email(p, ops, t["url"], cfg, ctx.chain)
+            em = compose.initial_email(p, ops, t["url"], cfg, ctx.chain, source_url=source_url(cfg, t), shots=shot_urls(cfg, t))
             sender = mailer.sender_from_env(os.environ) or "amala@invalid.example"
             msgid = mailer.new_message_id(sender)
             if store.queue_message(p["id"], "initial", 0, em["subject"], em["text"], em["html"], msgid, None, em["generation"], now):
@@ -297,10 +322,12 @@ class Department(BaseDepartment):
                 continue
             shot = None
             if not ctx.dry_run:
-                png = screenshot.capture(out_root / demo["token"] / "index.html", out_root / demo["token"] / "preview.png")
-                shot = f"{demo['token']}/preview.png" if png else None
-                if png:
-                    commits_paths.append(f"{cfg['demo']['dir']}/{demo['token']}/preview.png")
+                got = screenshot.capture_pair(out_root / demo["token"] / "index.html", out_root / demo["token"])
+                if got.get("desktop"):
+                    shot = f"{demo['token']}/desktop.png"
+                for kind in ("desktop", "mobile"):
+                    if got.get(kind):
+                        commits_paths.append(f"{cfg['demo']['dir']}/{demo['token']}/{kind}.png")
             store.add_prototype(p["id"], demo["url"], demo["path"], demo["tests"], shot, now)
             store.set_status(p["id"], "PROTOTYPED", "email once demo URL is live", None, now)
             commits_paths.append(demo["path"])

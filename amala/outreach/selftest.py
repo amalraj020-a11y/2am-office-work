@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import re
 import tempfile
 import time
@@ -95,12 +96,18 @@ def run_selftest(cfg: dict, env, dept_id: str, chain=None, provider=None, imap_f
     if not ok:
         return r
     page = (out_root / demo["token"] / "index.html")
-    shot = screenshot.capture(page, out_root / demo["token"] / "preview.png")
+    got = screenshot.capture_pair(page, out_root / demo["token"])
     attachments = [("demo-preview.html", "text/html", page.read_bytes())]
-    if shot:
-        attachments.append(("preview.png", "image/png", shot.read_bytes()))
+    for kind_name in ("desktop", "mobile"):
+        if got.get(kind_name):
+            attachments.append((f"{kind_name}.png", "image/png", got[kind_name].read_bytes()))
+    r.add("desktop and mobile screenshots captured", len(got) == 2 if os.environ.get("AMALA_SCREENSHOTS") == "1" else "skip",
+          f"{sorted(got)}" if got else "set variable AMALA_SCREENSHOTS=1 to attach screenshots")
+    shot_urls = [f"{cfg['demo']['base_url']}{demo['token']}/{k}.png" for k in ("desktop", "mobile") if got.get(k)]
+    src_base = cfg["demo"].get("source_base_url")
+    src_url = (src_base.rstrip("/") + "/" + demo["token"] + "/") if src_base else None
     # compose ------------------------------------------------------------------------------------------------------------------------------------------------
-    em = compose.initial_email(p, ops, demo["url"], cfg, chain)
+    em = compose.initial_email(p, ops, demo["url"], cfg, chain, source_url=src_url, shots=shot_urls)
     subject = TEST_BANNER + em["subject"]
     msgid = mailer.new_message_id(sender_email)
     mid = store.queue_message(p["id"], "initial", 0, subject, em["text"], em["html"], msgid, None, em["generation"], now)
@@ -119,8 +126,10 @@ def run_selftest(cfg: dict, env, dept_id: str, chain=None, provider=None, imap_f
     body = em["html"]
     r.add("HTML has doctype-free safe structure (no scripts, no remote images)", "<script" not in body.lower() and "<img" not in body.lower().replace('src="cid:', ""))
     r.add("signature and postal address and opt-out line in text", all(x in em["text"] for x in ("MultiMax", cfg["sender"]["postal_address"][:12])) and "unsubscribe" in em["text"].lower())
+    r.add("email states it is an unsolicited concept, not official", "unsolicited concept" in em["text"] and "not your official website" in em["text"])
+    r.add("email offers to stop on request", "won't follow up" in em["text"])
     links = HREF.findall(body)
-    allowed = ("mailto:", demo["url"], cfg["sender"]["website"])
+    allowed = tuple(x for x in ("mailto:", demo["url"], cfg["sender"]["website"], src_url) if x)
     r.add("every link is the demo, mailto or MultiMax website", all(l.startswith(allowed) for l in links), f"{len(links)} links")
     # real send ----------------------------------------------------------------------------------------------------------------------------------------------
     res = deliver(store, guard, mid, out, now, cfg["rules"]["followup_days"])

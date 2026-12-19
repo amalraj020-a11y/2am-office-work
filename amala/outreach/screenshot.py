@@ -19,17 +19,41 @@ def ensure_playwright() -> bool:
     return r.returncode == 0
 
 
+VIEWPORTS = {"desktop": {"width": 1280, "height": 800}, "mobile": {"width": 390, "height": 844}}
+
+
 def capture(html_path: Path, out_png: Path) -> Path | None:
+    """Single desktop screenshot (kept for callers that want one image)."""
+    got = capture_pair(html_path, out_png.parent, names={"desktop": out_png.name})
+    return got.get("desktop")
+
+
+def capture_pair(html_path: Path, out_dir: Path, names: dict | None = None) -> dict:
+    """Desktop + mobile screenshots of the same page. Returns {kind: Path} for the ones that succeeded; never raises."""
+    names = names or {"desktop": "desktop.png", "mobile": "mobile.png"}
+    out: dict = {}
     try:
         if not ensure_playwright():
-            return None
+            return out
         from playwright.sync_api import sync_playwright
+        out_dir.mkdir(parents=True, exist_ok=True)
         with sync_playwright() as pw:
             b = pw.chromium.launch()
-            pg = b.new_page(viewport={"width": 1100, "height": 720})
-            pg.goto(html_path.resolve().as_uri())
-            pg.screenshot(path=str(out_png), full_page=False)
-            b.close()
-        return out_png if out_png.exists() and out_png.stat().st_size < 600_000 else None
+            try:
+                for kind, vp in VIEWPORTS.items():
+                    if kind not in names:
+                        continue
+                    png = out_dir / names[kind]
+                    pg = b.new_page(viewport=vp, device_scale_factor=1)
+                    try:
+                        pg.goto(html_path.resolve().as_uri())
+                        pg.screenshot(path=str(png), full_page=False)
+                    finally:
+                        pg.close()
+                    if png.exists() and png.stat().st_size < 900_000:
+                        out[kind] = png
+            finally:
+                b.close()
     except Exception:  # noqa: BLE001
-        return None
+        return out
+    return out
