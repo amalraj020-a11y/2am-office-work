@@ -1,9 +1,14 @@
 {
  "last_inspected": {
   "day": {
+   "Raj-max-pixal/Cleanweather": "2026-12-19T06:45:06.468772+00:00",
+   "Raj-max-pixal/Cybersecurity-Fundamentals": "2026-12-19T06:45:06.468772+00:00",
    "Raj-max-pixal/Grayveyard": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/Lumi": "2026-12-19T06:45:06.468772+00:00",
+   "Raj-max-pixal/MultiStore": "2026-12-19T06:45:06.468772+00:00",
    "Raj-max-pixal/Nanjil": "2026-12-17T20:41:05.754259+00:00",
    "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/firewatch-ai-nasa": "2026-12-19T06:45:06.468772+00:00",
    "Raj-max-pixal/multimax-ai-hub": "2026-12-17T20:41:05.754259+00:00",
    "Raj-max-pixal/night-shift-burndown-crew": "2026-12-17T20:41:05.754259+00:00"
   },
@@ -258,6 +263,14 @@
    "shift": "night",
    "title": "(withheld)"
   },
+  "f45bb30c2fe": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "repo": "Raj-max-pixal/firewatch-ai-nasa",
+   "severity": "high",
+   "shift": "day",
+   "title": "Recent critical advisory/KEV GHSA-p4f5-76q4-ffq7 affects vite"
+  },
   "f492e678ea5": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -425,6 +438,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f8856dc17f8": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "repo": "Raj-max-pixal/firewatch-ai-nasa",
+   "severity": "low",
+   "shift": "day",
+   "title": "Weak hash sha1"
   },
   "f8ed0908e17": {
    "first_seen": "2026-12-19",
