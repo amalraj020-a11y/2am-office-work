@@ -351,3 +351,9 @@
 {"ts": "2026-12-19T18:32:51+00:00", "job": "7011b290c9a2", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/multimax", "data": null}
 {"ts": "2026-12-19T18:32:51+00:00", "job": "7011b290c9a2", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 18H/18M/7L findings (43 new, 0 resolved)", "data": null}
 {"ts": "2026-12-19T18:32:51+00:00", "job": null, "level": "INFO", "msg": "session report web_dev:2026-12-19: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-19T18:33:23+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-20T00:03:23.298127+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-19, localweb_pm:2026-12-19, web_dev:2026-12-19, cyber_night:2026-12-20", "data": null}
+{"ts": "2026-12-19T18:33:23+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T18:33:23+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T18:33:23+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T18:33:23+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-20: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T18:33:23+00:00", "job": null, "level": "INFO", "msg": "session report web_dev:2026-12-19: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
