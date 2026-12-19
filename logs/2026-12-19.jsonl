@@ -339,3 +339,15 @@
 {"ts": "2026-12-19T18:15:05+00:00", "job": "7e572869000a", "level": "INFO", "msg": "START web_dev slot=2026-12-19T23:00:00+05:30 attempt=2 account=amalraj020-a11y", "data": null}
 {"ts": "2026-12-19T18:15:06+00:00", "job": "7e572869000a", "level": "INFO", "msg": "END web_dev status=FAILED provider=None :: Generated site failed checks (no_email_addresses); nothing committed.", "data": null}
 {"ts": "2026-12-19T18:15:06+00:00", "job": null, "level": "INFO", "msg": "session report localweb_pm:2026-12-19: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-19T18:32:31+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-20T00:02:31.926703+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-19, localweb_pm:2026-12-19, web_dev:2026-12-19, cyber_night:2026-12-20", "data": null}
+{"ts": "2026-12-19T18:32:31+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T18:32:31+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T18:32:31+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T18:32:31+00:00", "job": "7011b290c9a2", "level": "INFO", "msg": "START cyber_night slot=2026-12-20T00:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-19T18:32:32+00:00", "job": "7011b290c9a2", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Rebound", "data": null}
+{"ts": "2026-12-19T18:32:37+00:00", "job": "7011b290c9a2", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Maxie", "data": null}
+{"ts": "2026-12-19T18:32:49+00:00", "job": "7011b290c9a2", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/CyberTrace-AI", "data": null}
+{"ts": "2026-12-19T18:32:50+00:00", "job": "7011b290c9a2", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Drainage-PPT", "data": null}
+{"ts": "2026-12-19T18:32:51+00:00", "job": "7011b290c9a2", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/multimax", "data": null}
+{"ts": "2026-12-19T18:32:51+00:00", "job": "7011b290c9a2", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 18H/18M/7L findings (43 new, 0 resolved)", "data": null}
+{"ts": "2026-12-19T18:32:51+00:00", "job": null, "level": "INFO", "msg": "session report web_dev:2026-12-19: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
