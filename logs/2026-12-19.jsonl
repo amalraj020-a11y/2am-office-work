@@ -58,3 +58,9 @@
 {"ts": "2026-12-19T04:27:33+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-19T09:57:33.075578+05:30 IST: 1 due slot(s): bizdev_am:2026-12-19", "data": null}
 {"ts": "2026-12-19T04:27:33+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-19: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-19T04:27:33+00:00", "job": null, "level": "INFO", "msg": "session report bizdev_am:2026-12-19: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-19T04:44:40+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-19T10:14:40.862078+05:30 IST: 2 due slot(s): bizdev_am:2026-12-19, localweb_am:2026-12-19", "data": null}
+{"ts": "2026-12-19T04:44:40+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-19: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-19T04:44:40+00:00", "job": "0c850d4b2096", "level": "INFO", "msg": "START localweb_am slot=2026-12-19T10:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-19T04:46:53+00:00", "job": "0c850d4b2096", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=40", "data": null}
+{"ts": "2026-12-19T04:48:53+00:00", "job": "0c850d4b2096", "level": "INFO", "msg": "END localweb_am status=PARTIALLY_COMPLETED provider=groq :: Draft-only (AMALA_OUTREACH_MODE is not 'live'): 12 discovered, 3 verified, 3 demos built, 0 emails attempted, 0 accepted by provider, 1 drafts queued.", "data": null}
+{"ts": "2026-12-19T04:48:53+00:00", "job": null, "level": "INFO", "msg": "session report bizdev_am:2026-12-19: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
