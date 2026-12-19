@@ -14,17 +14,22 @@
   },
   "night": {
    "Raj-max-pixal/Cleanweather": "2026-12-18T18:41:47.509150+00:00",
+   "Raj-max-pixal/CyberTrace-AI": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/Cybersecurity-Fundamentals": "2026-12-18T18:41:47.509150+00:00",
+   "Raj-max-pixal/Drainage-PPT": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/Grayveyard": "2026-12-17T20:40:04.493812+00:00",
    "Raj-max-pixal/Lumi": "2026-12-18T18:41:47.509150+00:00",
+   "Raj-max-pixal/Maxie": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/MultiStore": "2026-12-18T18:41:47.509150+00:00",
    "Raj-max-pixal/Nanjil": "2026-12-17T20:40:04.493812+00:00",
    "Raj-max-pixal/PromiseOs": "2026-12-18T20:07:46.438954+00:00",
    "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-17T20:40:04.493812+00:00",
    "Raj-max-pixal/Rajasaranya-3d-portfolio": "2026-12-18T20:07:46.438954+00:00",
+   "Raj-max-pixal/Rebound": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/Saarthi-Voice": "2026-12-18T20:07:46.438954+00:00",
    "Raj-max-pixal/daily-leetcode": "2026-12-18T20:07:46.438954+00:00",
    "Raj-max-pixal/firewatch-ai-nasa": "2026-12-18T18:41:47.509150+00:00",
+   "Raj-max-pixal/multimax": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/multimax-ai-hub": "2026-12-17T20:40:04.493812+00:00",
    "Raj-max-pixal/night-shift-burndown-crew": "2026-12-17T20:40:04.493812+00:00",
    "Raj-max-pixal/virtual-retail-database-design": "2026-12-18T20:07:46.438954+00:00"
@@ -47,6 +52,22 @@
    "shift": "night",
    "title": "Vulnerable dependency sharp==0.34.5 (npm): GHSA-f88m-g3jw-g9cj, GHSA-rgj7-g3m4-5g8c, GHSA-wq5f-xc86-pv6w"
   },
+  "f077ad5309f": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency fast-uri==3.1.8 (npm): GHSA-333x-w4r6-6crp, GHSA-w74x-v6f9-j3xg, GHSA-wjr9-j795-jxcr, GHSA-xhq7-xmqj-769h"
+  },
+  "f0966032595": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency esbuild==0.18.20 (npm): GHSA-67mh-4wv8-2f99"
+  },
   "f0970ed1519": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -54,6 +75,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency brace-expansion==1.1.18 (npm): GHSA-6j4f-fj2g-mc7p, GHSA-q2hr-2g5m-vwhr, GHSA-qhr7-859c-m2p7"
+  },
+  "f099bf0a6d8": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency semver==5.7.2 (npm): GHSA-rfgr-cjwv-66j6"
   },
   "f09bdb7d764": {
    "first_seen": "2026-12-19",
@@ -95,6 +124,22 @@
    "shift": "night",
    "title": "(withheld)"
   },
+  "f0eca7c6f57": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency minimatch==9.0.9 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
+  },
+  "f10cbc49a3b": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
   "f11247ef900": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -126,6 +171,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency body-parser==2.3.0 (npm): GHSA-27r3-jxmh-p828"
+  },
+  "f17fc4f053e": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency semver==7.7.4 (npm): GHSA-rfgr-cjwv-66j6"
   },
   "f189eb24b30": {
    "first_seen": "2026-12-19",
@@ -159,6 +212,22 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f25075eac11": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency tar==7.5.20 (npm): GHSA-343g-5v7x-x325, GHSA-3wwj-8j6r-q339, GHSA-4pf9-5fpx-xmr6, GHSA-5qxq-cgm8-6j7r ..."
+  },
+  "f262483fd90": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency js-yaml==4.3.0 (npm): GHSA-2883-xcg3-v3hh, GHSA-5p4m-2wfm-xmqj"
+  },
   "f2834c5a265": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -175,6 +244,14 @@
    "shift": "night",
    "title": "Workflow does not declare permissions"
   },
+  "f3173f9b7b0": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency brace-expansion==2.1.2 (npm): GHSA-6j4f-fj2g-mc7p, GHSA-mh99-v99m-4gvg, GHSA-q2hr-2g5m-vwhr, GHSA-qhr7-859c-m2p7 ..."
+  },
   "f329fae2ae9": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -190,6 +267,14 @@
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f35805b4324": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency semver==6.3.1 (npm): GHSA-rfgr-cjwv-66j6"
   },
   "f35bee37b08": {
    "first_seen": "2026-12-19",
@@ -287,6 +372,14 @@
    "shift": "night",
    "title": "Vulnerable dependency re2js==2.8.6 (npm): GHSA-gg6h-894w-4m9c"
   },
+  "f4f1e70e160": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency semver==7.8.5 (npm): GHSA-rfgr-cjwv-66j6"
+  },
   "f50636ca4b6": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -295,6 +388,22 @@
    "shift": "night",
    "title": "Vulnerable dependency hono==4.13.13 (npm): GHSA-3gg2-335m-rxc6, GHSA-46wx-v44x-9hh2, GHSA-4h7h-rv7c-7m2v, GHSA-4m76-xfj5-7975 ..."
   },
+  "f5147ac884f": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency brace-expansion==1.1.16 (npm): GHSA-6j4f-fj2g-mc7p, GHSA-mh99-v99m-4gvg, GHSA-q2hr-2g5m-vwhr, GHSA-qhr7-859c-m2p7 ..."
+  },
+  "f51e30f5cad": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
+  },
   "f52d9728e9d": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -302,6 +411,46 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency minimatch==10.2.6 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
+  },
+  "f562752b1e1": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/CyberTrace-AI",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency Flask==3.1.0 (PyPI): GHSA-4grg-w6v8-c28g, GHSA-68rp-wp8r-4726, PYSEC-2026-1377, PYSEC-2026-2151"
+  },
+  "f5774e3490d": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency minimatch==10.2.5 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
+  },
+  "f5a5461b6f6": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/CyberTrace-AI",
+   "severity": "low",
+   "shift": "night",
+   "title": "Dependabot (automatic dependency updates) is not configured"
+  },
+  "f5d4250ad5c": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency app-builder-lib==24.13.3 (npm): GHSA-7g7r-gx96-252g"
+  },
+  "f5d93f3f199": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency minimatch==9.0.9 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
   },
   "f6332317a7b": {
    "first_seen": "2026-12-18",
@@ -335,6 +484,14 @@
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
   },
+  "f687b7cad75": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/multimax",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
   "f6b97c536c2": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -342,6 +499,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency @opentelemetry/core==1.30.1 (npm): GHSA-8988-4f7v-96qf"
+  },
+  "f6dd16f022f": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Drainage-PPT",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
   },
   "f6f6a055824": {
    "first_seen": "2026-12-19",
@@ -358,6 +523,14 @@
    "severity": "low",
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
+  },
+  "f6fe9f45dec": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==13.0.6 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g, GHSA-qxr8-q827-836c"
   },
   "f7050dc0225": {
    "first_seen": "2026-12-18",
@@ -382,6 +555,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency @hono/node-server==2.1.5 (npm): GHSA-jpvv-r467-5p4w, GHSA-qv5m-9pm6-hqp3"
+  },
+  "f77946cc0ee": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
   },
   "f794aa3cc7c": {
    "first_seen": "2026-12-19",
@@ -463,6 +644,22 @@
    "shift": "night",
    "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
   },
+  "f9541c39e51": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==7.2.3 (npm): GHSA-c6wh-w8c3-cv3g"
+  },
+  "f961908e35c": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency @capacitor/android==8.4.2 (npm): GHSA-rvm3-566m-v7fv"
+  },
   "f969fdab8cf": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -487,6 +684,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f9941c4e371": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency electron==44.5.1 (npm): GHSA-jr5w-w6x2-84p9"
+  },
   "f99b83f2f44": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -494,6 +699,38 @@
    "severity": "low",
    "shift": "day",
    "title": "Missing Referrer-Policy"
+  },
+  "f99da58d6d9": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency minimatch==10.2.6 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
+  },
+  "f9a05396d9b": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "low",
+   "shift": "night",
+   "title": "Dependabot (automatic dependency updates) is not configured"
+  },
+  "f9adb1e9b2b": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "low",
+   "shift": "night",
+   "title": "Dependabot (automatic dependency updates) is not configured"
+  },
+  "f9b56f92dfc": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency tar==7.5.22 (npm): GHSA-25mm-r35j-6hgm, GHSA-343g-5v7x-x325, GHSA-3wwj-8j6r-q339, GHSA-4pf9-5fpx-xmr6 ..."
   },
   "f9e596fa1fa": {
    "first_seen": "2026-12-18",
@@ -511,6 +748,14 @@
    "shift": "night",
    "title": "Vulnerable dependency minimatch==9.0.9 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
   },
+  "fa3a5b0c516": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==7.2.3 (npm): GHSA-c6wh-w8c3-cv3g"
+  },
   "faaf7d4d2f8": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -526,6 +771,14 @@
    "severity": "high",
    "shift": "day",
    "title": "Recent critical advisory/KEV GHSA-p4f5-76q4-ffq7 affects vite"
+  },
+  "fac1777fd0b": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "high",
+   "shift": "night",
+   "title": "(withheld)"
   },
   "fadbb63eea5": {
    "first_seen": "2026-12-18",
@@ -559,6 +812,22 @@
    "shift": "night",
    "title": "Vulnerable dependency body-parser==1.20.8 (npm): GHSA-27r3-jxmh-p828"
   },
+  "fb7088b8ca9": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Rebound",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency semver==6.3.1 (npm): GHSA-rfgr-cjwv-66j6"
+  },
+  "fbaafa4f76d": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency brace-expansion==5.0.7 (npm): GHSA-6j4f-fj2g-mc7p, GHSA-mh99-v99m-4gvg, GHSA-q2hr-2g5m-vwhr, GHSA-qhr7-859c-m2p7 ..."
+  },
   "fbb74f123a6": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -567,6 +836,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "fbc601696c6": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
+  },
   "fbcb238b90a": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -574,6 +851,30 @@
    "severity": "low",
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
+  },
+  "fbe017ff240": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency tar==6.2.1 (npm): GHSA-23hp-3jrh-7fpw, GHSA-343g-5v7x-x325, GHSA-34x7-hfp2-rc4v, GHSA-5qxq-cgm8-6j7r ..."
+  },
+  "fbe6dcda173": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "(withheld)"
+  },
+  "fbeb4ecd340": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency electron==31.7.7 (npm): GHSA-2p8c-gr87-2676, GHSA-3c8v-cfp5-9885, GHSA-3qxv-5xgr-q7w9, GHSA-4f78-qhmw-8j8m ..."
   },
   "fbfff855aca": {
    "first_seen": "2026-12-19",
@@ -590,6 +891,22 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "fc2ce5e7a65": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/CyberTrace-AI",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "fc7daf0ebdf": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==13.0.6 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g, GHSA-qxr8-q827-836c"
   },
   "fca4515669c": {
    "first_seen": "2026-12-19",
@@ -623,6 +940,14 @@
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
   },
+  "fd2b2066f31": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency @xmldom/xmldom==0.9.10 (npm): GHSA-27p8-2357-5qqv, GHSA-3px3-54cx-rmw9, GHSA-4w3w-2rp5-g8jm, GHSA-6gmq-8vp8-gcm6 ..."
+  },
   "fd7bc2e85c5": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -639,6 +964,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "fdacad3faea": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency builder-util-runtime==9.2.4 (npm): GHSA-p2f4-r6v6-j797"
+  },
   "fdc7e298a19": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -654,6 +987,14 @@
    "severity": "low",
    "shift": "night",
    "title": "Workflow does not declare permissions"
+  },
+  "fe6d8fe33d1": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency semver==7.8.5 (npm): GHSA-rfgr-cjwv-66j6"
   },
   "fe741432bcf": {
    "first_seen": "2026-12-19",
@@ -702,6 +1043,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency semver==6.3.1 (npm): GHSA-rfgr-cjwv-66j6"
+  },
+  "ffd7ffc4e06": {
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency extract-zip==2.0.1 (npm): GHSA-7pqw-9j4j-h8q3, GHSA-jmr9-qjv8-65gv"
   }
  },
  "resolved": []
