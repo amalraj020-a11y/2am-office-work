@@ -67,8 +67,11 @@ class OutreachDeptTests(unittest.TestCase):
         self.world = World(); self.dbfile = self.tmp / "private.db"
         self.srv = FakeSmtpServer(); self.addCleanup(self.srv.close)
         self.env = {"AMALA_PRIVATE_STORE": f"sqlite:{self.dbfile}"}
+        # Unit tests never drive a real browser: AMALA_SCREENSHOTS is a repository variable in CI, and with it set
+        # ensure_playwright() would download chromium and capture real PNGs, making these tests slow and environment-dependent.
         for p in (mock.patch.object(outreach, "HTTP_GET", self.world.get), mock.patch.object(outreach, "POST_OVERPASS", lambda q: elements()),
-                  mock.patch.object(discovery, "http_get", self.world.get)):
+                  mock.patch.object(discovery, "http_get", self.world.get),
+                  mock.patch.dict(os.environ, {"AMALA_SCREENSHOTS": "0"})):
             p.start(); self.addCleanup(p.stop)
         self.provider = None
 
@@ -132,7 +135,9 @@ class OutreachDeptTests(unittest.TestCase):
             self.assertIn("noindex", page); self.assertNotIn("@", page.replace("@media", "")); self.assertNotIn("owner@", page)
         self.assertEqual(job["commit_url"], None)   # commits are queued for the commit step
         queued = json.loads((self.repo / ".amala-run/commits.json").read_text())[0]
-        self.assertEqual(queued["account"], "amala"); self.assertEqual(len(queued["paths"]), 3)
+        self.assertEqual(queued["account"], "amala")
+        self.assertEqual([p for p in queued["paths"] if p.endswith("/index.html")], queued["paths"])   # one demo page each, no screenshots in tests
+        self.assertEqual(len(queued["paths"]), 3)
 
     def test_public_outputs_contain_no_private_data(self):
         job = self.go(18)
