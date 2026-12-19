@@ -15,13 +15,19 @@ CLAIMS = re.compile(r"(?i)\b(guarantee[sd]?|free of charge|100%|risk[- ]free|act
 SYSTEM = ("You write one short, honest, personalised business outreach note on behalf of MultiMax (a small software, AI and website development team). "
           "Use ONLY the supplied observations; do not add facts, numbers, results, clients, partnerships, deadlines, prices or flattery. Return exactly one JSON object: "
           "{\"subject\": str (max 60 chars, plain, no exclamation marks, no 'Re:'), \"observation\": str (max 220 chars: what we noticed, referencing the observations), "
-          "\"offer\": str (max 200 chars: what the attached concept demonstrates)}. No markdown fences.")
+          "\"offer\": str (max 200 chars: a lowercase noun phrase naming what the concept shows, e.g. \"your menu, opening hours and contact details\" - NOT a sentence, no leading capital, no full stop)}. No markdown fences.")
 
 SOCIAL = ("facebook.", "instagram.", "twitter.", "x.com", "linkedin.", "tiktok.", "youtube.", "wa.me", "whatsapp.", "justdial.", "yelp.", "tripadvisor.", "zomato.", "swiggy.")
 
 
 def _ok(s, limit) -> bool:
     return isinstance(s, str) and 8 <= len(s) <= limit and not CLAIMS.search(s) and not re.search(r"https?://|www\.|@|\d", s) and s.strip() == s
+
+
+def _phrase(s) -> bool:
+    """The offer is inlined after 'presenting', so it must read as a noun phrase: no trailing stop, no sentence capital."""
+    return isinstance(s, str) and not s.rstrip().endswith(".") and not (s[:1].isupper() and s.split(" ")[0].lower() in
+                                                                       {"our", "the", "this", "we", "a", "an", "it", "these", "attached"})
 
 
 def _host(url: str) -> str:
@@ -107,7 +113,7 @@ def initial_email(p: dict, ops: list[dict], demo_url: str, cfg: dict, chain=None
             data = parse_json_object(chain.complete([{"role": "system", "content": SYSTEM}, {"role": "user", "content": json_dump({
                 "business": p["name"], "type": p["category"].split("=")[-1].replace("_", " "), "observations": [o["text"] for o in ops[:3]], "demo_kind":
                 "a one-page website concept" if p["kind"] == "local" else "an interactive improvement concept"})}]))
-            if _ok(data.get("subject"), 60) and _ok(data.get("offer"), 200):
+            if _ok(data.get("subject"), 60) and _ok(data.get("offer"), 200) and _phrase(data.get("offer")):
                 ai = data
         except Exception:  # noqa: BLE001
             ai = None
@@ -116,7 +122,7 @@ def initial_email(p: dict, ops: list[dict], demo_url: str, cfg: dict, chain=None
     kind_word = "an independent website concept" if p["kind"] == "local" else "an independent improvement concept"
     presents = ai["offer"] if ai else ("your services and contact details" if p["kind"] == "local" else "a clearer, faster version of your current page")
     intro = (f"I'm {sender['name']} from {sender['company']}. We build affordable websites for local businesses."
-             if p["kind"] == "local" else f"I'm {sender['name']} from {sender['company']}. {sender['signature_role']}.")
+             if p["kind"] == "local" else f"I'm {sender['name']} from {sender['company']}, where we do {sender['signature_role'][0].lower() + sender['signature_role'][1:]}.")
     found = f"I came across {p['name']}{_where(p)} and prepared {kind_word} presenting {presents}."
     trans = _transparency(p, ops)
     lt, lh = _links_block(demo_url, source_url, shots)
