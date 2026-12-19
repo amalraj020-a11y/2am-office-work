@@ -19,6 +19,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "cpanel-backup-authorization-auditor-f77929",
+   "name": "Backup Auth Auditor",
+   "tagline": "Quickly scan cPanel/WHM configs for backup authorization misconfigurations.",
+   "idea_key": "cPanel Backup Authorization Auditor|Web hosting administrators using cPanel risk exposing backups due to improper au",
+   "idea_title": "cPanel Backup Authorization Auditor",
+   "built_on": "2026-12-19",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
