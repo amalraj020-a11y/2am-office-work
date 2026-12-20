@@ -18,6 +18,24 @@
    "severity": "low",
    "title": "No automated tests found"
   },
+  "f053703e694": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "low",
+   "title": "No automated tests found"
+  },
+  "f07565d6c35": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:uuid",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency uuid==7.0.3 (npm): GHSA-w5hq-g745-h8pq"
+  },
   "f077ad5309f": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -180,6 +198,15 @@
    "severity": "high",
    "title": "Vulnerable dependency websocket-driver==0.7.5 (npm)"
   },
+  "f1f3dc6881c": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:source-map-js",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency source-map-js==1.2.1 (npm): GHSA-68fv-2mgg-jv7q"
+  },
   "f1f8bd2a15e": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -252,6 +279,15 @@
    "severity": "medium",
    "title": "Broken local reference: /src/main.tsx"
   },
+  "f29792d74f8": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:semver",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency semver==7.8.5 (npm): GHSA-rfgr-cjwv-66j6"
+  },
   "f2f29aeb758": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -279,6 +315,15 @@
    "severity": "medium",
    "title": "Invalid JSON file"
   },
+  "f35a7208882": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:minimatch",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency minimatch==10.2.6 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
+  },
   "f35bee37b08": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -287,6 +332,15 @@
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
    "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
+  },
+  "f36f45e710e": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:@grpc/grpc-js",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency @grpc/grpc-js==1.9.16 (npm): GHSA-f596-whhp-79r4, GHSA-m9gg-hp2v-232j"
   },
   "f39579cf06d": {
    "first_seen": "2026-12-18",
@@ -315,6 +369,24 @@
    "severity": "medium",
    "title": "Vulnerable dependency baseline-browser-mapping==2.10.17 (npm): GHSA-w5vr-8v7q-w6rv"
   },
+  "f3bedecfcde": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "",
+   "repo": "Raj-max-pixal/Instagram-phishing",
+   "severity": "low",
+   "title": "No LICENSE file"
+  },
+  "f3e3c081f76": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "PyPI:Flask",
+   "repo": "Raj-max-pixal/Instagram-phishing",
+   "severity": "medium",
+   "title": "Vulnerable dependency Flask==3.1.1 (PyPI): GHSA-68rp-wp8r-4726, PYSEC-2026-2151"
+  },
   "f3fbdc5f602": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -333,6 +405,15 @@
    "severity": "medium",
    "title": "Invalid JSON file"
   },
+  "f4bdcf78157": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "index.html",
+   "repo": "Raj-max-pixal/CyberTrace-AI",
+   "severity": "medium",
+   "title": "Broken local reference: styles.css"
+  },
   "f4f1e70e160": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -341,6 +422,15 @@
    "repo": "Raj-max-pixal/Rebound",
    "severity": "medium",
    "title": "Vulnerable dependency semver==7.8.5 (npm): GHSA-rfgr-cjwv-66j6"
+  },
+  "f501477ac14": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:tar",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency tar==7.5.22 (npm): GHSA-25mm-r35j-6hgm, GHSA-343g-5v7x-x325, GHSA-3wwj-8j6r-q339, GHSA-4pf9-5fpx-xmr6, GHSA-5qxq-cgm8-6j7r"
   },
   "f51e30f5cad": {
    "first_seen": "2026-12-19",
@@ -378,6 +468,24 @@
    "severity": "low",
    "title": "No LICENSE file"
   },
+  "f562752b1e1": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "PyPI:Flask",
+   "repo": "Raj-max-pixal/CyberTrace-AI",
+   "severity": "medium",
+   "title": "Vulnerable dependency Flask==3.1.0 (PyPI): GHSA-4grg-w6v8-c28g, GHSA-68rp-wp8r-4726, PYSEC-2026-1377, PYSEC-2026-2151"
+  },
+  "f57596fae37": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "",
+   "repo": "Raj-max-pixal/Instagram-phishing",
+   "severity": "low",
+   "title": "No automated tests found"
+  },
   "f5774e3490d": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -395,6 +503,15 @@
    "repo": "Raj-max-pixal/daily-leetcode",
    "severity": "low",
    "title": "No automated tests found"
+  },
+  "f5b9005a0d1": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:vite",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency vite==8.2.2 (npm): GHSA-587h-7wmj-h5pm, GHSA-698v-4r3x-3vcv, GHSA-9jrq-w75r-8gcw, GHSA-p4f5-76q4-ffq7, GHSA-r825-w8mm-5pxw"
   },
   "f5be1b8a272": {
    "first_seen": "2026-12-18",
@@ -522,6 +639,15 @@
    "severity": "medium",
    "title": "Vulnerable dependency brace-expansion==1.1.16 (npm): GHSA-6j4f-fj2g-mc7p, GHSA-mh99-v99m-4gvg, GHSA-q2hr-2g5m-vwhr, GHSA-qhr7-859c-m2p7, GHSA-rgw5-rvv9-x895"
   },
+  "f6b43f15071": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "",
+   "repo": "Raj-max-pixal/multimax",
+   "severity": "low",
+   "title": "No .gitignore"
+  },
   "f6b97c536c2": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -575,6 +701,15 @@
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "title": "Broken local reference: /_next/static/chunks/281-d9e75cad907674cf.js"
+  },
+  "f7194c1cece": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:cross-spawn",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
   },
   "f725631b143": {
    "first_seen": "2026-12-18",
@@ -693,6 +828,15 @@
    "severity": "low",
    "title": "No LICENSE file"
   },
+  "f86700a20d1": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "",
+   "repo": "Raj-max-pixal/Drainage-PPT",
+   "severity": "low",
+   "title": "No LICENSE file"
+  },
   "f881b2a58e7": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -710,6 +854,15 @@
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "title": "Broken local reference: /projects/ai-content-platform.png"
+  },
+  "f89d4e9af22": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "low",
+   "title": "No LICENSE file"
   },
   "f8d0ed44839": {
    "first_seen": "2026-12-19",
@@ -837,6 +990,15 @@
    "severity": "low",
    "title": "No LICENSE file"
   },
+  "f9eaec397c6": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "",
+   "repo": "Raj-max-pixal/CyberTrace-AI",
+   "severity": "low",
+   "title": "No LICENSE file"
+  },
   "f9f96770dec": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -936,6 +1098,15 @@
    "severity": "high",
    "title": "Python syntax error"
   },
+  "fb264489450": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:websocket-driver",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency websocket-driver==0.7.5 (npm): GHSA-7487-9gcw-9w8w, GHSA-9g4r-f5gq-qjrr, GHSA-c4gv-fww2-jp3r, GHSA-j7r2-xppq-m353, GHSA-mxfr-rg9v-vp3c"
+  },
   "fb6599377e8": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -981,6 +1152,15 @@
    "severity": "medium",
    "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
   },
+  "fbf782cd64b": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "",
+   "repo": "Raj-max-pixal/Drainage-PPT",
+   "severity": "low",
+   "title": "No .gitignore"
+  },
   "fbfff855aca": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -1007,6 +1187,15 @@
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "high",
    "title": "Vulnerable dependency brace-expansion==5.0.9 (npm)"
+  },
+  "fc31701a67f": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "index.html",
+   "repo": "Raj-max-pixal/CyberTrace-AI",
+   "severity": "medium",
+   "title": "Broken local reference: app.js"
   },
   "fc57b3cbe70": {
    "first_seen": "2026-12-18",
@@ -1143,6 +1332,24 @@
    "severity": "medium",
    "title": "Vulnerable dependency builder-util-runtime==9.2.4 (npm): GHSA-p2f4-r6v6-j797"
   },
+  "fde04782af2": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "",
+   "repo": "Raj-max-pixal/CyberTrace-AI",
+   "severity": "low",
+   "title": "No automated tests found"
+  },
+  "fde30df2d1c": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:glob",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency glob==13.0.6 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g, GHSA-qxr8-q827-836c"
+  },
   "fe64ba5ac64": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -1179,6 +1386,24 @@
    "severity": "medium",
    "title": "Broken local reference: /portrait.jpg"
   },
+  "fefb030e6e2": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:brace-expansion",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency brace-expansion==5.0.9 (npm): GHSA-6j4f-fj2g-mc7p, GHSA-q2hr-2g5m-vwhr, GHSA-qhr7-859c-m2p7"
+  },
+  "ff25fccb44d": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "",
+   "repo": "Raj-max-pixal/Instagram-phishing",
+   "severity": "low",
+   "title": "No .gitignore"
+  },
   "ff2ac7e00b7": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -1197,6 +1422,15 @@
    "severity": "low",
    "title": "No README"
   },
+  "ffb77a6c46a": {
+   "first_seen": "2026-12-20",
+   "issue": null,
+   "last_seen": "2026-12-20",
+   "path": "npm:re2js",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "title": "Vulnerable dependency re2js==2.8.6 (npm): GHSA-gg6h-894w-4m9c"
+  },
   "ffd7ffc4e06": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -1209,8 +1443,12 @@
  },
  "last_inspected": {
   "Raj-max-pixal/Cleanweather": "2026-12-18",
+  "Raj-max-pixal/CyberTrace-AI": "2026-12-20",
   "Raj-max-pixal/Cybersecurity-Fundamentals": "2026-12-18",
+  "Raj-max-pixal/Drainage-PPT": "2026-12-20",
+  "Raj-max-pixal/Farmer-App": "2026-12-20",
   "Raj-max-pixal/Grayveyard": "2026-12-18",
+  "Raj-max-pixal/Instagram-phishing": "2026-12-20",
   "Raj-max-pixal/Lumi": "2026-12-18",
   "Raj-max-pixal/Maxie": "2026-12-19",
   "Raj-max-pixal/MultiStore": "2026-12-18",
@@ -1222,8 +1460,10 @@
   "Raj-max-pixal/Saarthi-Voice": "2026-12-18",
   "Raj-max-pixal/daily-leetcode": "2026-12-19",
   "Raj-max-pixal/firewatch-ai-nasa": "2026-12-18",
+  "Raj-max-pixal/multimax": "2026-12-20",
   "Raj-max-pixal/multimax-ai-hub": "2026-12-18",
   "Raj-max-pixal/night-shift-burndown-crew": "2026-12-18",
+  "Raj-max-pixal/skills-introduction": "2026-12-20",
   "Raj-max-pixal/virtual-retail-database-design": "2026-12-19",
   "amalraj020-a11y/2am-office-work": "2026-12-18"
  }
