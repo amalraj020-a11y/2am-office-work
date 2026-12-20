@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-20T06:01:42+00:00",
-  "checked_at_ist": "2026-12-20T11:31:42.785941+05:30",
+  "checked_at": "2026-12-20T06:18:58+00:00",
+  "checked_at_ist": "2026-12-20T11:48:58.259770+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -22,7 +22,7 @@
       "type": "JOB_FAILED",
       "job": "app_dev:2026-12-20",
       "detail": null,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "severity": "warning",
