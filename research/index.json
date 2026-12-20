@@ -575,6 +575,150 @@
    "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
    "first_seen": "2026-12-20",
    "report": "2026-12-20"
+  },
+  "r4b60ae4dfc": {
+   "url": "https://github.com/Bndrwe/bob",
+   "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "ra71024fee4": {
+   "url": "https://github.com/corpdock-ai/corpdock",
+   "title": "corpdock-ai/corpdock: CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79%",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r1f48691a55": {
+   "url": "https://github.com/mroyyan/josjis",
+   "title": "mroyyan/josjis: Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident aud",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r6eaa0c3a9e": {
+   "url": "https://github.com/R3DRUN3/loop",
+   "title": "R3DRUN3/loop: Kubernetes-Native Agentic Offensive Framework",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r3e2fd41672": {
+   "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+   "title": "denoland/deno v2.9.9",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "rd28a5b66f5": {
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r07fc61cf5d": {
+   "url": "https://github.com/saadkamal/opensky",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "re1a8177904": {
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "title": "ACE-Music/ACE-Music-V1-Flash (model)",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "rd8bb5bc319": {
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r41fdc4fb65": {
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+   "title": "modelcontextprotocol/servers v2.9.0",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r73dd2a7b88": {
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "title": "Market beyond your means",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r4bad382dd3": {
+   "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+   "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "ra2c40dd824": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+   "title": "CVE-2026-146879: Mitel MiCollab - Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "rb5adaf0500": {
+   "url": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.0",
+   "title": "sveltejs/svelte svelte@5.63.0",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r8bb62a1bcd": {
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "title": "Ask HN: Future of AI?",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r53dcb33cbd": {
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "title": "meta-models/Muse-Glimmer-1.5-30B (model)",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r6bce76f242": {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r77ddc40c95": {
+   "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+   "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r4c63123774": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+   "title": "CVE-2026-146868: Mitel MiCollab and MiVoice - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "rafa12fe940": {
+   "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r3e8f8d3eac": {
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview (model)",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r224080d562": {
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "ra57d9106c2": {
+   "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+   "title": "Kubernetes v1.38: The Lotus of the Heart",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
+  },
+  "r4b399dbff8": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+   "title": "CVE-2026-146859: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability",
+   "first_seen": "2026-12-21",
+   "report": "2026-12-21"
   }
  },
  "reports": [
@@ -605,6 +749,13 @@
    "ideas": 6,
    "top_idea": "ProjectBlueprintGenerator",
    "complete": true
+  },
+  {
+   "date": "2026-12-21",
+   "items": 24,
+   "ideas": 0,
+   "top_idea": "",
+   "complete": false
   }
  ]
 }
