@@ -312,3 +312,7 @@
 {"ts": "2026-12-20T16:44:24+00:00", "job": "cc1789e8d28a", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=40", "data": null}
 {"ts": "2026-12-20T16:47:12+00:00", "job": "cc1789e8d28a", "level": "INFO", "msg": "END localweb_pm status=COMPLETED provider=gemini :: 21 discovered, 6 verified, 3 demos built, 3 emails attempted, 3 accepted by provider.", "data": null}
 {"ts": "2026-12-20T16:47:12+00:00", "job": null, "level": "INFO", "msg": "session report bizdev_pm:2026-12-20: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-20T16:57:58+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-20T22:27:58.462563+05:30 IST: 2 due slot(s): bizdev_pm:2026-12-20, localweb_pm:2026-12-20", "data": null}
+{"ts": "2026-12-20T16:57:58+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-20: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-20T16:57:58+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-20: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-20T16:57:58+00:00", "job": null, "level": "INFO", "msg": "session report bizdev_pm:2026-12-20: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
