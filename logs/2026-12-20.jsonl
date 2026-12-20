@@ -93,3 +93,7 @@
 {"ts": "2026-12-20T06:18:58+00:00", "job": "ffd2525731df", "level": "INFO", "msg": "START app_dev slot=2026-12-20T11:00:00+05:30 attempt=2 account=amalraj020-a11y", "data": null}
 {"ts": "2026-12-20T06:19:06+00:00", "job": "ffd2525731df", "level": "WARN", "msg": "app build failed checks: ['model: JSONDecodeError']", "data": null}
 {"ts": "2026-12-20T06:19:06+00:00", "job": "ffd2525731df", "level": "INFO", "msg": "END app_dev status=FAILED provider=gemini :: Prototype did not pass its checks (model: JSONDecodeError); nothing published.", "data": null}
+{"ts": "2026-12-20T06:24:43+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-20T11:54:43.798252+05:30 IST: 3 due slot(s): bizdev_am:2026-12-20, localweb_am:2026-12-20, app_dev:2026-12-20", "data": null}
+{"ts": "2026-12-20T06:24:43+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-20: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-20T06:24:43+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-20: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-20T06:24:43+00:00", "job": null, "level": "INFO", "msg": "skip app_dev:2026-12-20: already done, locked or retry not yet due", "data": null}
