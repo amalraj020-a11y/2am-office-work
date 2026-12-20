@@ -31,6 +31,22 @@
       "model": "openai/gpt-oss-20b",
       "solution_path": "solutions/python/leetcode-valid-parentheses.py",
       "job_key": "leetcode:2026-12-19"
+    },
+    {
+      "slug": "best-time-to-buy-and-sell-stock",
+      "title": "Best Time to Buy and Sell Stock",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+      "difficulty": "easy",
+      "date_ist": "2026-12-20",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 5,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "solution_path": "solutions/python/leetcode-best-time-to-buy-and-sell-stock.py",
+      "job_key": "leetcode:2026-12-20"
     }
   ]
 }
