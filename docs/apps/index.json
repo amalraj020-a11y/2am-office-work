@@ -39,6 +39,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "projectblueprintgenerator-1e5da2",
+   "name": "ProjectBlueprintGenerator",
+   "tagline": "Instant portable agent skills, docs, vibe coding packs, and security gates for new repos.",
+   "idea_key": "ProjectBlueprintGenerator|Setting up new software projects with proper documentation, agent rules, and sec",
+   "idea_title": "ProjectBlueprintGenerator",
+   "built_on": "2026-12-20",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
