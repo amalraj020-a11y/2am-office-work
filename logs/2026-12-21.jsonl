@@ -80,3 +80,7 @@
 {"ts": "2026-12-21T06:04:24+00:00", "job": "e089d1a39a4d", "level": "INFO", "msg": "START app_dev slot=2026-12-21T11:00:00+05:30 attempt=2 account=amalraj020-a11y", "data": null}
 {"ts": "2026-12-21T06:04:33+00:00", "job": "e089d1a39a4d", "level": "INFO", "msg": "END app_dev status=COMPLETED provider=gemini :: Built and tested app 'PrivacyBroker Agent Prototype' from a verified research idea; published to docs/apps/privacybroker-agent-10ff1c/ after commit.", "data": null}
 {"ts": "2026-12-21T06:04:33+00:00", "job": null, "level": "INFO", "msg": "session report localweb_am:2026-12-21: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-21T06:21:41+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-21T11:51:41.689284+05:30 IST: 3 due slot(s): bizdev_am:2026-12-21, localweb_am:2026-12-21, app_dev:2026-12-21", "data": null}
+{"ts": "2026-12-21T06:21:41+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T06:21:41+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T06:21:41+00:00", "job": null, "level": "INFO", "msg": "skip app_dev:2026-12-21: already done, locked or retry not yet due", "data": null}
