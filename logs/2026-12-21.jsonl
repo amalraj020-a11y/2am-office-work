@@ -301,3 +301,7 @@
 {"ts": "2026-12-21T16:46:19+00:00", "job": "98955aa47d11", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=40", "data": null}
 {"ts": "2026-12-21T16:47:30+00:00", "job": "98955aa47d11", "level": "INFO", "msg": "END localweb_pm status=COMPLETED provider=groq :: 19 discovered, 4 verified, 3 demos built, 3 emails attempted, 3 accepted by provider.", "data": null}
 {"ts": "2026-12-21T16:47:30+00:00", "job": null, "level": "INFO", "msg": "session report bizdev_pm:2026-12-21: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-21T17:01:56+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-21T22:31:56.571516+05:30 IST: 2 due slot(s): bizdev_pm:2026-12-21, localweb_pm:2026-12-21", "data": null}
+{"ts": "2026-12-21T17:01:56+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T17:01:56+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T17:01:56+00:00", "job": null, "level": "INFO", "msg": "session report bizdev_pm:2026-12-21: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
