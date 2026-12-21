@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-21T05:12:48+00:00",
-  "checked_at_ist": "2026-12-21T10:42:48.944799+05:30",
+  "checked_at": "2026-12-21T05:30:01+00:00",
+  "checked_at_ist": "2026-12-21T11:00:01.303112+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -9,13 +9,26 @@
       "job": "hackerrank:2026-12-21",
       "detail": null,
       "attempts": 3
+    },
+    {
+      "severity": "critical",
+      "type": "JOB_FAILED",
+      "job": "app_dev:2026-12-21",
+      "detail": null,
+      "attempts": 1
+    },
+    {
+      "severity": "warning",
+      "type": "AI_PROVIDER_TIMEOUT",
+      "job": null,
+      "detail": "gemini:gemini-3.8-flash blocked until 2026-12-21T06:31:38+00:00: model timed out twice"
     }
   ],
   "jobs_last_26h": 16,
   "next_slots": [
-    "app_dev 2026-12-21T11:00:00+05:30",
     "cyber_day 2026-12-21T12:00:00+05:30",
     "leetcode 2026-12-21T13:00:00+05:30",
-    "report_pm 2026-12-21T14:00:00+05:30"
+    "report_pm 2026-12-21T14:00:00+05:30",
+    "qa_maintenance 2026-12-21T15:00:00+05:30"
   ]
 }
