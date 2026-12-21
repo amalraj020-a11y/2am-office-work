@@ -59,6 +59,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "privacybroker-agent-10ff1c",
+   "name": "PrivacyBroker Agent Prototype",
+   "tagline": "Simulate automated data broker opt-out requests and track removal statuses locally.",
+   "idea_key": "PrivacyBroker Agent|People's personal data is constantly harvested by data brokers, making manual op",
+   "idea_title": "PrivacyBroker Agent",
+   "built_on": "2026-12-21",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
