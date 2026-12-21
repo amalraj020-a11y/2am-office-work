@@ -329,3 +329,15 @@
 {"ts": "2026-12-21T18:27:57+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-21: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-21T18:27:57+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-21: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-21T18:27:57+00:00", "job": null, "level": "INFO", "msg": "session report web_dev:2026-12-21: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-21T18:45:08+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-22T00:15:08.950985+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-21, localweb_pm:2026-12-21, web_dev:2026-12-21, cyber_night:2026-12-22", "data": null}
+{"ts": "2026-12-21T18:45:08+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T18:45:08+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T18:45:08+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T18:45:08+00:00", "job": "6dfebbf8edeb", "level": "INFO", "msg": "START cyber_night slot=2026-12-22T00:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-21T18:45:10+00:00", "job": "6dfebbf8edeb", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Raj-portfolio", "data": null}
+{"ts": "2026-12-21T18:45:14+00:00", "job": "6dfebbf8edeb", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Stadiummind-AI", "data": null}
+{"ts": "2026-12-21T18:45:15+00:00", "job": "6dfebbf8edeb", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/felicityblueish", "data": null}
+{"ts": "2026-12-21T18:45:15+00:00", "job": "6dfebbf8edeb", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/janvoice-ai", "data": null}
+{"ts": "2026-12-21T18:45:23+00:00", "job": "6dfebbf8edeb", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/studybuddy-ai-qwen", "data": null}
+{"ts": "2026-12-21T18:45:24+00:00", "job": "6dfebbf8edeb", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 19H/8M/8L findings (35 new, 0 resolved)", "data": null}
+{"ts": "2026-12-21T18:45:24+00:00", "job": null, "level": "INFO", "msg": "session report web_dev:2026-12-21: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
