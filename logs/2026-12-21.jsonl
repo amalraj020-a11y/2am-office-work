@@ -281,3 +281,8 @@
 {"ts": "2026-12-21T15:01:17+00:00", "job": null, "level": "INFO", "msg": "skip qa_maintenance:2026-12-21: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-21T15:18:29+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-21T20:48:29.029159+05:30 IST: 1 due slot(s): qa_maintenance:2026-12-21", "data": null}
 {"ts": "2026-12-21T15:18:29+00:00", "job": null, "level": "INFO", "msg": "skip qa_maintenance:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T15:35:40+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-21T21:05:39.964567+05:30 IST: 1 due slot(s): bizdev_pm:2026-12-21", "data": null}
+{"ts": "2026-12-21T15:35:40+00:00", "job": "9faa54d4afcb", "level": "INFO", "msg": "START bizdev_pm slot=2026-12-21T21:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-21T15:38:03+00:00", "job": "9faa54d4afcb", "level": "WARN", "msg": "discovery query failed: overpass unavailable: overpass-api.de:HTTP502, overpass.kumi.systems:JSONDecodeError, maps.mail.ru:HTTP504", "data": null}
+{"ts": "2026-12-21T15:38:03+00:00", "job": "9faa54d4afcb", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=0", "data": null}
+{"ts": "2026-12-21T15:38:20+00:00", "job": "9faa54d4afcb", "level": "INFO", "msg": "END bizdev_pm status=COMPLETED provider=groq :: 0 discovered, 0 verified, 3 demos built, 3 emails attempted, 3 accepted by provider.", "data": null}

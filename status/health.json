@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-21T15:18:29+00:00",
-  "checked_at_ist": "2026-12-21T20:48:29.029159+05:30",
+  "checked_at": "2026-12-21T15:35:39+00:00",
+  "checked_at_ist": "2026-12-21T21:05:39.964567+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -9,13 +9,19 @@
       "job": "hackerrank:2026-12-21",
       "detail": null,
       "attempts": 3
+    },
+    {
+      "severity": "warning",
+      "type": "AI_PROVIDER_QUOTA",
+      "job": null,
+      "detail": "gemini blocked until 2026-12-21T21:37:45+00:00: quota/credit exhausted (HTTP 429)"
     }
   ],
-  "jobs_last_26h": 14,
+  "jobs_last_26h": 15,
   "next_slots": [
-    "bizdev_pm 2026-12-21T21:00:00+05:30",
     "localweb_pm 2026-12-21T22:00:00+05:30",
     "web_dev 2026-12-21T23:00:00+05:30",
-    "cyber_night 2026-12-22T00:00:00+05:30"
+    "cyber_night 2026-12-22T00:00:00+05:30",
+    "hackerrank 2026-12-22T01:00:00+05:30"
   ]
 }
