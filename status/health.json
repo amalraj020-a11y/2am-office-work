@@ -1,15 +1,8 @@
 {
-  "checked_at": "2026-12-21T21:20:32+00:00",
-  "checked_at_ist": "2026-12-22T02:50:32.516461+05:30",
-  "status": "CRITICAL",
+  "checked_at": "2026-12-21T21:38:06+00:00",
+  "checked_at_ist": "2026-12-22T03:08:06.849377+05:30",
+  "status": "DEGRADED",
   "issues": [
-    {
-      "severity": "critical",
-      "type": "JOB_FAILED",
-      "job": "hackerrank:2026-12-21",
-      "detail": null,
-      "attempts": 3
-    },
     {
       "severity": "warning",
       "type": "JOB_BLOCKED",
@@ -20,14 +13,14 @@
       "severity": "warning",
       "type": "AI_PROVIDER_QUOTA",
       "job": null,
-      "detail": "gemini blocked until 2026-12-21T21:37:45+00:00: quota/credit exhausted (HTTP 429)"
+      "detail": "gemini blocked until 2026-12-22T03:43:55+00:00: quota/credit exhausted (HTTP 429)"
     }
   ],
   "jobs_last_26h": 16,
   "next_slots": [
-    "ai_research 2026-12-22T03:00:00+05:30",
     "bizdev_am 2026-12-22T09:00:00+05:30",
     "localweb_am 2026-12-22T10:00:00+05:30",
-    "app_dev 2026-12-22T11:00:00+05:30"
+    "app_dev 2026-12-22T11:00:00+05:30",
+    "cyber_day 2026-12-22T12:00:00+05:30"
   ]
 }
