@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-21T20:28:56+00:00",
-  "checked_at_ist": "2026-12-22T01:58:56.244555+05:30",
+  "checked_at": "2026-12-21T20:46:06+00:00",
+  "checked_at_ist": "2026-12-22T02:16:06.172719+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -11,11 +11,10 @@
       "attempts": 3
     },
     {
-      "severity": "critical",
-      "type": "JOB_FAILED",
+      "severity": "warning",
+      "type": "JOB_BLOCKED",
       "job": "hackerrank:2026-12-22",
-      "detail": null,
-      "attempts": 2
+      "detail": "all AI providers unavailable: gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); groq:ok; gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); groq:failed:bad_response:empty response; deepseek:skipped:paid_gate(AMALA_DEEPSEEK_FREE_OK!=1); openai:skipped:no_credentials; claude:skipped:no_credentials; ollama:failed:unavailable:network: URLError"
     },
     {
       "severity": "warning",
@@ -26,9 +25,9 @@
   ],
   "jobs_last_26h": 16,
   "next_slots": [
-    "report_am 2026-12-22T02:00:00+05:30",
     "ai_research 2026-12-22T03:00:00+05:30",
     "bizdev_am 2026-12-22T09:00:00+05:30",
-    "localweb_am 2026-12-22T10:00:00+05:30"
+    "localweb_am 2026-12-22T10:00:00+05:30",
+    "app_dev 2026-12-22T11:00:00+05:30"
   ]
 }
