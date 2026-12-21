@@ -719,6 +719,150 @@
    "title": "CVE-2026-146859: Mitel MiCollab - Mitel MiCollab OS Command Injection Vulnerability",
    "first_seen": "2026-12-21",
    "report": "2026-12-21"
+  },
+  "r70886da8a2": {
+   "url": "https://github.com/stencil-hq/tern",
+   "title": "stencil-hq/tern: ⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r6c6bf9729b": {
+   "url": "https://openai.com/index/voyager",
+   "title": "Introducing OpenAI Voyager",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r1ad1d7163e": {
+   "url": "https://blog.cloudflare.com/global-rate-limiting/",
+   "title": "Introducing global rate limiting",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r3e3e114778": {
+   "url": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
+   "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r557b527387": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+   "title": "CVE-2026-146857: Mitel MiCollab - Mitel MiCollab SQL Injection Vulnerability",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "rfd8431a220": {
+   "url": "https://github.com/chen9965/shift",
+   "title": "chen9965/shift: Open-source coding agent harness. Run competing patches in parallel, design tests independently, and com",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "re56bdcba13": {
+   "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
+   "title": "vitejs/vite create-vite@9.4.2",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r1ac4be8efe": {
+   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "rf193d2b10d": {
+   "url": "https://github.com/RitOnchain/opentick",
+   "title": "RitOnchain/opentick: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI,",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "ra8957376c9": {
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r41ab887a04": {
+   "url": "https://mightycamera.com/pro",
+   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r9a14ba0981": {
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "title": "Ask HN: How do I stop getting dumber",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r161319e6b5": {
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r7affbb276c": {
+   "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+   "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r7960051f6e": {
+   "url": "https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
+   "title": "Introducing the new rule management experience in the AWS WAF console",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "rc07c7ad7a3": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+   "title": "CVE-2026-155117: Mitel MiCollab - Mitel MiCollab Untrusted Search Path Vulnerability",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "rdb3041f914": {
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "title": "Highlights from Git 2.98",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r7d2a52c1c2": {
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.4",
+   "title": "fastapi/fastapi 0.168.4",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r85cc7cd41f": {
+   "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+   "title": "PureDarwin 2026.12: A Fresh Start",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r8901dfb1ef": {
+   "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+   "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored (model)",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "rf63c4d8b71": {
+   "url": "https://openai.com/index/next-generation-game-development",
+   "title": "The next generation of game development",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r5176fac215": {
+   "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+   "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r815de9216e": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+   "title": "CVE-2026-155111: Mitel MiCollab - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
+  },
+  "r5ee45df49d": {
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "title": "These are the Copilot skills GitHub employees use every day",
+   "first_seen": "2026-12-22",
+   "report": "2026-12-22"
   }
  },
  "reports": [
@@ -756,6 +900,13 @@
    "ideas": 0,
    "top_idea": "",
    "complete": false
+  },
+  {
+   "date": "2026-12-22",
+   "items": 24,
+   "ideas": 6,
+   "top_idea": "LocalBiz AI Builder",
+   "complete": true
   }
  ]
 }
