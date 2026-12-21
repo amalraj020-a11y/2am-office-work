@@ -69,3 +69,8 @@
 {"ts": "2026-12-21T05:31:46+00:00", "job": "e089d1a39a4d", "level": "WARN", "msg": "app build failed checks: ['model: JSONDecodeError']", "data": null}
 {"ts": "2026-12-21T05:31:46+00:00", "job": "e089d1a39a4d", "level": "INFO", "msg": "END app_dev status=FAILED provider=gemini :: Prototype did not pass its checks (model: JSONDecodeError); nothing published.", "data": null}
 {"ts": "2026-12-21T05:31:46+00:00", "job": null, "level": "INFO", "msg": "session report localweb_am:2026-12-21: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-21T05:47:09+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-21T11:17:09.288810+05:30 IST: 3 due slot(s): bizdev_am:2026-12-21, localweb_am:2026-12-21, app_dev:2026-12-21", "data": null}
+{"ts": "2026-12-21T05:47:09+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T05:47:09+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T05:47:09+00:00", "job": null, "level": "INFO", "msg": "skip app_dev:2026-12-21: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-21T05:47:09+00:00", "job": null, "level": "INFO", "msg": "session report localweb_am:2026-12-21: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
