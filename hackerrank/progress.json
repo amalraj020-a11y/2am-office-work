@@ -44,6 +44,21 @@
       "model": "gemini-3.5-flash-lite",
       "solution_path": "solutions/python/hackerrank-diagonal-difference.py",
       "job_key": "hackerrank:2026-12-22"
+    },
+    {
+      "slug": "mini-max-sum",
+      "title": "Mini-Max Sum",
+      "url": "https://www.hackerrank.com/challenges/mini-max-sum/problem",
+      "date_ist": "2026-12-23",
+      "language": "python",
+      "verified_locally": true,
+      "tests_passed": 3,
+      "submission_status": "NOT_SUBMITTED",
+      "accepted_on_platform": false,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "solution_path": "solutions/python/hackerrank-mini-max-sum.py",
+      "job_key": "hackerrank:2026-12-23"
     }
   ]
 }
