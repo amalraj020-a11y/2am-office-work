@@ -1,15 +1,8 @@
 {
-  "checked_at": "2026-12-22T16:36:54+00:00",
-  "checked_at_ist": "2026-12-22T22:06:54.873835+05:30",
-  "status": "DEGRADED",
-  "issues": [
-    {
-      "severity": "warning",
-      "type": "AI_PROVIDER_TIMEOUT",
-      "job": null,
-      "detail": "gemini:gemini-3.8-flash blocked until 2026-12-22T16:47:41+00:00: model timed out twice"
-    }
-  ],
+  "checked_at": "2026-12-22T16:50:16+00:00",
+  "checked_at_ist": "2026-12-22T22:20:16.064874+05:30",
+  "status": "HEALTHY",
+  "issues": [],
   "jobs_last_26h": 16,
   "next_slots": [
     "web_dev 2026-12-22T23:00:00+05:30",
