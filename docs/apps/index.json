@@ -79,6 +79,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "ai-terminal-workspace-733f84",
+   "name": "AI Terminal Workspace",
+   "tagline": "Workspace-aware web terminal with simulated AI code completion and command history.",
+   "idea_key": "AI Terminal Workspace|Developers need integrated terminal with workspace context.",
+   "idea_title": "AI Terminal Workspace",
+   "built_on": "2026-12-22",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
