@@ -157,3 +157,11 @@
 {"ts": "2026-12-22T08:50:07+00:00", "job": null, "level": "INFO", "msg": "skip leetcode:2026-12-22: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-22T08:50:07+00:00", "job": null, "level": "INFO", "msg": "skip report_pm:2026-12-22: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-22T08:50:07+00:00", "job": null, "level": "INFO", "msg": "session report leetcode:2026-12-22: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
+{"ts": "2026-12-22T08:57:44+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-22T14:27:44.146363+05:30 IST: 6 due slot(s): bizdev_am:2026-12-22, localweb_am:2026-12-22, app_dev:2026-12-22, cyber_day:2026-12-22, leetcode:2026-12-22, report_pm:2026-12-22", "data": null}
+{"ts": "2026-12-22T08:57:44+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T08:57:44+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T08:57:44+00:00", "job": null, "level": "INFO", "msg": "skip app_dev:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T08:57:44+00:00", "job": null, "level": "INFO", "msg": "skip cyber_day:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T08:57:44+00:00", "job": null, "level": "INFO", "msg": "skip leetcode:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T08:57:44+00:00", "job": null, "level": "INFO", "msg": "skip report_pm:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T08:57:44+00:00", "job": null, "level": "INFO", "msg": "session report leetcode:2026-12-22: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
