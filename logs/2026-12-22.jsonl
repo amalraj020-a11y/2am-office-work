@@ -300,3 +300,10 @@
 {"ts": "2026-12-22T16:02:07+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-22: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-22T16:19:18+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-22T21:49:18.146348+05:30 IST: 1 due slot(s): bizdev_pm:2026-12-22", "data": null}
 {"ts": "2026-12-22T16:19:18+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T16:36:54+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-22T22:06:54.873835+05:30 IST: 2 due slot(s): bizdev_pm:2026-12-22, localweb_pm:2026-12-22", "data": null}
+{"ts": "2026-12-22T16:36:54+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T16:36:54+00:00", "job": "17fc60c9e5ff", "level": "INFO", "msg": "START localweb_pm slot=2026-12-22T22:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-22T16:38:00+00:00", "job": "17fc60c9e5ff", "level": "WARN", "msg": "discovery query failed: overpass unavailable: overpass-api.de:HTTP502, overpass.kumi.systems:JSONDecodeError, maps.mail.ru:HTTP504", "data": null}
+{"ts": "2026-12-22T16:38:00+00:00", "job": "17fc60c9e5ff", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=0", "data": null}
+{"ts": "2026-12-22T16:38:27+00:00", "job": "17fc60c9e5ff", "level": "INFO", "msg": "END localweb_pm status=COMPLETED provider=gemini :: 0 discovered, 0 verified, 3 demos built, 3 emails attempted, 3 accepted by provider.", "data": null}
+{"ts": "2026-12-22T16:38:27+00:00", "job": null, "level": "INFO", "msg": "session report bizdev_pm:2026-12-22: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
