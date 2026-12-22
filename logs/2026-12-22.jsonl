@@ -387,3 +387,10 @@
 {"ts": "2026-12-22T20:03:53+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-23: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-22T20:03:53+00:00", "job": null, "level": "INFO", "msg": "skip hackerrank:2026-12-23: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-22T20:03:53+00:00", "job": null, "level": "INFO", "msg": "skip report_am:2026-12-23: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T20:21:06+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-23T01:51:06.276431+05:30 IST: 6 due slot(s): bizdev_pm:2026-12-22, localweb_pm:2026-12-22, web_dev:2026-12-22, cyber_night:2026-12-23, hackerrank:2026-12-23, report_am:2026-12-23", "data": null}
+{"ts": "2026-12-22T20:21:06+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T20:21:06+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T20:21:06+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T20:21:06+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-23: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T20:21:06+00:00", "job": null, "level": "INFO", "msg": "skip hackerrank:2026-12-23: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T20:21:06+00:00", "job": null, "level": "INFO", "msg": "skip report_am:2026-12-23: already done, locked or retry not yet due", "data": null}
