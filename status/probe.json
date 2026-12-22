@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-22T17:28:39+00:00",
+  "checked_at": "2026-12-22T17:31:10+00:00",
   "providers": [
     {
       "provider": "gemini",
       "model": "gemini-3.8-flash",
       "key_present": true,
       "paid_gate": "none",
-      "result": "TRANSIENT",
-      "detail": "timeout"
+      "result": "HTTP_503_TRANSIENT",
+      "detail": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     },
     {
       "provider": "gemini",
