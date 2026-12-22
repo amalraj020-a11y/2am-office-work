@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-22T03:40:09+00:00",
-  "checked_at_ist": "2026-12-22T09:10:09.794642+05:30",
+  "checked_at": "2026-12-22T03:57:35+00:00",
+  "checked_at_ist": "2026-12-22T09:27:35.357012+05:30",
   "status": "DEGRADED",
   "issues": [
     {
@@ -8,12 +8,6 @@
       "type": "JOB_BLOCKED",
       "job": "hackerrank:2026-12-22",
       "detail": "all AI providers unavailable: gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); groq:ok; gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); groq:failed:bad_response:empty response; deepseek:skipped:paid_gate(AMALA_DEEPSEEK_FREE_OK!=1); openai:skipped:no_credentials; claude:skipped:no_credentials; ollama:failed:unavailable:network: URLError"
-    },
-    {
-      "severity": "warning",
-      "type": "AI_PROVIDER_QUOTA",
-      "job": null,
-      "detail": "gemini blocked until 2026-12-22T03:43:55+00:00: quota/credit exhausted (HTTP 429)"
     }
   ],
   "jobs_last_26h": 15,
