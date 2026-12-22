@@ -14,6 +14,7 @@ import urllib.error
 import urllib.request
 from email.message import EmailMessage
 
+from . import office_report
 from .redact import redact
 from .scheduler import next_slots
 from .state import State
@@ -91,14 +92,21 @@ def build_daily_report(state: State, cfg, now: dt.datetime, label: str, hours: i
 STATUS_WORDS = {"COMPLETED": "Done", "PARTIALLY_COMPLETED": "Partly done", "SKIPPED": "Skipped", "FAILED": "FAILED", "BLOCKED": "BLOCKED"}
 
 
-def build_daily_email(state: State, cfg, now: dt.datetime, hours: int = 24) -> tuple[str, str]:
-    """One plain-language email with every department job of the last day."""
-    jobs = [j for j in state.jobs_since(iso(now - dt.timedelta(hours=hours))) if not j["department"].startswith("report_")]
+def build_daily_email(state: State, cfg, now: dt.datetime, hours: int = 24, get=office_report.github_get) -> tuple[str, str]:
+    """One plain-language email with the last day of work from every office repository (9, 10, 11, 12, 2 and 3)."""
+    since = now - dt.timedelta(hours=hours)
+    before = [office_report.repo_section(r, t, since, get) for r, t in office_report.BEFORE_2AM]
+    after = [office_report.repo_section(r, t, since, get) for r, t in office_report.AFTER_2AM]
+    jobs = [j for j in state.jobs_since(iso(since)) if not j["department"].startswith("report_")]
     done = sum(j["status"] == "COMPLETED" for j in jobs)
     problems = sum(j["status"] in ("FAILED", "BLOCKED") for j in jobs)
     day = to_ist(now - dt.timedelta(hours=12)).strftime("%d %b %Y")
-    subject = f"Amala daily work - {day}: {done} of {len(jobs)} jobs done" + (f", {problems} need attention" if problems else "")
+    attention = problems + sum(bad for _, bad in before + after)
+    subject = f"Amala daily work - {day}: " + (f"{attention} to check" if attention else "all OK")
     lines = [f"Amala's work for {day} (last {hours} hours)", ""]
+    for section, _ in before:
+        lines += section
+    lines += [f"2 AM office - All departments (2am-office-work): {done} of {len(jobs)} jobs done", ""]
     for j in sorted(jobs, key=lambda x: x["scheduled_at"]):
         result = json.loads(j["result"]) if j.get("result") else {}
         dept = cfg.departments.get(j["department"])
@@ -108,7 +116,10 @@ def build_daily_email(state: State, cfg, now: dt.datetime, hours: int = 24) -> t
         lines.append("")
     if not jobs:
         lines += ["No jobs ran in this window.", ""]
-    return subject, redact("\n".join(lines + outreach_section(jobs)))
+    lines += [*outreach_section(jobs), ""]
+    for section, _ in after:
+        lines += section
+    return subject, redact("\n".join(lines))
 
 
 def send_email(subject: str, body: str) -> tuple[str, str]:

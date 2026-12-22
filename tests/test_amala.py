@@ -48,7 +48,7 @@ class SchedulerTests(Base):
         self.assertEqual(raj, {"hackerrank", "ai_research", "leetcode", "qa_maintenance"})
         self.assertEqual({self.cfg.accounts["raj"]["login"], self.cfg.accounts["amala"]["login"]}, {"Raj-max-pixal", "amalraj020-a11y"})
         times = sorted(d.ist_time for d in self.cfg.departments.values())
-        self.assertEqual(times, ["00:00", "01:00", "02:00", "03:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "21:00", "22:00", "23:00"])
+        self.assertEqual(times, ["00:00", "01:00", "01:00", "03:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "21:00", "22:00", "23:00"])
 
     def test_cron_polls_often_enough_to_catch_every_slot(self):
         wf = (ROOT / ".github/workflows/amala-scheduler.yml").read_text()
@@ -69,21 +69,22 @@ class SchedulerTests(Base):
         self.assertNotIn("hackerrank:2026-12-18", [s.job_key for s in due_slots(self.cfg, very_late)])
 
     def test_missed_slot_detection(self):
-        now = utc("2026-12-17T21:00:00+00:00")  # 02:30 IST; no records at all
+        now = utc("2026-12-17T22:00:00+00:00")  # 03:30 IST; no records at all
         keys = {s.job_key for s in missed_slots(self.cfg, self.state, now)}
         self.assertIn("hackerrank:2026-12-18", keys)
-        self.assertNotIn("report_am:2026-12-18", keys)  # 02:00 + 45min grace = 02:45 > 02:30: still within grace
+        self.assertIn("report_am:2026-12-18", keys)
+        self.assertNotIn("ai_research:2026-12-18", keys)  # 03:00 + 45min grace = 03:45 > 03:30: still within grace
         self.assertNotIn("report_pm:2026-12-18", keys)
 
     def test_nothing_before_go_live_is_due_or_missed(self):
-        self.cfg.scheduler["go_live"] = "2026-12-18T02:00:00+05:30"
-        now = utc("2026-12-17T21:00:00+00:00")  # 02:30 IST
-        self.assertEqual(due_slots(self.cfg, now) and [s.job_key for s in due_slots(self.cfg, now)], ["report_am:2026-12-18"])
+        self.cfg.scheduler["go_live"] = "2026-12-18T01:00:00+05:30"
+        now = utc("2026-12-17T20:00:00+00:00")  # 01:30 IST
+        self.assertEqual([s.job_key for s in due_slots(self.cfg, now)], ["hackerrank:2026-12-18", "report_am:2026-12-18"])
         self.assertEqual({s.job_key for s in missed_slots(self.cfg, self.state, now)}, set())
 
     def test_next_slots(self):
         nxt = next_slots(self.cfg, utc("2026-12-17T19:35:00+00:00"), 2)
-        self.assertEqual([s.department.id for s in nxt], ["report_am", "ai_research"])
+        self.assertEqual([s.department.id for s in nxt], ["ai_research", "bizdev_am"])
 
 
 class StateTests(Base):
@@ -385,7 +386,7 @@ class ReportHealthTests(Base):
         self.assertEqual(status, "NOT_CONFIGURED"); self.assertIn("WHATSAPP_TOKEN", detail)
 
     def test_daily_report_department_is_partial_when_whatsapp_missing(self):
-        slot = Slot(self.cfg.departments["report_am"], slot_instant(dt.date(2026, 12, 18), "02:00"))
+        slot = Slot(self.cfg.departments["report_am"], slot_instant(dt.date(2026, 12, 18), "01:00"))
         chain = Chain([], state=self.state)
         with mock.patch.dict(os.environ, {}, clear=True):
             job = run_slot(self.cfg, self.state, chain, slot, self.log, repo=self.tmp, now=utc("2026-12-17T20:35:00+00:00"))
@@ -399,11 +400,26 @@ class ReportHealthTests(Base):
             self.state.finish(key, status=status, result={"summary": f"{dept} summary"}, error=None, now=utc(at), provider="gemini", model="m", fallbacks=[], retry_minutes=None)
         mails, now = [], utc("2026-12-17T20:35:00+00:00")
         sender = lambda s, b: (mails.append((s, b)) or ("ACCEPTED_BY_SMTP", "ok"))
-        with mock.patch.dict(os.environ, {}, clear=True), mock.patch("amala.departments.daily_report.send_email", sender):
-            am = run_slot(self.cfg, self.state, Chain([], state=self.state), Slot(self.cfg.departments["report_am"], slot_instant(dt.date(2026, 12, 18), "02:00")), self.log, repo=self.tmp, now=now)
+        def get(path):
+            repo = path.split("/")[3]
+            if repo == "12am-office-work":
+                raise OSError("down")
+            if "/commits" in path:
+                return [{"commit": {"message": f"work from {repo}\n\nbody"}}]
+            run = {"name": "Office", "status": "completed", "conclusion": "failure" if repo == "10am-office-work" else "success", "created_at": "2026-12-17T04:30:00Z", "html_url": "https://x/run"}
+            return {"workflow_runs": [run]}
+        build = lambda *a: reporting.build_daily_email(*a, get=get)
+        with mock.patch.dict(os.environ, {}, clear=True), mock.patch("amala.departments.daily_report.send_email", sender), \
+                mock.patch("amala.departments.daily_report.build_daily_email", build):
+            am = run_slot(self.cfg, self.state, Chain([], state=self.state), Slot(self.cfg.departments["report_am"], slot_instant(dt.date(2026, 12, 18), "01:00")), self.log, repo=self.tmp, now=now)
             run_slot(self.cfg, self.state, Chain([], state=self.state), Slot(self.cfg.departments["report_pm"], slot_instant(dt.date(2026, 12, 18), "14:00")), self.log, repo=self.tmp, now=utc("2026-12-18T08:35:00+00:00"))
         self.assertEqual((am["status"], len(mails)), ("COMPLETED", 1))
-        self.assertEqual(mails[0][0], "Amala daily work - 17 Dec 2026: 1 of 2 jobs done, 1 need attention")
+        self.assertEqual(mails[0][0], "Amala daily work - 17 Dec 2026: 3 to check")  # app_dev, 10am, 12am
+        for text in ("work from 9am-office-work", "work from 3am-office-work", "Local business websites (10am-office-work): NEEDS ATTENTION",
+                     "Cyber Guardian (12am-office-work): COULD NOT CHECK", "1 of 2 jobs done"):
+            self.assertIn(text, mails[0][1])
+        print_order = [mails[0][1].index(r) for r in ("9am-", "10am-", "11am-", "12am-", "2am-", "3am-")]
+        self.assertEqual(print_order, sorted(print_order))
         self.assertIn("ai_research summary", mails[0][1]); self.assertIn("app_dev summary", mails[0][1])
 
     def test_session_report_sent_55_minutes_after_slot_only(self):

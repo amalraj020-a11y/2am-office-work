@@ -17,7 +17,7 @@
   "departments": [
     {"id": "cyber_night",       "name": "Cybersecurity Operations: Night Shift",       "ist_time": "00:00", "github_account": "amala", "enabled": true, "module": "cyber_ops", "timeout_s": 1500},
     {"id": "hackerrank",        "name": "HackerRank Coding Department",               "ist_time": "01:00", "github_account": "raj",   "enabled": true,  "module": "hackerrank", "timeout_s": 900},
-    {"id": "report_am",         "name": "WhatsApp Daily Report (AM)",                  "ist_time": "02:00", "github_account": "amala", "enabled": true,  "module": "daily_report", "timeout_s": 300},
+    {"id": "report_am",         "name": "Daily Email Report (all offices)",            "ist_time": "01:00", "github_account": "amala", "enabled": true,  "module": "daily_report", "timeout_s": 300},
     {"id": "ai_research",       "name": "MultiMax AI Intelligence and Innovation Research", "ist_time": "03:00", "github_account": "raj", "enabled": true, "module": "research",
       "timeout_s": 1500},
     {"id": "bizdev_am",         "name": "Global Company Discovery and Business Development", "ist_time": "09:00", "github_account": "amala", "enabled": true, "module": "outreach", "timeout_s": 1500},

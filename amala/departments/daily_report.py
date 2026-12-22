@@ -1,4 +1,4 @@
-"""02:00 / 14:00 IST progress report for Raj. The 02:00 run also sends one email covering the whole day. Built only from recorded job state (no invented success)."""
+"""01:00 / 14:00 IST progress report for Raj. The 01:00 run sends the single daily email covering every office repository. Built only from recorded job state (no invented success)."""
 from __future__ import annotations
 
 from ..reporting import build_daily_email, build_daily_report, send_email, send_whatsapp

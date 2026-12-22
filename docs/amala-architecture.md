@@ -29,7 +29,7 @@ Stdlib-only Python package `amala/`, run by GitHub Actions. It sits beside the e
 | `amala/reporting.py` | Session report (+55 min) and daily report builders; SMTP and WhatsApp Cloud API sinks |
 | `amala/health.py` | Health checks |
 | `amala/gitpublish.py` | Per-account commit identity, rebase, push |
-| `amala/departments/` | `hackerrank` (1 AM), `daily_report` (2 AM / 2 PM), `pending` (not built) |
+| `amala/departments/` | `hackerrank` (1 AM), `daily_report` (1 AM daily email for all offices / 2 PM), `pending` (not built) |
 
 ## Cost and safety rules enforced in code
 - Gemini and Groq are used first. DeepSeek is skipped unless the repo variable `AMALA_DEEPSEEK_FREE_OK=1`.
