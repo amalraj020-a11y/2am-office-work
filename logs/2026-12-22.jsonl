@@ -429,3 +429,10 @@
 {"ts": "2026-12-22T21:32:55+00:00", "job": "bcf2fff385be", "level": "INFO", "msg": "batch 3: 6/6 items validated", "data": null}
 {"ts": "2026-12-22T21:33:01+00:00", "job": "bcf2fff385be", "level": "INFO", "msg": "links: Counter({'OK': 23, 'BLOCKED_BY_SITE': 1}); dropped 0 dead", "data": null}
 {"ts": "2026-12-22T21:33:11+00:00", "job": "bcf2fff385be", "level": "INFO", "msg": "END ai_research status=COMPLETED provider=gemini :: Research report 2026-12-23: 24 verified items from 13 sources, 7 ranked ideas, 0 dead links dropped.", "data": null}
+{"ts": "2026-12-22T21:47:19+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-23T03:17:19.166390+05:30 IST: 6 due slot(s): localweb_pm:2026-12-22, web_dev:2026-12-22, cyber_night:2026-12-23, hackerrank:2026-12-23, report_am:2026-12-23, ai_research:2026-12-23", "data": null}
+{"ts": "2026-12-22T21:47:19+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T21:47:19+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T21:47:19+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-23: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T21:47:19+00:00", "job": null, "level": "INFO", "msg": "skip hackerrank:2026-12-23: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T21:47:19+00:00", "job": null, "level": "INFO", "msg": "skip report_am:2026-12-23: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T21:47:19+00:00", "job": null, "level": "INFO", "msg": "skip ai_research:2026-12-23: already done, locked or retry not yet due", "data": null}
