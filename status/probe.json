@@ -1,12 +1,13 @@
 {
-  "checked_at": "2026-12-22T18:06:32+00:00",
+  "checked_at": "2026-12-22T18:46:38+00:00",
   "providers": [
     {
       "provider": "gemini",
       "model": "gemini-3.8-flash",
       "key_present": true,
       "paid_gate": "none",
-      "result": "OK"
+      "result": "TRANSIENT",
+      "detail": "timeout"
     },
     {
       "provider": "gemini",
@@ -56,9 +57,9 @@
     "WHATSAPP_TOKEN": false,
     "WHATSAPP_PHONE_ID": false,
     "WHATSAPP_TO": false,
-    "SMTP_HOST": false,
-    "SMTP_USER": false,
-    "SMTP_PASS": false,
+    "SMTP_HOST": true,
+    "SMTP_USER": true,
+    "SMTP_PASS": true,
     "REPORT_EMAIL_TO": false,
     "HACKERRANK_STORAGE_STATE_B64": false,
     "LEETCODE_SESSION_B64": false
