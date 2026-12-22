@@ -4,12 +4,14 @@ import shutil
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from amala.config import load_config
+from amala import leetcode_basics
 from amala.departments import leetcode
 from amala.execlog import ExecLog
 from amala.providers import Chain, Provider
@@ -68,6 +70,7 @@ class LeetCodeDepartment(unittest.TestCase):
         self.cfg = load_config(state_dir=self.tmp / "s"); self.state = State(self.cfg.state_dir); self.log = ExecLog(self.state, echo=False)
         self.repo = self.tmp / "repo"; (self.repo / "config").mkdir(parents=True)
         shutil.copy(ROOT / "config/leetcode-catalog.json", self.repo / "config")
+        only_main = mock.patch.object(leetcode_basics, "PROBLEMS", []); only_main.start(); self.addCleanup(only_main.stop)
 
     def chain(self, *codes):
         seq = [json.dumps({"code": c, "approach": "hash map", "time_complexity": "O(n)", "space_complexity": "O(n)"}) for c in codes]
@@ -104,6 +107,28 @@ class LeetCodeDepartment(unittest.TestCase):
         self.assertEqual(sorted(leetcode.solved_slugs(self.repo)), ["two-sum"])
         todo = [t["slug"] for t in CATALOG.values() if t["slug"] not in leetcode.solved_slugs(self.repo)]
         self.assertNotIn("two-sum", todo)
+
+    def test_day_folder_named_by_topic_and_old_days_backfilled(self):
+        self.run_dept(self.chain(TWO_SUM))
+        folder = self.repo / "leetcode-solution/day1-arrays"
+        self.assertIn("Two Sum", (folder / "question.md").read_text()); self.assertIn("twoSum", (folder / "answer.py").read_text())
+        progress = self.repo / "leetcode/progress.json"
+        entries = json.loads(progress.read_text())["entries"]
+        shutil.rmtree(folder)
+        for key in ("day_number", "question_path", "answer_path"):
+            del entries[0][key]
+        files = leetcode.backfill(self.repo, entries, list(CATALOG.values()))
+        self.assertEqual(sorted(files), ["leetcode-solution/day1-arrays/answer.py", "leetcode-solution/day1-arrays/question.md"])
+        self.assertEqual(leetcode.backfill(self.repo, entries, list(CATALOG.values())), {})
+
+
+class Basics(unittest.TestCase):
+    def test_thirty_unique_problems_starting_with_if_else(self):
+        slugs = [p["slug"] for p in leetcode_basics.PROBLEMS]
+        self.assertEqual((len(slugs), len(set(slugs)), leetcode_basics.PROBLEMS[0]["topic"]), (30, 30, "if-else"))
+        self.assertFalse(set(slugs) & set(CATALOG)); self.assertTrue(set(CATALOG) <= set(leetcode_basics.TOPICS))
+        for p in leetcode_basics.PROBLEMS:
+            self.assertGreaterEqual(len(p["tests"]), 4)
 
 
 if __name__ == "__main__":
