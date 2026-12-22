@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-22T04:14:46+00:00",
-  "checked_at_ist": "2026-12-22T09:44:46.751271+05:30",
+  "checked_at": "2026-12-22T04:31:53+00:00",
+  "checked_at_ist": "2026-12-22T10:01:53.295803+05:30",
   "status": "DEGRADED",
   "issues": [
     {
@@ -8,13 +8,19 @@
       "type": "JOB_BLOCKED",
       "job": "hackerrank:2026-12-22",
       "detail": "all AI providers unavailable: gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); groq:ok; gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); gemini:skipped:circuit_open(quota until 2026-12-21T21:37:45+00:00); groq:failed:bad_response:empty response; deepseek:skipped:paid_gate(AMALA_DEEPSEEK_FREE_OK!=1); openai:skipped:no_credentials; claude:skipped:no_credentials; ollama:failed:unavailable:network: URLError"
+    },
+    {
+      "severity": "warning",
+      "type": "AI_PROVIDER_TIMEOUT",
+      "job": null,
+      "detail": "gemini:gemini-3.8-flash blocked until 2026-12-22T05:34:33+00:00: model timed out twice"
     }
   ],
-  "jobs_last_26h": 15,
+  "jobs_last_26h": 16,
   "next_slots": [
-    "localweb_am 2026-12-22T10:00:00+05:30",
     "app_dev 2026-12-22T11:00:00+05:30",
     "cyber_day 2026-12-22T12:00:00+05:30",
-    "leetcode 2026-12-22T13:00:00+05:30"
+    "leetcode 2026-12-22T13:00:00+05:30",
+    "report_pm 2026-12-22T14:00:00+05:30"
   ]
 }
