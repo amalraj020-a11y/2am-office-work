@@ -15,7 +15,6 @@ from .config import ROOT, load_config
 from .execlog import ExecLog
 from .health import health_check, write_health
 from .providers import Chain, build_providers
-from .reporting import send_due_session_reports
 from .runner import run_slot
 from .scheduler import Slot, due_slots, next_slots
 from .state import State
@@ -49,8 +48,6 @@ def cmd_tick(args) -> int:
             log.info(f"skip {slot.job_key}: already done, locked or retry not yet due")
         else:
             ran.append(job)
-    if not args.dry_run:
-        send_due_session_reports(cfg, state, now_utc() if not args.now else now, log)
     write_health(cfg, health_check(cfg, state, now))
     bad = [j for j in ran if j["status"] == "FAILED"]
     print(json.dumps({"ran": [{"job": j["job_key"], "status": j["status"]} for j in ran]}))

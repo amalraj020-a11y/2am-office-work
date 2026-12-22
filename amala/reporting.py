@@ -88,12 +88,35 @@ def build_daily_report(state: State, cfg, now: dt.datetime, label: str, hours: i
     return "\n".join(lines)
 
 
+STATUS_WORDS = {"COMPLETED": "Done", "PARTIALLY_COMPLETED": "Partly done", "SKIPPED": "Skipped", "FAILED": "FAILED", "BLOCKED": "BLOCKED"}
+
+
+def build_daily_email(state: State, cfg, now: dt.datetime, hours: int = 24) -> tuple[str, str]:
+    """One plain-language email with every department job of the last day."""
+    jobs = [j for j in state.jobs_since(iso(now - dt.timedelta(hours=hours))) if not j["department"].startswith("report_")]
+    done = sum(j["status"] == "COMPLETED" for j in jobs)
+    problems = sum(j["status"] in ("FAILED", "BLOCKED") for j in jobs)
+    day = to_ist(now - dt.timedelta(hours=12)).strftime("%d %b %Y")
+    subject = f"Amala daily work - {day}: {done} of {len(jobs)} jobs done" + (f", {problems} need attention" if problems else "")
+    lines = [f"Amala's work for {day} (last {hours} hours)", ""]
+    for j in sorted(jobs, key=lambda x: x["scheduled_at"]):
+        result = json.loads(j["result"]) if j.get("result") else {}
+        dept = cfg.departments.get(j["department"])
+        when = to_ist(dt.datetime.fromisoformat(j["scheduled_at"])).strftime("%I:%M %p").lstrip("0")
+        lines.append(f"{when} - {dept.name if dept else j['department']}: {STATUS_WORDS.get(j['status'], j['status'])}")
+        lines += [f"   {x}" for x in (result.get("summary"), j.get("error") and f"Error: {j['error']}", j.get("commit_url")) if x]
+        lines.append("")
+    if not jobs:
+        lines += ["No jobs ran in this window.", ""]
+    return subject, redact("\n".join(lines + outreach_section(jobs)))
+
+
 def send_email(subject: str, body: str) -> tuple[str, str]:
     missing = _missing(EMAIL_VARS)
     if missing:
         return "NOT_CONFIGURED", "missing secrets: " + ", ".join(missing)
     msg = EmailMessage()
-    msg["Subject"], msg["From"], msg["To"] = subject, os.environ.get("SMTP_FROM", os.environ["SMTP_USER"]), os.environ["REPORT_EMAIL_TO"]
+    msg["Subject"], msg["From"], msg["To"] = subject, os.environ.get("SMTP_FROM") or os.environ["SMTP_USER"], os.environ["REPORT_EMAIL_TO"]
     msg.set_content(body)
     try:
         with smtplib.SMTP(os.environ["SMTP_HOST"], int(os.environ.get("SMTP_PORT", "587")), timeout=30) as smtp:

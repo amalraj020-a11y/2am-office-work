@@ -46,9 +46,10 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           RAJ_GITHUB_TOKEN: ${{ secrets.RAJ_GITHUB_TOKEN }}
           AMALA_PRIVATE_STORE: ${{ secrets.AMALA_PRIVATE_STORE }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST || secrets.OUTREACH_SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER || secrets.OUTREACH_SMTP_USER }}
+          SMTP_FROM: ${{ !secrets.SMTP_USER && secrets.OUTREACH_FROM_EMAIL || '' }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS || secrets.OUTREACH_SMTP_PASS }}
           REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
         run: python -m amala tick || true
       - name: Commit and push verified outputs

@@ -392,6 +392,20 @@ class ReportHealthTests(Base):
         self.assertEqual(job["status"], "PARTIALLY_COMPLETED")
         self.assertIn("NOT_CONFIGURED", json.loads(job["result"])["whatsapp_status"])
 
+    def test_one_daily_email_covers_the_whole_day(self):
+        for dept, at, status in (("ai_research", "2026-12-16T21:30:00+00:00", "COMPLETED"), ("app_dev", "2026-12-17T05:30:00+00:00", "FAILED")):
+            key = f"{dept}:x"
+            self.state.claim(job_key=key, department=dept, scheduled_at=at, github_account="a", run_id="r", now=utc(at), lock_minutes=40, max_attempts=3)
+            self.state.finish(key, status=status, result={"summary": f"{dept} summary"}, error=None, now=utc(at), provider="gemini", model="m", fallbacks=[], retry_minutes=None)
+        mails, now = [], utc("2026-12-17T20:35:00+00:00")
+        sender = lambda s, b: (mails.append((s, b)) or ("ACCEPTED_BY_SMTP", "ok"))
+        with mock.patch.dict(os.environ, {}, clear=True), mock.patch("amala.departments.daily_report.send_email", sender):
+            am = run_slot(self.cfg, self.state, Chain([], state=self.state), Slot(self.cfg.departments["report_am"], slot_instant(dt.date(2026, 12, 18), "02:00")), self.log, repo=self.tmp, now=now)
+            run_slot(self.cfg, self.state, Chain([], state=self.state), Slot(self.cfg.departments["report_pm"], slot_instant(dt.date(2026, 12, 18), "14:00")), self.log, repo=self.tmp, now=utc("2026-12-18T08:35:00+00:00"))
+        self.assertEqual((am["status"], len(mails)), ("COMPLETED", 1))
+        self.assertEqual(mails[0][0], "Amala daily work - 17 Dec 2026: 1 of 2 jobs done, 1 need attention")
+        self.assertIn("ai_research summary", mails[0][1]); self.assertIn("app_dev summary", mails[0][1])
+
     def test_session_report_sent_55_minutes_after_slot_only(self):
         now0 = utc("2026-12-17T19:35:00+00:00")
         self.state.claim(job_key="hackerrank:2026-12-18", department="hackerrank", scheduled_at="2026-12-17T19:30:00+00:00",
