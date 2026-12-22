@@ -296,3 +296,5 @@
 {"ts": "2026-12-22T15:46:38+00:00", "job": "079904e3e434", "level": "WARN", "msg": "discovery query failed: overpass unavailable: overpass-api.de:HTTP502, overpass.kumi.systems:JSONDecodeError, maps.mail.ru:HTTP504", "data": null}
 {"ts": "2026-12-22T15:46:38+00:00", "job": "079904e3e434", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=0", "data": null}
 {"ts": "2026-12-22T15:48:09+00:00", "job": "079904e3e434", "level": "INFO", "msg": "END bizdev_pm status=COMPLETED provider=gemini :: 0 discovered, 0 verified, 3 demos built, 3 emails attempted, 3 accepted by provider.", "data": null}
+{"ts": "2026-12-22T16:02:07+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-22T21:32:07.855501+05:30 IST: 1 due slot(s): bizdev_pm:2026-12-22", "data": null}
+{"ts": "2026-12-22T16:02:07+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-22: already done, locked or retry not yet due", "data": null}
