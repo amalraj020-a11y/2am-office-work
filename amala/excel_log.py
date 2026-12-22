@@ -29,6 +29,19 @@ HEADER = ["job_key", "date_ist", "time_ist", "department", "status", "summary", 
 DESTRUCTIVE_PARTS = ("xl/charts/", "xl/drawings/", "xl/pivotTables/", "xl/pivotCache/", "xl/vbaProject.bin", "xl/slicers/", "xl/media/")
 
 
+
+def _google_reason(exc: urllib.error.HTTPError) -> str:
+    """Google's short reason (e.g. 'insufficientFilePermissions', 'accessNotConfigured'), so a 403 is actionable."""
+    try:
+        err = json.loads(exc.read(4000).decode("utf-8", "replace")).get("error", {})
+    except (ValueError, OSError, AttributeError):
+        return ""
+    reasons = [e.get("reason") for e in err.get("errors", []) if isinstance(e, dict) and e.get("reason")]
+    reasons += [d.get("reason") for d in err.get("details", []) if isinstance(d, dict) and d.get("reason")]
+    text = ", ".join(dict.fromkeys(r for r in reasons if r)) or err.get("status", "")
+    message = re.sub(r"\S+@\S+", "[account]", str(err.get("message", "")))[:160]
+    return f" ({text}: {message})" if text or message else ""
+
 class NotConfigured(Exception):
     pass
 
@@ -68,7 +81,8 @@ class Api:
             with self.opener(req, timeout=60) as r:
                 payload = r.read()
         except urllib.error.HTTPError as exc:
-            raise RuntimeError(f"Google API HTTP {exc.code} for {method} {url.split('?')[0].rsplit('/', 2)[-2]}") from None
+            raise RuntimeError(f"Google API HTTP {exc.code} for {method} {url.split('?')[0].rsplit('/', 2)[-2]}"
+                               f"{_google_reason(exc)}") from None
         return payload if raw else (json.loads(payload) if payload else {})
 
 
