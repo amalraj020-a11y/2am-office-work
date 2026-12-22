@@ -31,7 +31,12 @@ def verify(code: str, tests: list[dict]) -> list[dict]:
     for index, test in enumerate(tests, 1):
         out, err, rc = run_python(code, test["input"])
         ok = rc == 0 and _norm(out) == _norm(test["output"])
-        report.append({"test": index, "passed": ok, "returncode": rc, "stderr": err if not ok else ""})
+        row = {"test": index, "passed": ok, "returncode": rc, "stderr": err if not ok else ""}
+        if not ok:
+            # Without the input, expected and actual output the model cannot tell what to fix,
+            # and a wrong catalog test is invisible in the logs.
+            row.update({"input": test["input"][:400], "expected": test["output"][:400], "got": (out or "")[:400]})
+        report.append(row)
     return report
 
 
@@ -94,7 +99,7 @@ class Department(BaseDepartment):
                     break
             ctx.log.warn(f"attempt {attempt} failed verification", {"report": report})
             messages += [{"role": "assistant", "content": raw},
-                         {"role": "user", "content": "Your solution failed these checks: " + json.dumps(report)[:1200] +
+                         {"role": "user", "content": "Your solution failed these checks: " + json.dumps(report)[:2400] +
                           " Fix it and return the JSON object only."}]
         else:
             return DeptResult("FAILED", f"No verified solution for {task['slug']} after repair attempt.", {"tests": report})

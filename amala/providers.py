@@ -219,7 +219,9 @@ class Chain:
             try:
                 text = provider.call(messages, self.transport)
                 if not text or not text.strip():
-                    raise ProviderError("bad_response", "empty response")
+                    # Reasoning models (e.g. Groq gpt-oss) sometimes return empty content once;
+                    # retry it like a transient error before moving on to the next provider.
+                    raise ProviderError("transient", "empty response")
                 self._note(provider, "ok", attempt=attempt + 1)
                 return text
             except HttpError as http:
@@ -227,6 +229,8 @@ class Chain:
             except ProviderError as perr:
                 error = perr
             limit = 1 if str(error) == "timeout" else self.max_transient_retries  # a hung provider is retried once only
+            if str(error) == "empty response":
+                limit = 1  # one retry for empty output, then fall through to the next provider
             if error.kind == "transient" and attempt < limit:
                 wait = min(error.retry_after or (2 ** attempt) * 2, 30)
                 self._note(provider, f"retry:{error.kind}:{redact(error)}", attempt=attempt + 1, wait=wait)
