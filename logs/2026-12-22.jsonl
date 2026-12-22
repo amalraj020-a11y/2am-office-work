@@ -68,3 +68,10 @@
 {"ts": "2026-12-22T05:23:35+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-22T10:53:35.470884+05:30 IST: 2 due slot(s): bizdev_am:2026-12-22, localweb_am:2026-12-22", "data": null}
 {"ts": "2026-12-22T05:23:35+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-22: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-22T05:23:35+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T05:40:51+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-22T11:10:51.227543+05:30 IST: 3 due slot(s): bizdev_am:2026-12-22, localweb_am:2026-12-22, app_dev:2026-12-22", "data": null}
+{"ts": "2026-12-22T05:40:51+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T05:40:51+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-22: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-22T05:40:51+00:00", "job": "6a9b43c7171c", "level": "INFO", "msg": "START app_dev slot=2026-12-22T11:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-22T05:42:51+00:00", "job": "6a9b43c7171c", "level": "WARN", "msg": "app build failed checks: ['model: JSONDecodeError']", "data": null}
+{"ts": "2026-12-22T05:42:51+00:00", "job": "6a9b43c7171c", "level": "INFO", "msg": "END app_dev status=FAILED provider=gemini :: Prototype did not pass its checks (model: JSONDecodeError); nothing published.", "data": null}
+{"ts": "2026-12-22T05:42:51+00:00", "job": null, "level": "INFO", "msg": "session report localweb_am:2026-12-22: NOT_CONFIGURED (missing secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, REPORT_EMAIL_TO)", "data": null}
