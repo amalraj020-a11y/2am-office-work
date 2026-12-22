@@ -863,6 +863,150 @@
    "title": "These are the Copilot skills GitHub employees use every day",
    "first_seen": "2026-12-22",
    "report": "2026-12-22"
+  },
+  "r174d15656c": {
+   "url": "https://github.com/lymvista/DeskDive",
+   "title": "lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, D",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "raeb6ccc70b": {
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r4797b5d605": {
+   "url": "https://blog.cloudflare.com/autonomous-waf/",
+   "title": "Introducing Autonomous WAF: The attack is in the pattern",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "rb5afa8bb80": {
+   "url": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
+   "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r11bf9d381e": {
+   "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.4",
+   "title": "n8n-io/n8n n8n@3.7.4",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "rfa98f28eb7": {
+   "url": "https://github.com/biomklfasery/decepticon",
+   "title": "biomklfasery/decepticon: decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with La",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r27dcee7b0d": {
+   "url": "https://github.com/rustyardorg/rustyard",
+   "title": "rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agent",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r1e902b4c8e": {
+   "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
+   "title": "vitejs/vite v8.4.5",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r33574f69e7": {
+   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r35bdac8c8c": {
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r34d40a7d42": {
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "title": "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the ",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r433a2deb9b": {
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "ref55180e2a": {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+   "title": "langchain-ai/langgraph langgraph==1.3.6",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "rc0efd3bb69": {
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r79405cc53c": {
+   "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+   "title": "How we built UDP flood protection for Cloudflare Realtime",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r06f10f3e67": {
+   "url": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
+   "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "rfa34e6721e": {
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0",
+   "title": "All-Hands-AI/OpenHands v1.58.0",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r03da5e1a82": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform - ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "rdbd5e94701": {
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "title": "What if your data analytics agent can learn in between requests?",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "rdac9a60bb2": {
+   "url": "https://news.ycombinator.com/item?id=50934336",
+   "title": "Ask HN: Do you notice any change in the quality of software around you?",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r5d22a5e8a6": {
+   "url": "https://huggingface.co/apple/FLiTo",
+   "title": "apple/FLiTo (model)",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r28d968d7b7": {
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "title": "Opening an OpenAI Office in Canada",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "rcf6d5288e3": {
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
+  },
+  "r02695a13cd": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "title": "CVE-2026-145459: Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability",
+   "first_seen": "2026-12-23",
+   "report": "2026-12-23"
   }
  },
  "reports": [
@@ -906,6 +1050,13 @@
    "items": 24,
    "ideas": 6,
    "top_idea": "LocalBiz AI Builder",
+   "complete": true
+  },
+  {
+   "date": "2026-12-23",
+   "items": 24,
+   "ideas": 7,
+   "top_idea": "Local AI Model Tuner CLI",
    "complete": true
   }
  ]
