@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-22T23:25:20+00:00",
-  "checked_at_ist": "2026-12-23T04:55:20.096187+05:30",
+  "checked_at": "2026-12-22T23:31:27+00:00",
+  "checked_at_ist": "2026-12-23T05:01:27.098797+05:30",
   "status": "HEALTHY",
   "issues": [],
-  "jobs_last_26h": 15,
+  "jobs_last_26h": 14,
   "next_slots": [
     "bizdev_am 2026-12-23T09:00:00+05:30",
     "localweb_am 2026-12-23T10:00:00+05:30",
