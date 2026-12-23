@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-23T23:20:12+00:00",
-  "checked_at_ist": "2026-12-24T04:50:12.370796+05:30",
+  "checked_at": "2026-12-23T23:37:18+00:00",
+  "checked_at_ist": "2026-12-24T05:07:18.165598+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -23,7 +23,7 @@
       "detail": "groq blocked until 2026-12-24T03:37:24+00:00: quota/credit exhausted (HTTP 429)"
     }
   ],
-  "jobs_last_26h": 15,
+  "jobs_last_26h": 14,
   "next_slots": [
     "bizdev_am 2026-12-24T09:00:00+05:30",
     "localweb_am 2026-12-24T10:00:00+05:30",
