@@ -14,16 +14,21 @@
    "Raj-max-pixal/Nanjil": "2026-12-17T20:41:05.754259+00:00",
    "Raj-max-pixal/PromiseOs": "2026-12-20T06:36:24.527129+00:00",
    "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/Raj-portfolio": "2026-12-23T06:41:25.682439+00:00",
    "Raj-max-pixal/Rajasaranya-3d-portfolio": "2026-12-20T06:36:24.527129+00:00",
    "Raj-max-pixal/Rebound": "2026-12-21T06:38:52.172628+00:00",
    "Raj-max-pixal/Saarthi-Voice": "2026-12-20T06:36:24.527129+00:00",
+   "Raj-max-pixal/Stadiummind-AI": "2026-12-23T06:41:25.682439+00:00",
    "Raj-max-pixal/cybernetic-horizon": "2026-12-21T06:38:52.172628+00:00",
    "Raj-max-pixal/daily-leetcode": "2026-12-20T06:36:24.527129+00:00",
+   "Raj-max-pixal/felicityblueish": "2026-12-23T06:41:25.682439+00:00",
    "Raj-max-pixal/firewatch-ai-nasa": "2026-12-19T06:45:06.468772+00:00",
+   "Raj-max-pixal/hackerrank-solutions": "2026-12-23T06:41:25.682439+00:00",
    "Raj-max-pixal/multimax": "2026-12-22T06:32:48.644498+00:00",
    "Raj-max-pixal/multimax-ai-hub": "2026-12-17T20:41:05.754259+00:00",
    "Raj-max-pixal/night-shift-burndown-crew": "2026-12-17T20:41:05.754259+00:00",
    "Raj-max-pixal/skills-introduction": "2026-12-22T06:32:48.644498+00:00",
+   "Raj-max-pixal/taraazu-agent": "2026-12-23T06:41:25.682439+00:00",
    "Raj-max-pixal/taraazu-home": "2026-12-22T06:32:48.644498+00:00",
    "Raj-max-pixal/virtual-retail-database-design": "2026-12-20T06:36:24.527129+00:00"
   },
@@ -633,6 +638,14 @@
    "severity": "high",
    "shift": "night",
    "title": "(withheld)"
+  },
+  "f44582a372e": {
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "repo": "Raj-max-pixal/Raj-portfolio",
+   "severity": "high",
+   "shift": "day",
+   "title": "Recent critical advisory/KEV GHSA-p4f5-76q4-ffq7 affects vite"
   },
   "f44857c657f": {
    "first_seen": "2026-12-18",
