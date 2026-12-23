@@ -126,6 +126,15 @@
    "severity": "medium",
    "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
   },
+  "f0b33a73719": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:flatted",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency flatted==3.3.3 (npm): GHSA-25h7-pfq9-p65f, GHSA-rf6f-7fwh-wjgh"
+  },
   "f0c2200e06a": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -252,6 +261,15 @@
    "severity": "medium",
    "title": "Vulnerable dependency semver==7.7.4 (npm): GHSA-rfgr-cjwv-66j6"
   },
+  "f18c625c7c0": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "low",
+   "title": "No automated tests found"
+  },
   "f18dbb51b61": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -279,6 +297,15 @@
    "severity": "medium",
    "title": "Broken local reference: /projects/maxie.png"
   },
+  "f1bb996aeff": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:cross-spawn",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
+  },
   "f1c0ccb11d6": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -287,6 +314,15 @@
    "repo": "Raj-max-pixal/Nanjil",
    "severity": "medium",
    "title": "Broken local reference: flutter_bootstrap.js"
+  },
+  "f1de1b2f19c": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:browserslist",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency browserslist==4.28.1 (npm): GHSA-73wf-gq98-2v4g, GHSA-c83g-rgw3-j3cx"
   },
   "f1e35cc8ec9": {
    "first_seen": "2026-12-18",
@@ -369,6 +405,15 @@
    "severity": "medium",
    "title": "Vulnerable dependency mongodb==6.8.0 (npm): GHSA-c5cf-gf4q-92vj, GHSA-qmhq-mh7j-xr7c"
   },
+  "f256ca5a745": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "",
+   "repo": "Raj-max-pixal/TIC-TAC-TOE",
+   "severity": "low",
+   "title": "No automated tests found"
+  },
   "f262483fd90": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -377,6 +422,15 @@
    "repo": "Raj-max-pixal/Maxie",
    "severity": "medium",
    "title": "Vulnerable dependency js-yaml==4.3.0 (npm): GHSA-2883-xcg3-v3hh, GHSA-5p4m-2wfm-xmqj"
+  },
+  "f26b6079c43": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:@babel/core",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency @babel/core==7.28.5 (npm): GHSA-4x5r-pxfx-6jf8"
   },
   "f271274dd87": {
    "first_seen": "2026-12-22",
@@ -612,6 +666,15 @@
    "severity": "medium",
    "title": "Broken local reference: styles.css"
   },
+  "f4d3ca0e5dd": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:source-map-js",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency source-map-js==1.2.1 (npm): GHSA-68fv-2mgg-jv7q"
+  },
   "f4d6d90b393": {
    "first_seen": "2026-12-22",
    "issue": null,
@@ -620,6 +683,15 @@
    "repo": "Raj-max-pixal/studybuddy-ai-qwen",
    "severity": "low",
    "title": "No automated tests found"
+  },
+  "f4efcbac4d5": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:@humanfs/node",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency @humanfs/node==0.16.7 (npm): GHSA-p498-v437-472g"
   },
   "f4f1e70e160": {
    "first_seen": "2026-12-19",
@@ -684,6 +756,15 @@
    "severity": "medium",
    "title": "Vulnerable dependency Flask==3.1.0 (PyPI): GHSA-4grg-w6v8-c28g, GHSA-68rp-wp8r-4726, PYSEC-2026-1377, PYSEC-2026-2151"
   },
+  "f56a3182dd3": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:baseline-browser-mapping",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency baseline-browser-mapping==2.9.14 (npm): GHSA-w5vr-8v7q-w6rv"
+  },
   "f57596fae37": {
    "first_seen": "2026-12-20",
    "issue": null,
@@ -728,6 +809,15 @@
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "title": "Broken local reference: /_next/static/chunks/4bd1b696-1962bfe149af46cd.js"
+  },
+  "f5c184f6f58": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "docs/demos/_canary/index.html",
+   "repo": "amalraj020-a11y/2am-office-work",
+   "severity": "medium",
+   "title": "Page has no viewport meta tag (not mobile-responsive)"
   },
   "f5c1c6942e0": {
    "first_seen": "2026-12-18",
@@ -819,6 +909,15 @@
    "severity": "low",
    "title": "No automated tests found"
   },
+  "f621d940c1f": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:semver",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency semver==6.3.1 (npm): GHSA-rfgr-cjwv-66j6"
+  },
   "f629e8cf0bd": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -836,6 +935,15 @@
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
    "title": "Vulnerable dependency baseline-browser-mapping==2.10.41 (npm): GHSA-w5vr-8v7q-w6rv"
+  },
+  "f6471411a82": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:rollup",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency rollup==4.55.1 (npm): GHSA-mw96-cpmx-2vgc"
   },
   "f64c6fb3970": {
    "first_seen": "2026-12-18",
@@ -909,6 +1017,15 @@
    "severity": "medium",
    "title": "Vulnerable dependency source-map-js==1.2.1 (npm): GHSA-68fv-2mgg-jv7q"
   },
+  "f6c5cd1e9ac": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:minimatch",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency minimatch==3.1.2 (npm): GHSA-23c5-xmqv-rm74, GHSA-3ppc-4f35-3m26, GHSA-7r86-cg39-jmmj"
+  },
   "f6ca2dfd79a": {
    "first_seen": "2026-12-22",
    "issue": null,
@@ -980,6 +1097,15 @@
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "title": "Broken local reference: /_next/static/chunks/281-d9e75cad907674cf.js"
+  },
+  "f7063267786": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "",
+   "repo": "Raj-max-pixal/Tempimax",
+   "severity": "low",
+   "title": "No automated tests found"
   },
   "f7194c1cece": {
    "first_seen": "2026-12-20",
@@ -1088,6 +1214,15 @@
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
    "title": "Vulnerable dependency @modelcontextprotocol/sdk==1.29.0 (npm): GHSA-22jm-h49p-29qw, GHSA-46jr-4wx8-v453, GHSA-6prh-2h8m-c8cw, GHSA-6qxp-vccf-f47h, GHSA-f897-62hf-6gxq"
+  },
+  "f7dcf5570d5": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "Temperature-Converter-main/temperature converter/index.html",
+   "repo": "Raj-max-pixal/Tempimax",
+   "severity": "medium",
+   "title": "Broken local reference: index.js"
   },
   "f7f84fed763": {
    "first_seen": "2026-12-18",
@@ -1395,6 +1530,15 @@
    "severity": "low",
    "title": "No automated tests found"
   },
+  "fa1a06d7159": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "",
+   "repo": "Raj-max-pixal/Premium-calculator",
+   "severity": "low",
+   "title": "No automated tests found"
+  },
   "fa2e090ff78": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -1412,6 +1556,24 @@
    "repo": "Raj-max-pixal/Rebound",
    "severity": "medium",
    "title": "Vulnerable dependency glob==7.2.3 (npm): GHSA-c6wh-w8c3-cv3g"
+  },
+  "fa3ec103612": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "Temperature-Converter-main/temperature converter/index.html",
+   "repo": "Raj-max-pixal/Tempimax",
+   "severity": "medium",
+   "title": "Broken local reference: GPT_Image_1_temperature_convertor_the_text_should_display_in_b_0.png"
+  },
+  "fa40273b3be": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:zod",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency zod==4.3.5 (npm): GHSA-mrhx-c7xc-m3w5"
   },
   "fa43466885b": {
    "first_seen": "2026-12-19",
@@ -1620,6 +1782,15 @@
    "severity": "high",
    "title": "Vulnerable dependency brace-expansion==5.0.9 (npm)"
   },
+  "fc3145dc71e": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:vite",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency vite==7.3.1 (npm): GHSA-4w7w-66w2-5vf9, GHSA-587h-7wmj-h5pm, GHSA-698v-4r3x-3vcv, GHSA-9jrq-w75r-8gcw, GHSA-fx2h-pf6j-xcff"
+  },
   "fc31701a67f": {
    "first_seen": "2026-12-20",
    "issue": null,
@@ -1664,6 +1835,33 @@
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
    "title": "No automated tests found"
+  },
+  "fc83f087afc": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:nanoid",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency nanoid==3.3.11 (npm): GHSA-28wg-ghj8-5hjv, GHSA-2v37-7h3g-55p8, GHSA-xwg4-73v4-xw9w"
+  },
+  "fc8c497c5c8": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:postcss",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency postcss==8.5.6 (npm): GHSA-6g55-p6wh-862q, GHSA-fxqj-rqcc-2cmp, GHSA-qx2v-qp2m-jg93, GHSA-r28c-9q8g-f849"
+  },
+  "fca04bf9ff9": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:ajv",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency ajv==6.12.6 (npm): GHSA-2g4f-4pwh-qvx6"
   },
   "fca4515669c": {
    "first_seen": "2026-12-18",
@@ -1782,6 +1980,15 @@
    "severity": "medium",
    "title": "Vulnerable dependency body-parser==2.2.2 (npm): GHSA-27r3-jxmh-p828, GHSA-v422-hmwv-36x6"
   },
+  "fdac29fa129": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:brace-expansion",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency brace-expansion==1.1.12 (npm): GHSA-3jxr-9vmj-r5cp, GHSA-6j4f-fj2g-mc7p, GHSA-f886-m6hf-6m8v, GHSA-mh99-v99m-4gvg, GHSA-q2hr-2g5m-vwhr"
+  },
   "fdacad3faea": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -1827,6 +2034,15 @@
    "severity": "medium",
    "title": "Vulnerable dependency baseline-browser-mapping==2.10.34 (npm): GHSA-w5vr-8v7q-w6rv"
   },
+  "fe52c97a014": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:picomatch",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency picomatch==4.0.3 (npm): GHSA-3v7f-55p6-f55p, GHSA-c2c7-rcm5-vvqj"
+  },
   "fe64ba5ac64": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -1862,6 +2078,15 @@
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
    "title": "Vulnerable dependency websocket-driver==0.7.5 (npm): GHSA-7487-9gcw-9w8w, GHSA-9g4r-f5gq-qjrr, GHSA-c4gv-fww2-jp3r, GHSA-j7r2-xppq-m353, GHSA-mxfr-rg9v-vp3c"
+  },
+  "fe80a1f422b": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "",
+   "repo": "Raj-max-pixal/Premium-calculator",
+   "severity": "low",
+   "title": "No .gitignore"
   },
   "febb6d2008b": {
    "first_seen": "2026-12-18",
@@ -1971,6 +2196,24 @@
    "severity": "medium",
    "title": "Vulnerable dependency re2js==2.8.6 (npm): GHSA-gg6h-894w-4m9c"
   },
+  "ffc435617e5": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "",
+   "repo": "Raj-max-pixal/Tempimax",
+   "severity": "low",
+   "title": "No .gitignore"
+  },
+  "ffd165524de": {
+   "first_seen": "2026-12-23",
+   "issue": null,
+   "last_seen": "2026-12-23",
+   "path": "npm:js-yaml",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "title": "Vulnerable dependency js-yaml==4.1.1 (npm): GHSA-2883-xcg3-v3hh, GHSA-52cp-r559-cp3m, GHSA-5p4m-2wfm-xmqj, GHSA-h67p-54hq-rp68"
+  },
   "ffd7ffc4e06": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -1982,6 +2225,7 @@
   }
  },
  "last_inspected": {
+  "Raj-max-pixal/AnimeVerse-": "2026-12-23",
   "Raj-max-pixal/CareerForge-AI": "2026-12-22",
   "Raj-max-pixal/Cleanweather": "2026-12-18",
   "Raj-max-pixal/CyberTrace-AI": "2026-12-20",
@@ -1994,6 +2238,7 @@
   "Raj-max-pixal/Maxie": "2026-12-19",
   "Raj-max-pixal/MultiStore": "2026-12-18",
   "Raj-max-pixal/Nanjil": "2026-12-18",
+  "Raj-max-pixal/Premium-calculator": "2026-12-23",
   "Raj-max-pixal/PromiseOs": "2026-12-19",
   "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-18",
   "Raj-max-pixal/Raj-portfolio": "2026-12-21",
@@ -2001,6 +2246,8 @@
   "Raj-max-pixal/Rebound": "2026-12-19",
   "Raj-max-pixal/Saarthi-Voice": "2026-12-18",
   "Raj-max-pixal/Stadiummind-AI": "2026-12-21",
+  "Raj-max-pixal/TIC-TAC-TOE": "2026-12-23",
+  "Raj-max-pixal/Tempimax": "2026-12-23",
   "Raj-max-pixal/cybernetic-horizon": "2026-12-21",
   "Raj-max-pixal/daily-leetcode": "2026-12-19",
   "Raj-max-pixal/ecomind-ai": "2026-12-22",
@@ -2008,6 +2255,7 @@
   "Raj-max-pixal/firewatch-ai-nasa": "2026-12-18",
   "Raj-max-pixal/hackerrank-solutions": "2026-12-21",
   "Raj-max-pixal/janvoice-ai": "2026-12-21",
+  "Raj-max-pixal/multiflix": "2026-12-23",
   "Raj-max-pixal/multimax": "2026-12-20",
   "Raj-max-pixal/multimax-ai-hub": "2026-12-18",
   "Raj-max-pixal/multimax.food": "2026-12-22",
@@ -2017,6 +2265,6 @@
   "Raj-max-pixal/taraazu-agent": "2026-12-22",
   "Raj-max-pixal/virtual-retail-database-design": "2026-12-19",
   "Raj-max-pixal/votemate-ai": "2026-12-22",
-  "amalraj020-a11y/2am-office-work": "2026-12-18"
+  "amalraj020-a11y/2am-office-work": "2026-12-23"
  }
 }
