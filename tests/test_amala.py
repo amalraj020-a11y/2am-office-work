@@ -422,6 +422,20 @@ class ReportHealthTests(Base):
         self.assertEqual(print_order, sorted(print_order))
         self.assertIn("ai_research summary", mails[0][1]); self.assertIn("app_dev summary", mails[0][1])
 
+    def test_office_section_judges_the_latest_run_not_old_or_test_runs(self):
+        from amala import office_report
+        def run(name, path, at, conclusion, event="schedule"):
+            return {"name": name, "path": path, "created_at": f"2026-12-17T{at}:00Z", "status": "completed" if conclusion else "in_progress",
+                    "conclusion": conclusion, "event": event, "html_url": f"https://x/{at}"}
+        def section(*runs):
+            get = lambda path: [] if "/commits" in path else {"workflow_runs": list(runs)}
+            lines, bad = office_report.repo_section("r", "R", utc("2026-12-17T00:00:00+00:00"), get)
+            return "\n".join(lines), bad
+        text, bad = section(run("Old name", "a.yml", "01:00", "failure"), run("New name", "a.yml", "02:00", "success"), run("Test", "t.yml", "03:00", "failure", "push"))
+        self.assertEqual(bad, 0); self.assertIn("New name: done, last at 7:30 AM (1 earlier try failed, fixed since)", text); self.assertNotIn("Test", text)
+        text, bad = section(run("W", "a.yml", "01:00", "success"), run("W", "a.yml", "02:00", "failure"), run("W", "a.yml", "03:00", None))
+        self.assertEqual(bad, 1); self.assertIn("NOT DONE - the last run failed at 7:30 AM: https://x/02:00", text)
+
     def test_session_report_sent_55_minutes_after_slot_only(self):
         now0 = utc("2026-12-17T19:35:00+00:00")
         self.state.claim(job_key="hackerrank:2026-12-18", department="hackerrank", scheduled_at="2026-12-17T19:30:00+00:00",

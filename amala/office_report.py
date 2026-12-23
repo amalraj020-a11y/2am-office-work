@@ -39,16 +39,25 @@ def repo_section(repo: str, title: str, since: dt.datetime, get=github_get) -> t
         return [f"{head}: COULD NOT CHECK ({type(exc).__name__})", ""], 1
     flows: dict[str, list[dict]] = {}
     for run in sorted(runs, key=lambda r: r["created_at"]):
-        if run["name"] not in IGNORED_WORKFLOWS and run.get("conclusion") not in ("skipped", "cancelled"):
-            flows.setdefault(run["name"], []).append(run)
-    failing = [name for name, rs in flows.items() if rs[-1].get("conclusion") in ("failure", "timed_out", "startup_failure")]
+        # Runs started by a code push are builds and experiments, not Amala's daily work. Group by file: names change, files do not.
+        if run["name"] not in IGNORED_WORKFLOWS and run.get("event") != "push" and run.get("conclusion") not in ("skipped", "cancelled"):
+            flows.setdefault(run.get("path") or run["name"], []).append(run)
+    bad = ("failure", "timed_out", "startup_failure")
+    finished = {key: [r for r in rs if r.get("status") == "completed"] for key, rs in flows.items()}
+    failing = [key for key, rs in finished.items() if rs and rs[-1].get("conclusion") in bad]
     word = "NO RUNS FOUND" if not flows else "NEEDS ATTENTION" if failing else "OK"
     lines = [f"{head}: {word}"]
-    for name, rs in flows.items():
-        ok = sum(r.get("conclusion") == "success" for r in rs)
-        running = sum(r.get("status") != "completed" for r in rs)
-        parts = [f"{ok} worked", f"{len(rs) - ok - running} failed"] + ([f"{running} still running"] if running else [])
-        lines.append(f"   {name}: {', '.join(parts)}; last at {_clock(rs[-1]['created_at'])}" + (f" - {rs[-1]['html_url']}" if name in failing else ""))
+    for key, rs in flows.items():
+        done, last = finished[key], rs[-1]
+        missed = sum(r.get("conclusion") in bad for r in done)
+        if key in failing:
+            text = f"NOT DONE - the last run failed at {_clock(done[-1]['created_at'])}: {done[-1]['html_url']}"
+        elif not done:
+            text = f"still running since {_clock(last['created_at'])}"
+        else:
+            text = f"done, last at {_clock(done[-1]['created_at'])}" + (f" ({missed} earlier {'try' if missed == 1 else 'tries'} failed, fixed since)" if missed else "")
+            text += "; another run is in progress" if last.get("status") != "completed" else ""
+        lines.append(f"   {last['name']}: {text}")
     titles = list(dict.fromkeys(c["commit"]["message"].splitlines()[0][:110] for c in commits))
     if titles:
         lines.append("   Saved work:")
