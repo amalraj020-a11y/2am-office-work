@@ -400,3 +400,10 @@
 {"ts": "2026-12-23T21:37:22+00:00", "job": "0f5b07227639", "level": "INFO", "msg": "batch 1: 6/6 items validated", "data": null}
 {"ts": "2026-12-23T21:37:24+00:00", "job": "0f5b07227639", "level": "INFO", "msg": "batch 2: 6/6 items validated", "data": null}
 {"ts": "2026-12-23T21:37:24+00:00", "job": "0f5b07227639", "level": "INFO", "msg": "END ai_research status=BLOCKED provider=groq :: all AI providers unavailable: gemini:skipped:circuit_open(quota until 2026-12-23T22:45:27+00:00); gemini:skipped:circuit_open(quota until 2026-12-23T22:45:27+00:00); groq:ok; gemini:skipped:circuit_open(quota until 2026-12-23T22:45:27+00:00); gemini:skipped:circuit_open(quota until 2026-12-23T22:45:", "data": null}
+{"ts": "2026-12-23T21:54:12+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-24T03:24:12.315076+05:30 IST: 6 due slot(s): localweb_pm:2026-12-23, web_dev:2026-12-23, cyber_night:2026-12-24, hackerrank:2026-12-24, report_am:2026-12-24, ai_research:2026-12-24", "data": null}
+{"ts": "2026-12-23T21:54:12+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-23: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-23T21:54:12+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-23: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-23T21:54:12+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-24: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-23T21:54:12+00:00", "job": null, "level": "INFO", "msg": "skip hackerrank:2026-12-24: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-23T21:54:12+00:00", "job": null, "level": "INFO", "msg": "skip report_am:2026-12-24: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-23T21:54:12+00:00", "job": null, "level": "INFO", "msg": "skip ai_research:2026-12-24: already done, locked or retry not yet due", "data": null}
