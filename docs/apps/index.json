@@ -99,6 +99,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "local-ai-model-tuner-cli-eac611",
+   "name": "Local AI Model Tuner CLI",
+   "tagline": "Inspect hardware, select optimal local models, and auto-tune Ollama parameters instantly.",
+   "idea_key": "Local AI Model Tuner CLI|Setting up optimized, uncensored local AI models across varied hardware is tedio",
+   "idea_title": "Local AI Model Tuner CLI",
+   "built_on": "2026-12-23",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
