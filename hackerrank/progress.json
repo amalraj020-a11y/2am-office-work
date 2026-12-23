@@ -59,6 +59,21 @@
       "model": "gemini-3.5-flash-lite",
       "solution_path": "solutions/python/hackerrank-mini-max-sum.py",
       "job_key": "hackerrank:2026-12-23"
+    },
+    {
+      "slug": "time-conversion",
+      "title": "Time Conversion",
+      "url": "https://www.hackerrank.com/challenges/time-conversion/problem",
+      "date_ist": "2026-12-24",
+      "language": "python",
+      "verified_locally": true,
+      "tests_passed": 3,
+      "submission_status": "NOT_SUBMITTED",
+      "accepted_on_platform": false,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "solution_path": "solutions/python/hackerrank-time-conversion.py",
+      "job_key": "hackerrank:2026-12-24"
     }
   ]
 }
