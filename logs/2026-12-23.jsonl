@@ -274,3 +274,9 @@
 {"ts": "2026-12-23T16:09:45+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-23: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-23T16:26:56+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-23T21:56:56.386250+05:30 IST: 1 due slot(s): bizdev_pm:2026-12-23", "data": null}
 {"ts": "2026-12-23T16:26:56+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-23: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-23T16:44:06+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-23T22:14:06.019794+05:30 IST: 2 due slot(s): bizdev_pm:2026-12-23, localweb_pm:2026-12-23", "data": null}
+{"ts": "2026-12-23T16:44:06+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-23: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-23T16:44:06+00:00", "job": "812b3a1326bd", "level": "INFO", "msg": "START localweb_pm slot=2026-12-23T22:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-23T16:46:13+00:00", "job": "812b3a1326bd", "level": "WARN", "msg": "discovery query failed: overpass unavailable: overpass-api.de:HTTP502, overpass.kumi.systems:HTTP504, maps.mail.ru:HTTP504", "data": null}
+{"ts": "2026-12-23T16:46:13+00:00", "job": "812b3a1326bd", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=0", "data": null}
+{"ts": "2026-12-23T16:46:29+00:00", "job": "812b3a1326bd", "level": "INFO", "msg": "END localweb_pm status=COMPLETED provider=groq :: 0 discovered, 0 verified, 3 demos built, 3 emails attempted, 3 accepted by provider.", "data": null}
