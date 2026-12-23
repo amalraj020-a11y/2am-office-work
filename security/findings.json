@@ -33,6 +33,7 @@
    "Raj-max-pixal/virtual-retail-database-design": "2026-12-20T06:36:24.527129+00:00"
   },
   "night": {
+   "Raj-max-pixal/AnimeVerse-": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/CareerForge-AI": "2026-12-22T18:37:36.473468+00:00",
    "Raj-max-pixal/Cleanweather": "2026-12-18T18:41:47.509150+00:00",
    "Raj-max-pixal/CyberTrace-AI": "2026-12-19T18:32:31.926703+00:00",
@@ -40,6 +41,7 @@
    "Raj-max-pixal/Drainage-PPT": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/Farmer-App": "2026-12-20T18:41:29.916945+00:00",
    "Raj-max-pixal/Grayveyard": "2026-12-17T20:40:04.493812+00:00",
+   "Raj-max-pixal/Indiaverse": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/Instagram-phishing": "2026-12-20T18:41:29.916945+00:00",
    "Raj-max-pixal/Lumi": "2026-12-18T18:41:47.509150+00:00",
    "Raj-max-pixal/Maxie": "2026-12-19T18:32:31.926703+00:00",
@@ -52,6 +54,8 @@
    "Raj-max-pixal/Rebound": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/Saarthi-Voice": "2026-12-18T20:07:46.438954+00:00",
    "Raj-max-pixal/Stadiummind-AI": "2026-12-21T18:45:08.950985+00:00",
+   "Raj-max-pixal/TIC-TAC-TOE": "2026-12-23T18:44:31.085209+00:00",
+   "Raj-max-pixal/Tempimax": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/cybernetic-horizon": "2026-12-20T18:41:29.916945+00:00",
    "Raj-max-pixal/daily-leetcode": "2026-12-18T20:07:46.438954+00:00",
    "Raj-max-pixal/ecomind-ai": "2026-12-22T18:37:36.473468+00:00",
@@ -59,6 +63,7 @@
    "Raj-max-pixal/firewatch-ai-nasa": "2026-12-18T18:41:47.509150+00:00",
    "Raj-max-pixal/hackerrank-solutions": "2026-12-20T18:41:29.916945+00:00",
    "Raj-max-pixal/janvoice-ai": "2026-12-21T18:45:08.950985+00:00",
+   "Raj-max-pixal/multiflix": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/multimax": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/multimax-ai-hub": "2026-12-17T20:40:04.493812+00:00",
    "Raj-max-pixal/multimax.food": "2026-12-22T18:37:36.473468+00:00",
@@ -190,6 +195,14 @@
    "severity": "low",
    "shift": "night",
    "title": "1 third-party action(s) not pinned to a commit SHA"
+  },
+  "f0b33a73719": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency flatted==3.3.3 (npm): GHSA-25h7-pfq9-p65f, GHSA-rf6f-7fwh-wjgh"
   },
   "f0b5e68b31a": {
    "first_seen": "2026-12-19",
@@ -335,6 +348,14 @@
    "shift": "night",
    "title": "Vulnerable dependency nanoid==3.3.15 (npm): GHSA-28wg-ghj8-5hjv, GHSA-2v37-7h3g-55p8"
   },
+  "f1bb996aeff": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
+  },
   "f1c5b457379": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -342,6 +363,14 @@
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f1de1b2f19c": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency browserslist==4.28.1 (npm): GHSA-73wf-gq98-2v4g, GHSA-c83g-rgw3-j3cx"
   },
   "f1f1960a5cd": {
    "first_seen": "2026-12-19",
@@ -423,6 +452,14 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "f26b6079c43": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "low",
+   "shift": "night",
+   "title": "Vulnerable dependency @babel/core==7.28.5 (npm): GHSA-4x5r-pxfx-6jf8"
+  },
   "f2834c5a265": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -438,6 +475,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency semver==7.8.5 (npm): GHSA-rfgr-cjwv-66j6"
+  },
+  "f2a0929f970": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency vite==7.3.1 (npm): GHSA-4w7w-66w2-5vf9, GHSA-587h-7wmj-h5pm, GHSA-698v-4r3x-3vcv, GHSA-9jrq-w75r-8gcw ..."
   },
   "f2c8f4e3188": {
    "first_seen": "2026-12-22",
@@ -478,6 +523,14 @@
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f312509697c": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
   },
   "f3173f9b7b0": {
    "first_seen": "2026-12-20",
@@ -534,6 +587,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
+  },
+  "f35c363c32c": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/Indiaverse",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
   },
   "f36f45e710e": {
    "first_seen": "2026-12-21",
@@ -711,6 +772,22 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "f4d3ca0e5dd": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency source-map-js==1.2.1 (npm): GHSA-68fv-2mgg-jv7q"
+  },
+  "f4efcbac4d5": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency @humanfs/node==0.16.7 (npm): GHSA-p498-v437-472g"
+  },
   "f4f1e70e160": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -775,6 +852,14 @@
    "shift": "night",
    "title": "Vulnerable dependency Flask==3.1.0 (PyPI): GHSA-4grg-w6v8-c28g, GHSA-68rp-wp8r-4726, PYSEC-2026-1377, PYSEC-2026-2151"
   },
+  "f56a3182dd3": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency baseline-browser-mapping==2.9.14 (npm): GHSA-w5vr-8v7q-w6rv"
+  },
   "f5774e3490d": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -823,6 +908,14 @@
    "shift": "night",
    "title": "Vulnerable dependency minimatch==9.0.9 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
   },
+  "f5f7b12bd44": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency brace-expansion==1.1.12 (npm): GHSA-3jxr-9vmj-r5cp, GHSA-6j4f-fj2g-mc7p, GHSA-f886-m6hf-6m8v, GHSA-mh99-v99m-4gvg ..."
+  },
   "f61ad74e80c": {
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
@@ -830,6 +923,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f621d940c1f": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency semver==6.3.1 (npm): GHSA-rfgr-cjwv-66j6"
   },
   "f6332317a7b": {
    "first_seen": "2026-12-18",
@@ -862,6 +963,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency baseline-browser-mapping==2.10.41 (npm): GHSA-w5vr-8v7q-w6rv"
+  },
+  "f6471411a82": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency rollup==4.55.1 (npm): GHSA-mw96-cpmx-2vgc"
   },
   "f652f13b660": {
    "first_seen": "2026-12-18",
@@ -911,6 +1020,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f6a039152c7": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/Tempimax",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
   "f6b97c536c2": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -926,6 +1043,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency source-map-js==1.2.1 (npm): GHSA-68fv-2mgg-jv7q"
+  },
+  "f6c5cd1e9ac": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency minimatch==3.1.2 (npm): GHSA-23c5-xmqv-rm74, GHSA-3ppc-4f35-3m26, GHSA-7r86-cg39-jmmj"
   },
   "f6ce1687bbf": {
    "first_seen": "2026-12-22",
@@ -958,6 +1083,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f6fa7557fd1": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "low",
+   "shift": "night",
+   "title": "Dependabot (automatic dependency updates) is not configured"
   },
   "f6fb3eb6f6f": {
    "first_seen": "2026-12-18",
@@ -1075,6 +1208,14 @@
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
    "repo": "Raj-max-pixal/felicityblueish",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f7c1b0d7740": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/TIC-TAC-TOE",
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
@@ -1311,6 +1452,14 @@
    "shift": "night",
    "title": "Vulnerable dependency glob==7.2.3 (npm): GHSA-c6wh-w8c3-cv3g"
   },
+  "fa40273b3be": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency zod==4.3.5 (npm): GHSA-mrhx-c7xc-m3w5"
+  },
   "fa62e988c1c": {
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
@@ -1511,6 +1660,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "fc6f10891de": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "(withheld)"
+  },
   "fc7daf0ebdf": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -1527,6 +1684,14 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "fc83f087afc": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency nanoid==3.3.11 (npm): GHSA-28wg-ghj8-5hjv, GHSA-2v37-7h3g-55p8, GHSA-xwg4-73v4-xw9w"
+  },
   "fc8526c730a": {
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
@@ -1534,6 +1699,22 @@
    "severity": "high",
    "shift": "night",
    "title": "(withheld)"
+  },
+  "fc8c497c5c8": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency postcss==8.5.6 (npm): GHSA-6g55-p6wh-862q, GHSA-fxqj-rqcc-2cmp, GHSA-qx2v-qp2m-jg93, GHSA-r28c-9q8g-f849"
+  },
+  "fca04bf9ff9": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency ajv==6.12.6 (npm): GHSA-2g4f-4pwh-qvx6"
   },
   "fca4515669c": {
    "first_seen": "2026-12-19",
@@ -1703,6 +1884,14 @@
    "shift": "night",
    "title": "Vulnerable dependency baseline-browser-mapping==2.10.34 (npm): GHSA-w5vr-8v7q-w6rv"
   },
+  "fe00ab3e0c9": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/AnimeVerse-",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
   "fe08b868bce": {
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -1734,6 +1923,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "fe52c97a014": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency picomatch==4.0.3 (npm): GHSA-3v7f-55p6-f55p, GHSA-c2c7-rcm5-vvqj"
   },
   "fe6d8fe33d1": {
    "first_seen": "2026-12-20",
@@ -1878,6 +2075,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency re2js==2.8.6 (npm): GHSA-gg6h-894w-4m9c"
+  },
+  "ffd165524de": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency js-yaml==4.1.1 (npm): GHSA-2883-xcg3-v3hh, GHSA-52cp-r559-cp3m, GHSA-5p4m-2wfm-xmqj, GHSA-h67p-54hq-rp68"
   },
   "ffd7ffc4e06": {
    "first_seen": "2026-12-20",
