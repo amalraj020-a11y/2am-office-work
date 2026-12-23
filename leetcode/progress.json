@@ -14,7 +14,10 @@
       "provider": "gemini",
       "model": "gemini-3.5-flash-lite",
       "solution_path": "solutions/python/leetcode-two-sum.py",
-      "job_key": "leetcode:2026-12-18"
+      "job_key": "leetcode:2026-12-18",
+      "day_number": 1,
+      "question_path": "leetcode-solution/day1-arrays/question.md",
+      "answer_path": "leetcode-solution/day1-arrays/answer.py"
     },
     {
       "slug": "valid-parentheses",
@@ -30,7 +33,10 @@
       "provider": "groq",
       "model": "openai/gpt-oss-20b",
       "solution_path": "solutions/python/leetcode-valid-parentheses.py",
-      "job_key": "leetcode:2026-12-19"
+      "job_key": "leetcode:2026-12-19",
+      "day_number": 2,
+      "question_path": "leetcode-solution/day2-stack/question.md",
+      "answer_path": "leetcode-solution/day2-stack/answer.py"
     },
     {
       "slug": "best-time-to-buy-and-sell-stock",
@@ -46,7 +52,10 @@
       "provider": "gemini",
       "model": "gemini-3.5-flash-lite",
       "solution_path": "solutions/python/leetcode-best-time-to-buy-and-sell-stock.py",
-      "job_key": "leetcode:2026-12-20"
+      "job_key": "leetcode:2026-12-20",
+      "day_number": 3,
+      "question_path": "leetcode-solution/day3-arrays/question.md",
+      "answer_path": "leetcode-solution/day3-arrays/answer.py"
     },
     {
       "slug": "contains-duplicate",
@@ -62,7 +71,10 @@
       "provider": "gemini",
       "model": "gemini-3.5-flash-lite",
       "solution_path": "solutions/python/leetcode-contains-duplicate.py",
-      "job_key": "leetcode:2026-12-21"
+      "job_key": "leetcode:2026-12-21",
+      "day_number": 4,
+      "question_path": "leetcode-solution/day4-hashing/question.md",
+      "answer_path": "leetcode-solution/day4-hashing/answer.py"
     },
     {
       "slug": "valid-anagram",
@@ -78,7 +90,29 @@
       "provider": "groq",
       "model": "openai/gpt-oss-20b",
       "solution_path": "solutions/python/leetcode-valid-anagram.py",
-      "job_key": "leetcode:2026-12-22"
+      "job_key": "leetcode:2026-12-22",
+      "day_number": 5,
+      "question_path": "leetcode-solution/day5-strings/question.md",
+      "answer_path": "leetcode-solution/day5-strings/answer.py"
+    },
+    {
+      "slug": "fizz-buzz",
+      "title": "Fizz Buzz",
+      "url": "https://leetcode.com/problems/fizz-buzz/",
+      "difficulty": "easy",
+      "date_ist": "2026-12-23",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 4,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "solution_path": "solutions/python/leetcode-fizz-buzz.py",
+      "day_number": 6,
+      "question_path": "leetcode-solution/day6-if-else/question.md",
+      "answer_path": "leetcode-solution/day6-if-else/answer.py",
+      "job_key": "leetcode:2026-12-23"
     }
   ]
 }
