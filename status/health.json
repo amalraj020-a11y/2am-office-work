@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T03:21:24+00:00",
-  "checked_at_ist": "2026-12-24T08:51:24.443287+05:30",
+  "checked_at": "2026-12-24T03:38:36+00:00",
+  "checked_at_ist": "2026-12-24T09:08:36.827844+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -21,19 +21,13 @@
       "type": "AI_PROVIDER_QUOTA",
       "job": null,
       "detail": "gemini blocked until 2026-12-24T06:46:58+00:00: quota/credit exhausted (HTTP 429)"
-    },
-    {
-      "severity": "warning",
-      "type": "AI_PROVIDER_QUOTA",
-      "job": null,
-      "detail": "groq blocked until 2026-12-24T03:37:24+00:00: quota/credit exhausted (HTTP 429)"
     }
   ],
-  "jobs_last_26h": 14,
+  "jobs_last_26h": 15,
   "next_slots": [
-    "bizdev_am 2026-12-24T09:00:00+05:30",
     "localweb_am 2026-12-24T10:00:00+05:30",
     "app_dev 2026-12-24T11:00:00+05:30",
-    "cyber_day 2026-12-24T12:00:00+05:30"
+    "cyber_day 2026-12-24T12:00:00+05:30",
+    "leetcode 2026-12-24T13:00:00+05:30"
   ]
 }
