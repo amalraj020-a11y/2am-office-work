@@ -113,6 +113,25 @@
       "question_path": "leetcode-solution/day6-if-else/question.md",
       "answer_path": "leetcode-solution/day6-if-else/answer.py",
       "job_key": "leetcode:2026-12-23"
+    },
+    {
+      "slug": "smallest-even-multiple",
+      "title": "Smallest Even Multiple",
+      "url": "https://leetcode.com/problems/smallest-even-multiple/",
+      "difficulty": "easy",
+      "date_ist": "2026-12-24",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 4,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "solution_path": "solutions/python/leetcode-smallest-even-multiple.py",
+      "day_number": 7,
+      "question_path": "leetcode-solution/day7-if-else/question.md",
+      "answer_path": "leetcode-solution/day7-if-else/answer.py",
+      "job_key": "leetcode:2026-12-24"
     }
   ]
 }
