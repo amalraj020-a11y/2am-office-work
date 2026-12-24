@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T15:24:40+00:00",
-  "checked_at_ist": "2026-12-24T20:54:40.369664+05:30",
+  "checked_at": "2026-12-24T15:41:57+00:00",
+  "checked_at_ist": "2026-12-24T21:11:57.107523+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -15,13 +15,19 @@
       "type": "JOB_BLOCKED",
       "job": "ai_research:2026-12-24",
       "detail": "all AI providers unavailable: gemini:retry:transient:server error (HTTP 503); gemini:retry:transient:server error (HTTP 503); gemini:failed:transient:server error (HTTP 503); gemini:ok; gemini:failed:quota:quota/credit exhausted (HTTP 429); gemini:skipped:circuit_open(quota until 2026-12-24T06:46:58+00:00); groq:skipped:circuit_open(quota until 2026-12-24T03:37:24+00:00); deepseek:skipped:paid_gate(AMALA_DEEPSEEK_FREE_OK!=1); openai:skipped:no_credentials; claude:skipped:no_credentials; ollama:failed:unavailable:network: URLError"
+    },
+    {
+      "severity": "warning",
+      "type": "AI_PROVIDER_QUOTA",
+      "job": null,
+      "detail": "gemini blocked until 2026-12-24T21:43:15+00:00: quota/credit exhausted (HTTP 429)"
     }
   ],
-  "jobs_last_26h": 14,
+  "jobs_last_26h": 15,
   "next_slots": [
-    "bizdev_pm 2026-12-24T21:00:00+05:30",
     "localweb_pm 2026-12-24T22:00:00+05:30",
     "web_dev 2026-12-24T23:00:00+05:30",
-    "cyber_night 2026-12-25T00:00:00+05:30"
+    "cyber_night 2026-12-25T00:00:00+05:30",
+    "hackerrank 2026-12-25T01:00:00+05:30"
   ]
 }

@@ -265,3 +265,7 @@
 {"ts": "2026-12-24T15:07:25+00:00", "job": null, "level": "INFO", "msg": "skip qa_maintenance:2026-12-24: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-24T15:24:40+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-24T20:54:40.369664+05:30 IST: 1 due slot(s): qa_maintenance:2026-12-24", "data": null}
 {"ts": "2026-12-24T15:24:40+00:00", "job": null, "level": "INFO", "msg": "skip qa_maintenance:2026-12-24: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-24T15:41:57+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-24T21:11:57.107523+05:30 IST: 1 due slot(s): bizdev_pm:2026-12-24", "data": null}
+{"ts": "2026-12-24T15:41:57+00:00", "job": "b9ada5afbd2e", "level": "INFO", "msg": "START bizdev_pm slot=2026-12-24T21:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-24T15:43:34+00:00", "job": "b9ada5afbd2e", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=7", "data": null}
+{"ts": "2026-12-24T15:44:47+00:00", "job": "b9ada5afbd2e", "level": "INFO", "msg": "END bizdev_pm status=COMPLETED provider=groq :: 7 discovered, 3 verified, 3 demos built, 3 emails attempted, 3 accepted by provider.", "data": null}
