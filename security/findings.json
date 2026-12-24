@@ -48,10 +48,12 @@
    "Raj-max-pixal/Grayveyard": "2026-12-17T20:40:04.493812+00:00",
    "Raj-max-pixal/Indiaverse": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/Instagram-phishing": "2026-12-20T18:41:29.916945+00:00",
+   "Raj-max-pixal/Kaval": "2026-12-24T18:34:06.062985+00:00",
    "Raj-max-pixal/Lumi": "2026-12-18T18:41:47.509150+00:00",
    "Raj-max-pixal/Maxie": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/MultiStore": "2026-12-18T18:41:47.509150+00:00",
    "Raj-max-pixal/Nanjil": "2026-12-17T20:40:04.493812+00:00",
+   "Raj-max-pixal/Premium-calculator": "2026-12-24T18:34:06.062985+00:00",
    "Raj-max-pixal/PromiseOs": "2026-12-18T20:07:46.438954+00:00",
    "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-17T20:40:04.493812+00:00",
    "Raj-max-pixal/Raj-portfolio": "2026-12-21T18:45:08.950985+00:00",
@@ -77,7 +79,10 @@
    "Raj-max-pixal/studybuddy-ai-qwen": "2026-12-21T18:45:08.950985+00:00",
    "Raj-max-pixal/taraazu-agent": "2026-12-22T18:37:36.473468+00:00",
    "Raj-max-pixal/virtual-retail-database-design": "2026-12-18T20:07:46.438954+00:00",
-   "Raj-max-pixal/votemate-ai": "2026-12-22T18:37:36.473468+00:00"
+   "Raj-max-pixal/votemate-ai": "2026-12-22T18:37:36.473468+00:00",
+   "amalraj020-a11y/2am-office-work": "2026-12-24T18:34:06.062985+00:00",
+   "amalraj020-a11y/3am-office-work": "2026-12-24T18:34:06.062985+00:00",
+   "amalraj020-a11y/automated-YT-operations": "2026-12-24T18:34:06.062985+00:00"
   }
  },
  "open": {
@@ -192,6 +197,14 @@
    "severity": "low",
    "shift": "night",
    "title": "2 third-party action(s) not pinned to a commit SHA"
+  },
+  "f0a4585febc": {
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "repo": "Raj-max-pixal/Premium-calculator",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
   },
   "f0a7c192c94": {
    "first_seen": "2026-12-18",
@@ -641,6 +654,14 @@
    "shift": "night",
    "title": "Vulnerable dependency next==15.3.4 (npm): GHSA-2464-fhr4-w9xw, GHSA-267c-6grr-h53f, GHSA-26hh-7cqf-hhc6, GHSA-2xp9-vwfh-vxw4 ..."
   },
+  "f37d22f948e": {
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "repo": "amalraj020-a11y/3am-office-work",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
   "f38cff3129b": {
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
@@ -809,6 +830,14 @@
    "shift": "night",
    "title": "Vulnerable dependency source-map-js==1.2.1 (npm): GHSA-68fv-2mgg-jv7q"
   },
+  "f4e3ce0edb2": {
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "repo": "amalraj020-a11y/3am-office-work",
+   "severity": "low",
+   "shift": "night",
+   "title": "Dependabot (automatic dependency updates) is not configured"
+  },
   "f4efcbac4d5": {
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
@@ -929,6 +958,14 @@
    "shift": "night",
    "title": "Vulnerable dependency app-builder-lib==24.13.3 (npm): GHSA-7g7r-gx96-252g"
   },
+  "f5d630d5694": {
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "repo": "Raj-max-pixal/Kaval",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
   "f5d93f3f199": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -1016,6 +1053,14 @@
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f66547f956d": {
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "repo": "amalraj020-a11y/automated-YT-operations",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
   },
   "f6680bc6baa": {
    "first_seen": "2026-12-18",
@@ -1117,6 +1162,14 @@
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
    "repo": "Raj-max-pixal/Saarthi-Voice",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f6f75a465b8": {
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "repo": "amalraj020-a11y/2am-office-work",
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
@@ -1905,6 +1958,14 @@
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
   },
+  "fdcec1597cd": {
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "repo": "amalraj020-a11y/automated-YT-operations",
+   "severity": "low",
+   "shift": "night",
+   "title": "Dependabot (automatic dependency updates) is not configured"
+  },
   "fdd92a8396e": {
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -2072,6 +2133,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
+  },
+  "ff229cde072": {
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "repo": "Raj-max-pixal/Kaval",
+   "severity": "low",
+   "shift": "night",
+   "title": "Dependabot (automatic dependency updates) is not configured"
   },
   "ff25da4b6d9": {
    "first_seen": "2026-12-22",
