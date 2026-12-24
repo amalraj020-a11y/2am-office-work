@@ -74,6 +74,21 @@
       "model": "openai/gpt-oss-20b",
       "solution_path": "solutions/python/hackerrank-time-conversion.py",
       "job_key": "hackerrank:2026-12-24"
+    },
+    {
+      "slug": "birthday-cake-candles",
+      "title": "Birthday Cake Candles",
+      "url": "https://www.hackerrank.com/challenges/birthday-cake-candles/problem",
+      "date_ist": "2026-12-25",
+      "language": "python",
+      "verified_locally": true,
+      "tests_passed": 3,
+      "submission_status": "NOT_SUBMITTED",
+      "accepted_on_platform": false,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "solution_path": "solutions/python/hackerrank-birthday-cake-candles.py",
+      "job_key": "hackerrank:2026-12-25"
     }
   ]
 }
