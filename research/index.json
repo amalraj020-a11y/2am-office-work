@@ -1007,6 +1007,150 @@
    "title": "CVE-2026-145459: Apple iOS and iPadOS - Apple iOS and iPadOS SQL Injection Vulnerability",
    "first_seen": "2026-12-23",
    "report": "2026-12-23"
+  },
+  "r3ac06279d1": {
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r47c8b33940": {
+   "url": "https://openai.com/index/animating-worlds",
+   "title": "Animating worlds",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r004b0485ea": {
+   "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r8e98687daf": {
+   "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.6",
+   "title": "n8n-io/n8n n8n@3.7.6",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r55013a39c2": {
+   "url": "https://github.com/aels/redcat",
+   "title": "aels/redcat: Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated ",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r0aca797c23": {
+   "url": "https://github.com/clipy-recorder/claude-code-screen-recorder",
+   "title": "clipy-recorder/claude-code-screen-recorder: Screen recorder for Claude Code: show Claude your screen and talk it through",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r9eab56637a": {
+   "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+   "title": "vitejs/vite v8.4.6",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r9385db998b": {
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "title": "Tell HN: Merry Christmas",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "re679d56111": {
+   "url": "https://github.com/pepedd864/open-remote",
+   "title": "pepedd864/open-remote: OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop with account-",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r31b0ca330b": {
+   "url": "https://github.com/codeWithNitish01/OpenUltron",
+   "title": "codeWithNitish01/OpenUltron: Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use y",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r2e81f23ff3": {
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "rd80f0a2b81": {
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r11af01232a": {
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "title": "A Sonnet for Another Machine",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r8c02d1a84f": {
+   "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+   "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r549ba796ce": {
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0",
+   "title": "All-Hands-AI/OpenHands v1.60.0",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r4cb3b36621": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "title": "CVE-2026-156442: Quantum CatDV - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r70e326e4e7": {
+   "url": "https://github.com/denoland/deno/releases/tag/v2.9.10",
+   "title": "denoland/deno v2.9.10",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "raf80048ce7": {
+   "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r034013e7bb": {
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B (model)",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "rb2314f97e6": {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "re16a47373d": {
+   "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+   "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r5cbba08229": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "title": "CVE-2026-156441: Quantum CatDV - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "r07797ec2f9": {
+   "url": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
+  },
+  "re892791bb9": {
+   "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+   "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF (model)",
+   "first_seen": "2026-12-25",
+   "report": "2026-12-25"
   }
  },
  "reports": [
@@ -1057,6 +1201,13 @@
    "items": 24,
    "ideas": 7,
    "top_idea": "Local AI Model Tuner CLI",
+   "complete": true
+  },
+  {
+   "date": "2026-12-25",
+   "items": 24,
+   "ideas": 7,
+   "top_idea": "ClaudeCode Screen Sync",
    "complete": true
   }
  ]
