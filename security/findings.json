@@ -7,6 +7,7 @@
    "Raj-max-pixal/Drainage-PPT": "2026-12-21T06:38:52.172628+00:00",
    "Raj-max-pixal/Farmer-App": "2026-12-22T06:32:48.644498+00:00",
    "Raj-max-pixal/Grayveyard": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/Indiaverse": "2026-12-24T06:30:53.275217+00:00",
    "Raj-max-pixal/Instagram-phishing": "2026-12-22T06:32:48.644498+00:00",
    "Raj-max-pixal/Lumi": "2026-12-19T06:45:06.468772+00:00",
    "Raj-max-pixal/Maxie": "2026-12-21T06:38:52.172628+00:00",
@@ -21,13 +22,17 @@
    "Raj-max-pixal/Stadiummind-AI": "2026-12-23T06:41:25.682439+00:00",
    "Raj-max-pixal/cybernetic-horizon": "2026-12-21T06:38:52.172628+00:00",
    "Raj-max-pixal/daily-leetcode": "2026-12-20T06:36:24.527129+00:00",
+   "Raj-max-pixal/ecomind-ai": "2026-12-24T06:30:53.275217+00:00",
    "Raj-max-pixal/felicityblueish": "2026-12-23T06:41:25.682439+00:00",
    "Raj-max-pixal/firewatch-ai-nasa": "2026-12-19T06:45:06.468772+00:00",
    "Raj-max-pixal/hackerrank-solutions": "2026-12-23T06:41:25.682439+00:00",
+   "Raj-max-pixal/janvoice-ai": "2026-12-24T06:30:53.275217+00:00",
    "Raj-max-pixal/multimax": "2026-12-22T06:32:48.644498+00:00",
    "Raj-max-pixal/multimax-ai-hub": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/multimax.food": "2026-12-24T06:30:53.275217+00:00",
    "Raj-max-pixal/night-shift-burndown-crew": "2026-12-17T20:41:05.754259+00:00",
    "Raj-max-pixal/skills-introduction": "2026-12-22T06:32:48.644498+00:00",
+   "Raj-max-pixal/studybuddy-ai-qwen": "2026-12-24T06:30:53.275217+00:00",
    "Raj-max-pixal/taraazu-agent": "2026-12-23T06:41:25.682439+00:00",
    "Raj-max-pixal/taraazu-home": "2026-12-22T06:32:48.644498+00:00",
    "Raj-max-pixal/virtual-retail-database-design": "2026-12-20T06:36:24.527129+00:00"
@@ -268,6 +273,14 @@
    "shift": "night",
    "title": "Vulnerable dependency xlsx==0.18.5 (npm): GHSA-4r6h-8v6p-xvw6, GHSA-5pgg-2g8v-p4x9"
   },
+  "f121e761458": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/janvoice-ai",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f1419a0e58f": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -299,6 +312,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency websocket-driver==0.7.5 (npm): GHSA-7487-9gcw-9w8w, GHSA-9g4r-f5gq-qjrr, GHSA-c4gv-fww2-jp3r, GHSA-j7r2-xppq-m353 ..."
+  },
+  "f17562bc774": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/Indiaverse",
+   "severity": "low",
+   "shift": "day",
+   "title": "Weak hash sha1"
   },
   "f17741b0a5e": {
    "first_seen": "2026-12-22",
@@ -515,6 +536,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency postcss==8.5.16 (npm): GHSA-fxqj-rqcc-2cmp, GHSA-r28c-9q8g-f849"
+  },
+  "f3020adc3e6": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/studybuddy-ai-qwen",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f309c1def9d": {
    "first_seen": "2026-12-20",
@@ -916,6 +945,14 @@
    "shift": "night",
    "title": "Vulnerable dependency brace-expansion==1.1.12 (npm): GHSA-3jxr-9vmj-r5cp, GHSA-6j4f-fj2g-mc7p, GHSA-f886-m6hf-6m8v, GHSA-mh99-v99m-4gvg ..."
   },
+  "f600436902a": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multimax.food",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f61ad74e80c": {
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
@@ -1300,6 +1337,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f8f4b0d05cc": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multimax.food",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f8f944ab53c": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -1547,6 +1592,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency semver==6.3.1 (npm): GHSA-rfgr-cjwv-66j6"
+  },
+  "fb77dec7f66": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/multimax.food",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fb7f0f6cf3f": {
    "first_seen": "2026-12-22",
@@ -2004,6 +2057,14 @@
    "shift": "night",
    "title": "Vulnerable dependency brace-expansion==5.0.9 (npm): GHSA-6j4f-fj2g-mc7p, GHSA-q2hr-2g5m-vwhr, GHSA-qhr7-859c-m2p7"
   },
+  "ff0886be522": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/ecomind-ai",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "ff0bedbb348": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -2051,6 +2112,14 @@
    "severity": "medium",
    "shift": "day",
    "title": "Missing Content-Security-Policy"
+  },
+  "ff87b3262a9": {
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "repo": "Raj-max-pixal/janvoice-ai",
+   "severity": "high",
+   "shift": "day",
+   "title": "Recent critical advisory/KEV GHSA-p4f5-76q4-ffq7 affects vite"
   },
   "ff8a6e586fc": {
    "first_seen": "2026-12-21",
