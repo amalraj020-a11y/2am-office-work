@@ -316,3 +316,9 @@
 {"ts": "2026-12-24T18:34:11+00:00", "job": "638a80a4d484", "level": "INFO", "msg": "[night] inspecting amalraj020-a11y/3am-office-work", "data": null}
 {"ts": "2026-12-24T18:34:15+00:00", "job": "638a80a4d484", "level": "INFO", "msg": "[night] inspecting amalraj020-a11y/automated-YT-operations", "data": null}
 {"ts": "2026-12-24T18:34:16+00:00", "job": "638a80a4d484", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 0H/0M/8L findings (8 new, 0 resolved)", "data": null}
+{"ts": "2026-12-24T18:47:04+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-25T00:17:04.452484+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-24, localweb_pm:2026-12-24, web_dev:2026-12-24, cyber_night:2026-12-25", "data": null}
+{"ts": "2026-12-24T18:47:04+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-24: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-24T18:47:04+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-24: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-24T18:47:04+00:00", "job": "fc6adfef7ee5", "level": "INFO", "msg": "START web_dev slot=2026-12-24T23:00:00+05:30 attempt=3 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-24T18:47:04+00:00", "job": "fc6adfef7ee5", "level": "INFO", "msg": "END web_dev status=FAILED provider=None :: Generated site failed checks (no_email_addresses); nothing committed.", "data": null}
+{"ts": "2026-12-24T18:47:04+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-25: already done, locked or retry not yet due", "data": null}
