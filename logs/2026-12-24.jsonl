@@ -55,3 +55,6 @@
 {"ts": "2026-12-24T04:32:44+00:00", "job": "b646f500b3e7", "level": "WARN", "msg": "discovery query failed: overpass unavailable: overpass-api.de:HTTP502, overpass.kumi.systems:HTTP504, maps.mail.ru:TimeoutError", "data": null}
 {"ts": "2026-12-24T04:32:44+00:00", "job": "b646f500b3e7", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=0", "data": null}
 {"ts": "2026-12-24T04:33:00+00:00", "job": "b646f500b3e7", "level": "INFO", "msg": "END localweb_am status=COMPLETED provider=groq :: 0 discovered, 0 verified, 3 demos built, 3 emails attempted, 3 accepted by provider.", "data": null}
+{"ts": "2026-12-24T04:47:26+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-24T10:17:26.172669+05:30 IST: 2 due slot(s): bizdev_am:2026-12-24, localweb_am:2026-12-24", "data": null}
+{"ts": "2026-12-24T04:47:26+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-24: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-24T04:47:26+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-24: already done, locked or retry not yet due", "data": null}
