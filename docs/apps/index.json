@@ -119,6 +119,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "ultravoice-realtime-tts-web-wrapper-b06bdf",
+   "name": "UltraVoice Lite",
+   "tagline": "Lightning-fast browser TTS with 0.7\u202fMB footprint",
+   "idea_key": "UltraVoice Realtime TTS Web Wrapper|Realtime voice applications are bottlenecked by heavy, slow text-to-speech infer",
+   "idea_title": "UltraVoice Realtime TTS Web Wrapper",
+   "built_on": "2026-12-24",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
