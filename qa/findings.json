@@ -207,6 +207,15 @@
    "severity": "low",
    "title": "No .gitignore"
   },
+  "f116e76cac8": {
+   "first_seen": "2026-12-25",
+   "issue": null,
+   "last_seen": "2026-12-25",
+   "path": "npm:hono",
+   "repo": "Raj-max-pixal/Lumi",
+   "severity": "medium",
+   "title": "Vulnerable dependency hono==4.13.13 (npm): GHSA-3gg2-335m-rxc6, GHSA-46wx-v44x-9hh2, GHSA-4h7h-rv7c-7m2v, GHSA-4m76-xfj5-7975, GHSA-fchq-xxfc-3c5m"
+  },
   "f1203b27fa1": {
    "first_seen": "2026-12-21",
    "issue": null,
@@ -237,7 +246,7 @@
   "f1419a0e58f": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "npm:browserslist",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -255,7 +264,7 @@
   "f15a1fb53f9": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "npm:body-parser",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -381,7 +390,7 @@
   "f1f8bd2a15e": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
@@ -408,7 +417,7 @@
   "f221eba3fb1": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "mobile/preview.html",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
@@ -504,6 +513,15 @@
    "severity": "medium",
    "title": "Broken local reference: /src/main.tsx"
   },
+  "f2834c5a265": {
+   "first_seen": "2026-12-25",
+   "issue": null,
+   "last_seen": "2026-12-25",
+   "path": "npm:semver",
+   "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "medium",
+   "title": "Vulnerable dependency semver==6.3.1 (npm): GHSA-rfgr-cjwv-66j6"
+  },
   "f29792d74f8": {
    "first_seen": "2026-12-20",
    "issue": null,
@@ -525,7 +543,7 @@
   "f2f29aeb758": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "low",
@@ -588,7 +606,7 @@
   "f35bee37b08": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "npm:cross-spawn",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -633,7 +651,7 @@
   "f3b6e2baddd": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "npm:baseline-browser-mapping",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -684,6 +702,15 @@
    "severity": "medium",
    "title": "Vulnerable dependency react-router==7.18.1 (npm): GHSA-2rq8-3rm6-2w8f, GHSA-7m2v-44vx-v55w, GHSA-8wpx-2pj4-ggvx, GHSA-mjj8-rxh9-q8f5, GHSA-qhgm-jj2j-75wj"
   },
+  "f3e5a0df371": {
+   "first_seen": "2026-12-25",
+   "issue": null,
+   "last_seen": "2026-12-25",
+   "path": "npm:glob",
+   "repo": "Raj-max-pixal/Lumi",
+   "severity": "medium",
+   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4"
+  },
   "f3fbdc5f602": {
    "first_seen": "2026-12-18",
    "issue": null,
@@ -720,6 +747,15 @@
    "severity": "medium",
    "title": "Broken local reference: styles.css"
   },
+  "f4cd4872706": {
+   "first_seen": "2026-12-25",
+   "issue": null,
+   "last_seen": "2026-12-25",
+   "path": "npm:re2js",
+   "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "medium",
+   "title": "Vulnerable dependency re2js==2.8.6 (npm): GHSA-gg6h-894w-4m9c"
+  },
   "f4d3ca0e5dd": {
    "first_seen": "2026-12-23",
    "issue": null,
@@ -737,6 +773,15 @@
    "repo": "Raj-max-pixal/studybuddy-ai-qwen",
    "severity": "low",
    "title": "No automated tests found"
+  },
+  "f4dc7b6a075": {
+   "first_seen": "2026-12-25",
+   "issue": null,
+   "last_seen": "2026-12-25",
+   "path": "npm:websocket-driver",
+   "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "medium",
+   "title": "Vulnerable dependency websocket-driver==0.7.5 (npm): GHSA-7487-9gcw-9w8w, GHSA-9g4r-f5gq-qjrr, GHSA-c4gv-fww2-jp3r, GHSA-j7r2-xppq-m353, GHSA-mxfr-rg9v-vp3c"
   },
   "f4efcbac4d5": {
    "first_seen": "2026-12-23",
@@ -1074,7 +1119,7 @@
   "f6b97c536c2": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "npm:@opentelemetry/core",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -1200,7 +1245,7 @@
   "f725631b143": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "npm:@hono/node-server",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -1218,7 +1263,7 @@
   "f737b17d495": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "",
    "repo": "Raj-max-pixal/Cleanweather",
    "severity": "low",
@@ -1461,7 +1506,7 @@
   "f90d5302b53": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -1506,7 +1551,7 @@
   "f959ec89c5a": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "",
    "repo": "Raj-max-pixal/Cybersecurity-Fundamentals",
    "severity": "low",
@@ -1731,7 +1776,7 @@
   "fa8662b050e": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "",
    "repo": "Raj-max-pixal/Cybersecurity-Fundamentals",
    "severity": "low",
@@ -1803,7 +1848,7 @@
   "fb6599377e8": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "npm:body-parser",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -1875,7 +1920,7 @@
   "fbfff855aca": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "npm:@grpc/grpc-js",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -1947,7 +1992,7 @@
   "fc82be15f12": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
@@ -1983,7 +2028,7 @@
   "fca4515669c": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "path": "npm:fast-uri",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -2232,6 +2277,15 @@
    "severity": "medium",
    "title": "Broken local reference: /portrait.jpg"
   },
+  "fecc2408e86": {
+   "first_seen": "2026-12-25",
+   "issue": null,
+   "last_seen": "2026-12-25",
+   "path": "npm:vite",
+   "repo": "Raj-max-pixal/Grayveyard",
+   "severity": "medium",
+   "title": "Vulnerable dependency vite==6.4.4 (npm): GHSA-8g5g-mxqh-grgj, GHSA-p4f5-76q4-ffq7"
+  },
   "fed5a99389f": {
    "first_seen": "2026-12-21",
    "issue": null,
@@ -2294,6 +2348,15 @@
    "repo": "Raj-max-pixal/Maxie",
    "severity": "medium",
    "title": "Page has no viewport meta tag (not mobile-responsive)"
+  },
+  "ff343c2d4c0": {
+   "first_seen": "2026-12-25",
+   "issue": null,
+   "last_seen": "2026-12-25",
+   "path": "",
+   "repo": "Raj-max-pixal/Kaval",
+   "severity": "low",
+   "title": "No LICENSE file"
   },
   "ff3c334237c": {
    "first_seen": "2026-12-19",
@@ -2371,16 +2434,18 @@
  "last_inspected": {
   "Raj-max-pixal/AnimeVerse-": "2026-12-23",
   "Raj-max-pixal/CareerForge-AI": "2026-12-22",
-  "Raj-max-pixal/Cleanweather": "2026-12-18",
+  "Raj-max-pixal/Cleanweather": "2026-12-25",
   "Raj-max-pixal/CyberTrace-AI": "2026-12-20",
-  "Raj-max-pixal/Cybersecurity-Fundamentals": "2026-12-18",
+  "Raj-max-pixal/Cybersecurity-Fundamentals": "2026-12-25",
   "Raj-max-pixal/Drainage-PPT": "2026-12-20",
   "Raj-max-pixal/Farmer-App": "2026-12-20",
-  "Raj-max-pixal/Grayveyard": "2026-12-18",
+  "Raj-max-pixal/Grayveyard": "2026-12-25",
   "Raj-max-pixal/Indiaverse": "2026-12-24",
   "Raj-max-pixal/Instagram-phishing": "2026-12-20",
-  "Raj-max-pixal/Lumi": "2026-12-18",
+  "Raj-max-pixal/Kaval": "2026-12-25",
+  "Raj-max-pixal/Lumi": "2026-12-25",
   "Raj-max-pixal/Maxie": "2026-12-19",
+  "Raj-max-pixal/MazIndi": "2026-12-25",
   "Raj-max-pixal/MultiStore": "2026-12-24",
   "Raj-max-pixal/Nanjil": "2026-12-24",
   "Raj-max-pixal/Premium-calculator": "2026-12-23",
