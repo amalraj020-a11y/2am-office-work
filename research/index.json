@@ -1151,6 +1151,150 @@
    "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF (model)",
    "first_seen": "2026-12-25",
    "report": "2026-12-25"
+  },
+  "r938a966d51": {
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+   "title": "ollama/ollama v0.40.26",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "ra1a890e0b6": {
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r2a894616ef": {
+   "url": "https://github.com/boracomet/gocker",
+   "title": "boracomet/gocker: Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Win",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "re52daba0a9": {
+   "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+   "title": "langgenius/dify v1.21.1",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r2a20004da4": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+   "title": "CVE-2026-125615: Six Apart Movable Type - Six Apart Movable Type OS Command Injection Vulnerability",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r1dbe473a80": {
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "title": "Tell HN: Claude is stopping my everything",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r1dece6c038": {
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.5",
+   "title": "fastapi/fastapi 0.168.5",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "rec44997c4b": {
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "title": "Getting Started with Open Models",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "rdebce99268": {
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r092c9d192b": {
+   "url": "https://github.com/NVlabs/nanolize",
+   "title": "NVlabs/nanolize: Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r8097098cc0": {
+   "url": "https://mackgrenfell.com/berlin-wall",
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "rd7185ea5b9": {
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r9bd7678801": {
+   "url": "https://github.com/servera-build/servera",
+   "title": "servera-build/servera: Self-hosted, Railway-like platform: deploy apps and databases on your own servers",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r8ff3fb6a32": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "title": "CVE-2026-144980: Six Apart Movable Type - Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r91f8667f82": {
+   "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+   "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r4ad1ea4008": {
+   "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Presentation: All Tech Debt is NOT Created Equal",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r71afd393c6": {
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "title": "erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r2bce7c1a02": {
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r1dac97d618": {
+   "url": "https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i",
+   "title": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r3ad7eea1da": {
+   "url": "https://arxiv.org/abs/2612.41419v1",
+   "title": "Classical Obfuscation of Quantum Channels (paper)",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r5bf72f6a73": {
+   "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+   "title": "React ref is null but the element is in the DOM?",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r78ef6f1c74": {
+   "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "r24a0c81e34": {
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "title": "LoyalAI/loyal-6gb (model)",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
+  },
+  "recf62a00c0": {
+   "url": "https://arxiv.org/abs/2612.41455v1",
+   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models (paper)",
+   "first_seen": "2026-12-26",
+   "report": "2026-12-26"
   }
  },
  "reports": [
@@ -1208,6 +1352,13 @@
    "items": 24,
    "ideas": 7,
    "top_idea": "ClaudeCode Screen Sync",
+   "complete": true
+  },
+  {
+   "date": "2026-12-26",
+   "items": 24,
+   "ideas": 7,
+   "top_idea": "Open-Weight Coding Agent Harness",
    "complete": true
   }
  ]

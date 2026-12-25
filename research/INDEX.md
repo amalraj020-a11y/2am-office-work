@@ -2,6 +2,7 @@
 
 | Date (IST) | Items | Ideas | Top idea | Report |
 |---|---|---|---|---|
+| 2026-12-26 | 24 | 7 | Open-Weight Coding Agent Harness | [2026-12-26](reports/2026-12-26.md) |
 | 2026-12-25 | 24 | 7 | ClaudeCode Screen Sync | [2026-12-25](reports/2026-12-25.md) |
 | 2026-12-23 | 24 | 7 | Local AI Model Tuner CLI | [2026-12-23](reports/2026-12-23.md) |
 | 2026-12-22 | 24 | 6 | LocalBiz AI Builder | [2026-12-22](reports/2026-12-22.md) |
