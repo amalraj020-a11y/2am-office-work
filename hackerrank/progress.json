@@ -89,6 +89,21 @@
       "model": "openai/gpt-oss-20b",
       "solution_path": "solutions/python/hackerrank-birthday-cake-candles.py",
       "job_key": "hackerrank:2026-12-25"
+    },
+    {
+      "slug": "staircase",
+      "title": "Staircase",
+      "url": "https://www.hackerrank.com/challenges/staircase/problem",
+      "date_ist": "2026-12-26",
+      "language": "python",
+      "verified_locally": true,
+      "tests_passed": 3,
+      "submission_status": "NOT_SUBMITTED",
+      "accepted_on_platform": false,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "solution_path": "solutions/python/hackerrank-staircase.py",
+      "job_key": "hackerrank:2026-12-26"
     }
   ]
 }
