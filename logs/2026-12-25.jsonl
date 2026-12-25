@@ -304,3 +304,7 @@
 {"ts": "2026-12-25T18:06:22+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-25: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-25T18:06:22+00:00", "job": "c6f98437d39f", "level": "INFO", "msg": "START web_dev slot=2026-12-25T23:00:00+05:30 attempt=2 account=amalraj020-a11y", "data": null}
 {"ts": "2026-12-25T18:06:23+00:00", "job": "c6f98437d39f", "level": "INFO", "msg": "END web_dev status=FAILED provider=None :: Generated site failed checks (no_email_addresses); nothing committed.", "data": null}
+{"ts": "2026-12-25T18:23:15+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-25T23:53:15.537978+05:30 IST: 3 due slot(s): bizdev_pm:2026-12-25, localweb_pm:2026-12-25, web_dev:2026-12-25", "data": null}
+{"ts": "2026-12-25T18:23:15+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-25: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-25T18:23:15+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-25: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-25T18:23:15+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-25: already done, locked or retry not yet due", "data": null}
