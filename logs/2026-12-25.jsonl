@@ -320,3 +320,8 @@
 {"ts": "2026-12-25T18:41:03+00:00", "job": "3ab4adb7d4df", "level": "INFO", "msg": "[night] inspecting amalraj020-a11y/11am-office-work", "data": null}
 {"ts": "2026-12-25T18:41:03+00:00", "job": "3ab4adb7d4df", "level": "INFO", "msg": "[night] inspecting amalraj020-a11y/10am-office-work", "data": null}
 {"ts": "2026-12-25T18:41:09+00:00", "job": "3ab4adb7d4df", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 1H/0M/5L findings (6 new, 0 resolved)", "data": null}
+{"ts": "2026-12-25T18:57:41+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-26T00:27:41.811285+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-25, localweb_pm:2026-12-25, web_dev:2026-12-25, cyber_night:2026-12-26", "data": null}
+{"ts": "2026-12-25T18:57:41+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-25: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-25T18:57:41+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-25: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-25T18:57:41+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-25: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-25T18:57:41+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-26: already done, locked or retry not yet due", "data": null}
