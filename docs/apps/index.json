@@ -139,6 +139,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "claudecode-screen-sync-3ce02c",
+   "name": "ClaudeCode Screen Sync",
+   "tagline": "Capture local screen & audio context for your Claude Code workflows",
+   "idea_key": "ClaudeCode Screen Sync|Debugging with Claude Code lacks immediate visual context from screen shares or ",
+   "idea_title": "ClaudeCode Screen Sync",
+   "built_on": "2026-12-25",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
