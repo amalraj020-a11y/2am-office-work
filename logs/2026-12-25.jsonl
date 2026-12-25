@@ -308,3 +308,15 @@
 {"ts": "2026-12-25T18:23:15+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-25: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-25T18:23:15+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-25: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-25T18:23:15+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-25: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-25T18:40:28+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-26T00:10:28.834750+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-25, localweb_pm:2026-12-25, web_dev:2026-12-25, cyber_night:2026-12-26", "data": null}
+{"ts": "2026-12-25T18:40:28+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-25: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-25T18:40:28+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-25: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-25T18:40:28+00:00", "job": "c6f98437d39f", "level": "INFO", "msg": "START web_dev slot=2026-12-25T23:00:00+05:30 attempt=3 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-25T18:40:28+00:00", "job": "c6f98437d39f", "level": "INFO", "msg": "END web_dev status=FAILED provider=None :: Generated site failed checks (no_email_addresses); nothing committed.", "data": null}
+{"ts": "2026-12-25T18:40:28+00:00", "job": "3ab4adb7d4df", "level": "INFO", "msg": "START cyber_night slot=2026-12-26T00:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-25T18:40:29+00:00", "job": "3ab4adb7d4df", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/MazIndi", "data": null}
+{"ts": "2026-12-25T18:41:02+00:00", "job": "3ab4adb7d4df", "level": "INFO", "msg": "[night] inspecting amalraj020-a11y/9am-office-work", "data": null}
+{"ts": "2026-12-25T18:41:02+00:00", "job": "3ab4adb7d4df", "level": "INFO", "msg": "[night] inspecting amalraj020-a11y/12am-office-work", "data": null}
+{"ts": "2026-12-25T18:41:03+00:00", "job": "3ab4adb7d4df", "level": "INFO", "msg": "[night] inspecting amalraj020-a11y/11am-office-work", "data": null}
+{"ts": "2026-12-25T18:41:03+00:00", "job": "3ab4adb7d4df", "level": "INFO", "msg": "[night] inspecting amalraj020-a11y/10am-office-work", "data": null}
+{"ts": "2026-12-25T18:41:09+00:00", "job": "3ab4adb7d4df", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 1H/0M/5L findings (6 new, 0 resolved)", "data": null}
