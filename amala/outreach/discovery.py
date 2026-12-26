@@ -175,6 +175,10 @@ def has_mail_dns(domain: str, get=http_get) -> bool:
     return False
 
 
+ROLE_INBOXES = {"hr", "careers", "career", "jobs", "job", "recruitment", "recruiting", "talent", "feedback", "support", "helpdesk",
+                "noreply", "no-reply", "donotreply", "abuse", "privacy", "legal", "billing", "accounts", "postmaster", "webmaster"}
+
+
 def verify_contact(p: dict, analysis: dict | None, get=http_get) -> tuple[bool, str]:
     """Returns (verified, reason). Verified = published publicly + syntax + mail DNS + sensible relation to the business."""
     email = p["email"]
@@ -187,6 +191,10 @@ def verify_contact(p: dict, analysis: dict | None, get=http_get) -> tuple[bool, 
             return False, f"email domain {dom} differs from website domain and is not on the site"
     if p["kind"] == "company" and dom in FREEMAIL:
         return False, "company outreach requires a business-domain address"
+    if email.split("@", 1)[0] in ROLE_INBOXES:
+        return False, "role inbox (HR, support, feedback) does not reach a decision maker"
+    if p.get("website") and analysis is not None and not analysis.get("reachable") and _same_org(dom, domain_of(p["website"])):
+        return False, "website on the same domain does not load, so its inbox is likely dead"
     if not has_mail_dns(dom, get):
         return False, "domain has no mail DNS records"
     ev = p["email_evidence"] + (" and confirmed on the business's own website" if email in (analysis or {}).get("emails", []) else "")

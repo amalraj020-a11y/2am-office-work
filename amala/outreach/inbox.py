@@ -74,8 +74,14 @@ def _dsn(msg):
                 text = "".join(str(p) for p in part.get_payload())
                 rcpt = re.search(r"(?im)^Final-Recipient:\s*rfc822;\s*(\S+)", text) or re.search(r"(?im)^Original-Recipient:\s*rfc822;\s*(\S+)", text)
                 status = re.search(r"(?im)^Status:\s*(\d\.\d+\.\d+)", text)
+                action = re.search(r"(?im)^Action:\s*(\w+)", text)
                 if rcpt:
-                    return rcpt.group(1).lower(), (status.group(1) if status else "")
+                    code = status.group(1) if status else ""
+                    # Gmail gives up on a dead server after days of retries with "Action: failed" but a 4.x.x code.
+                    # That is final, so treat it as a hard bounce or the contact would still get follow-ups.
+                    if action and action.group(1).lower() == "failed" and code.startswith("4"):
+                        code = "5" + code[1:]
+                    return rcpt.group(1).lower(), code
         body = _body_text(msg)
         m = re.search(r"(?i)(?:to|recipient)[:\s<]+([\w.+\-]+@[\w\-.]+\.\w+)", body)
         if m and re.search(r"(?i)\b5\d\d\b|does not exist|user unknown|no such user", body):

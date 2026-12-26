@@ -302,6 +302,18 @@ class InboxTests(unittest.TestCase):
         self.assertEqual(c["hard_bounces"], 1); p = self.store.prospect(self.pid)
         self.assertEqual((p["status"], p["email_verified"]), ("BOUNCED", 0)); self.assertEqual(self.store.messages_for(self.pid)[0]["status"], "BOUNCED")
 
+    def test_final_4xx_failure_counts_as_hard_bounce(self):
+        dsn = (b"From: MAILER-DAEMON@mx.example\r\nSubject: Delivery Status Notification (Failure)\r\nMessage-ID: <d2@x>\r\nContent-Type: multipart/report; report-type=delivery-status; boundary=B\r\n\r\n"
+               b"--B\r\nContent-Type: text/plain\r\n\r\ntimed out\r\n--B\r\nContent-Type: message/delivery-status\r\n\r\nFinal-Recipient: rfc822; owner@bistro.example.org\r\nAction: failed\r\nStatus: 4.4.1\r\n\r\n--B--\r\n")
+        c = inbox.process_raw(self.store, [dsn], NOW)
+        self.assertEqual(c["hard_bounces"], 1); self.assertEqual(self.store.prospect(self.pid)["status"], "BOUNCED")
+
+    def test_delayed_4xx_stays_soft(self):
+        dsn = (b"From: MAILER-DAEMON@mx.example\r\nSubject: Delivery Status Notification (Delay)\r\nMessage-ID: <d3@x>\r\nContent-Type: multipart/report; report-type=delivery-status; boundary=B\r\n\r\n"
+               b"--B\r\nContent-Type: text/plain\r\n\r\nretrying\r\n--B\r\nContent-Type: message/delivery-status\r\n\r\nFinal-Recipient: rfc822; owner@bistro.example.org\r\nAction: delayed\r\nStatus: 4.4.1\r\n\r\n--B--\r\n")
+        c = inbox.process_raw(self.store, [dsn], NOW)
+        self.assertEqual((c["hard_bounces"], c["soft_bounces"]), (0, 1)); self.assertEqual(self.store.prospect(self.pid)["status"], "SENT")
+
     def test_same_mail_processed_once(self):
         r = raw(); inbox.process_raw(self.store, [r], NOW); c = inbox.process_raw(self.store, [r], NOW)
         self.assertEqual(c["replies"], 0)

@@ -17,6 +17,9 @@ SYSTEM = ("You write one short, honest, personalised business outreach note on b
           "{\"subject\": str (max 60 chars, plain, no exclamation marks, no 'Re:'), \"observation\": str (max 220 chars: what we noticed, referencing the observations), "
           "\"offer\": str (max 200 chars: a lowercase noun phrase naming what the concept shows, e.g. \"your menu, opening hours and contact details\" - NOT a sentence, no leading capital, no full stop)}. No markdown fences.")
 
+# Subjects like "Website not loading" or "Pokeatery website access" read as a security or phishing notice.
+ALARM_SUBJECT = re.compile(r"(?i)\b(not loading|loading issue|access|issue|problem|error|broken|down|alert|warning|fix|failed|outage)\b")
+
 SOCIAL = ("facebook.", "instagram.", "twitter.", "x.com", "linkedin.", "tiktok.", "youtube.", "wa.me", "whatsapp.", "justdial.", "yelp.", "tripadvisor.", "zomato.", "swiggy.")
 
 
@@ -113,7 +116,7 @@ def initial_email(p: dict, ops: list[dict], demo_url: str, cfg: dict, chain=None
             data = parse_json_object(chain.complete([{"role": "system", "content": SYSTEM}, {"role": "user", "content": json_dump({
                 "business": p["name"], "type": p["category"].split("=")[-1].replace("_", " "), "observations": [o["text"] for o in ops[:3]], "demo_kind":
                 "a one-page website concept" if p["kind"] == "local" else "an interactive improvement concept"})}]))
-            if _ok(data.get("subject"), 60) and _ok(data.get("offer"), 200) and _phrase(data.get("offer")):
+            if _ok(data.get("subject"), 60) and not ALARM_SUBJECT.search(data.get("subject", "")) and _ok(data.get("offer"), 200) and _phrase(data.get("offer")):
                 ai = data
         except Exception:  # noqa: BLE001
             ai = None
