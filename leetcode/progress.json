@@ -151,6 +151,25 @@
       "question_path": "leetcode-solution/day8-if-else/question.md",
       "answer_path": "leetcode-solution/day8-if-else/answer.py",
       "job_key": "leetcode:2026-12-25"
+    },
+    {
+      "slug": "palindrome-number",
+      "title": "Palindrome Number",
+      "url": "https://leetcode.com/problems/palindrome-number/",
+      "difficulty": "easy",
+      "date_ist": "2026-12-26",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 5,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "solution_path": "solutions/python/leetcode-palindrome-number.py",
+      "day_number": 9,
+      "question_path": "leetcode-solution/day9-if-else/question.md",
+      "answer_path": "leetcode-solution/day9-if-else/answer.py",
+      "job_key": "leetcode:2026-12-26"
     }
   ]
 }
