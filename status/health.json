@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-26T17:37:41+00:00",
-  "checked_at_ist": "2026-12-26T23:07:41.015298+05:30",
+  "checked_at": "2026-12-26T17:54:51+00:00",
+  "checked_at_ist": "2026-12-26T23:24:51.367948+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -16,12 +16,6 @@
       "job": "app_dev:2026-12-26",
       "detail": null,
       "attempts": 3
-    },
-    {
-      "severity": "warning",
-      "type": "AI_PROVIDER_TIMEOUT",
-      "job": null,
-      "detail": "gemini:gemini-3.8-flash blocked until 2026-12-26T17:48:52+00:00: model timed out twice"
     }
   ],
   "jobs_last_26h": 16,
