@@ -338,3 +338,16 @@
 {"ts": "2026-12-26T19:21:06+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-26: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-26T19:21:06+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-26: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-26T19:21:06+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-27: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-26T19:38:13+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-27T01:08:13.078895+05:30 IST: 6 due slot(s): bizdev_pm:2026-12-26, localweb_pm:2026-12-26, web_dev:2026-12-26, cyber_night:2026-12-27, hackerrank:2026-12-27, report_am:2026-12-27", "data": null}
+{"ts": "2026-12-26T19:38:13+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-26: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-26T19:38:13+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-26: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-26T19:38:13+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-26: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-26T19:38:13+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-27: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-26T19:38:13+00:00", "job": "e778a476a017", "level": "INFO", "msg": "START hackerrank slot=2026-12-27T01:00:00+05:30 attempt=1 account=Raj-max-pixal", "data": null}
+{"ts": "2026-12-26T19:38:13+00:00", "job": "e778a476a017", "level": "INFO", "msg": "selected plus-minus (https://www.hackerrank.com/challenges/plus-minus/problem)", "data": null}
+{"ts": "2026-12-26T19:39:18+00:00", "job": "e778a476a017", "level": "INFO", "msg": "END hackerrank status=COMPLETED provider=gemini :: Solved and locally verified 'Plus Minus' (3/3 tests, Python). Saved to repo. HackerRank submission NOT performed (manual step).", "data": null}
+{"ts": "2026-12-26T19:39:18+00:00", "job": "cacde635d38f", "level": "INFO", "msg": "START report_am slot=2026-12-27T01:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-26T19:39:18+00:00", "job": "cacde635d38f", "level": "INFO", "msg": "daily report built", "data": {"path": "/home/runner/work/2am-office-work/2am-office-work/.amala-run/reports/2026-12-27-AM.txt"}}
+{"ts": "2026-12-26T19:39:18+00:00", "job": "cacde635d38f", "level": "INFO", "msg": "whatsapp: NOT_CONFIGURED (missing secrets: WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TO)", "data": null}
+{"ts": "2026-12-26T19:39:24+00:00", "job": "cacde635d38f", "level": "INFO", "msg": "daily email: ACCEPTED_BY_SMTP (server accepted the message; inbox delivery is not confirmed)", "data": null}
+{"ts": "2026-12-26T19:39:24+00:00", "job": "cacde635d38f", "level": "INFO", "msg": "END report_am status=COMPLETED provider=None :: Daily email accepted by the mail server; WhatsApp NOT_CONFIGURED.", "data": null}
