@@ -17,6 +17,7 @@
    "Raj-max-pixal/MazIndi": "2026-12-25T06:36:25.403337+00:00",
    "Raj-max-pixal/MultiStore": "2026-12-19T06:45:06.468772+00:00",
    "Raj-max-pixal/Nanjil": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/Premium-calculator": "2026-12-26T06:43:33.081325+00:00",
    "Raj-max-pixal/PromiseOs": "2026-12-20T06:36:24.527129+00:00",
    "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-17T20:41:05.754259+00:00",
    "Raj-max-pixal/Raj-portfolio": "2026-12-23T06:41:25.682439+00:00",
@@ -24,6 +25,8 @@
    "Raj-max-pixal/Rebound": "2026-12-21T06:38:52.172628+00:00",
    "Raj-max-pixal/Saarthi-Voice": "2026-12-20T06:36:24.527129+00:00",
    "Raj-max-pixal/Stadiummind-AI": "2026-12-23T06:41:25.682439+00:00",
+   "Raj-max-pixal/TIC-TAC-TOE": "2026-12-26T06:43:33.081325+00:00",
+   "Raj-max-pixal/Tempimax": "2026-12-26T06:43:33.081325+00:00",
    "Raj-max-pixal/cybernetic-horizon": "2026-12-21T06:38:52.172628+00:00",
    "Raj-max-pixal/daily-leetcode": "2026-12-20T06:36:24.527129+00:00",
    "Raj-max-pixal/ecomind-ai": "2026-12-24T06:30:53.275217+00:00",
@@ -31,6 +34,7 @@
    "Raj-max-pixal/firewatch-ai-nasa": "2026-12-19T06:45:06.468772+00:00",
    "Raj-max-pixal/hackerrank-solutions": "2026-12-23T06:41:25.682439+00:00",
    "Raj-max-pixal/janvoice-ai": "2026-12-24T06:30:53.275217+00:00",
+   "Raj-max-pixal/multiflix": "2026-12-26T06:43:33.081325+00:00",
    "Raj-max-pixal/multimax": "2026-12-22T06:32:48.644498+00:00",
    "Raj-max-pixal/multimax-ai-hub": "2026-12-17T20:41:05.754259+00:00",
    "Raj-max-pixal/multimax.food": "2026-12-24T06:30:53.275217+00:00",
@@ -40,7 +44,8 @@
    "Raj-max-pixal/taraazu-agent": "2026-12-23T06:41:25.682439+00:00",
    "Raj-max-pixal/taraazu-home": "2026-12-22T06:32:48.644498+00:00",
    "Raj-max-pixal/virtual-retail-database-design": "2026-12-20T06:36:24.527129+00:00",
-   "Raj-max-pixal/votemate-ai": "2026-12-25T06:36:25.403337+00:00"
+   "Raj-max-pixal/votemate-ai": "2026-12-25T06:36:25.403337+00:00",
+   "amalraj020-a11y/2am-office-work": "2026-12-26T06:43:33.081325+00:00"
   },
   "night": {
    "Raj-max-pixal/AnimeVerse-": "2026-12-23T18:44:31.085209+00:00",
@@ -440,6 +445,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f21d039b258": {
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "repo": "amalraj020-a11y/2am-office-work",
+   "severity": "high",
+   "shift": "day",
+   "title": "SQL statement built with string formatting"
+  },
   "f241caa2363": {
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
@@ -672,6 +685,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f38071bcdc2": {
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "repo": "amalraj020-a11y/2am-office-work",
+   "severity": "low",
+   "shift": "day",
+   "title": "Weak hash sha1"
+  },
   "f38cff3129b": {
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
@@ -759,6 +780,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f40ed8f5535": {
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "repo": "amalraj020-a11y/2am-office-work",
+   "severity": "high",
+   "shift": "day",
+   "title": "SQL statement built with string formatting"
   },
   "f418f108f5e": {
    "first_seen": "2026-12-23",
@@ -935,6 +964,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency baseline-browser-mapping==2.9.14 (npm): GHSA-w5vr-8v7q-w6rv"
+  },
+  "f57305f659e": {
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "repo": "Raj-max-pixal/Premium-calculator",
+   "severity": "medium",
+   "shift": "day",
+   "title": "Dynamic code execution (eval / new Function)"
   },
   "f5774e3490d": {
    "first_seen": "2026-12-20",
@@ -1128,6 +1165,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f69b22024bd": {
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "repo": "Raj-max-pixal/TIC-TAC-TOE",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f6a039152c7": {
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
@@ -1264,6 +1309,14 @@
    "shift": "night",
    "title": "Vulnerable dependency @hono/node-server==2.1.5 (npm): GHSA-jpvv-r467-5p4w, GHSA-qv5m-9pm6-hqp3"
   },
+  "f741d802459": {
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "repo": "Raj-max-pixal/Premium-calculator",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f77946cc0ee": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -1375,6 +1428,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f8503c0168b": {
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "repo": "amalraj020-a11y/2am-office-work",
+   "severity": "low",
+   "shift": "day",
+   "title": "Weak hash sha1"
   },
   "f85cf97580c": {
    "first_seen": "2026-12-23",
@@ -1591,6 +1652,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency zod==4.3.5 (npm): GHSA-mrhx-c7xc-m3w5"
+  },
+  "fa40d730b07": {
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "repo": "Raj-max-pixal/multiflix",
+   "severity": "high",
+   "shift": "day",
+   "title": "Recent critical advisory/KEV GHSA-p4f5-76q4-ffq7 affects vite"
   },
   "fa62e988c1c": {
    "first_seen": "2026-12-22",
@@ -1895,6 +1964,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency fast-uri==3.1.8 (npm): GHSA-333x-w4r6-6crp, GHSA-w74x-v6f9-j3xg, GHSA-wjr9-j795-jxcr, GHSA-xhq7-xmqj-769h"
+  },
+  "fcd6e486553": {
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "repo": "amalraj020-a11y/2am-office-work",
+   "severity": "low",
+   "shift": "day",
+   "title": "Weak hash sha1"
   },
   "fce78c364d2": {
    "first_seen": "2026-12-21",
