@@ -41,3 +41,7 @@
 {"ts": "2026-12-26T02:59:40+00:00", "job": null, "level": "INFO", "msg": "skip ai_research:2026-12-26: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-26T03:16:53+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-26T08:46:53.158525+05:30 IST: 1 due slot(s): ai_research:2026-12-26", "data": null}
 {"ts": "2026-12-26T03:16:53+00:00", "job": null, "level": "INFO", "msg": "skip ai_research:2026-12-26: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-26T03:34:10+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-26T09:04:10.222709+05:30 IST: 1 due slot(s): bizdev_am:2026-12-26", "data": null}
+{"ts": "2026-12-26T03:34:10+00:00", "job": "59f982efe6d1", "level": "INFO", "msg": "START bizdev_am slot=2026-12-26T09:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-26T03:34:50+00:00", "job": "59f982efe6d1", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=1", "data": null}
+{"ts": "2026-12-26T03:37:42+00:00", "job": "59f982efe6d1", "level": "INFO", "msg": "END bizdev_am status=COMPLETED provider=gemini :: 1 discovered, 1 verified, 1 demos built, 5 emails attempted, 5 accepted by provider.", "data": null}
