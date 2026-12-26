@@ -104,6 +104,21 @@
       "model": "gemini-3.5-flash-lite",
       "solution_path": "solutions/python/hackerrank-staircase.py",
       "job_key": "hackerrank:2026-12-26"
+    },
+    {
+      "slug": "plus-minus",
+      "title": "Plus Minus",
+      "url": "https://www.hackerrank.com/challenges/plus-minus/problem",
+      "date_ist": "2026-12-27",
+      "language": "python",
+      "verified_locally": true,
+      "tests_passed": 3,
+      "submission_status": "NOT_SUBMITTED",
+      "accepted_on_platform": false,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "solution_path": "solutions/python/hackerrank-plus-minus.py",
+      "job_key": "hackerrank:2026-12-27"
     }
   ]
 }
