@@ -1295,6 +1295,126 @@
    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models (paper)",
    "first_seen": "2026-12-26",
    "report": "2026-12-26"
+  },
+  "rc603d7d6e5": {
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
+   "title": "modelcontextprotocol/servers v2.10.0",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "ra89a06d4a1": {
+   "url": "https://github.com/KrisWuli006/k-graph-saas",
+   "title": "KrisWuli006/k-graph-saas: GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, m",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "rac80277c79": {
+   "url": "https://github.com/taiwoyewole/ARCOS-Platform",
+   "title": "taiwoyewole/ARCOS-Platform: ARCOS: Autonomous Cloud Resilience and Carbon Optimization — closed-loop predictive failure ",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "rfa9e8f57c2": {
+   "url": "https://arxiv.org/abs/2612.41413v1",
+   "title": "A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Ba",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "rd4896ba89d": {
+   "url": "https://news.ycombinator.com/item?id=51025030",
+   "title": "Tell HN: Anthropic doesn't need you forever",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "rc56f677211": {
+   "url": "https://github.com/pingdotgg/t3os",
+   "title": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "rd6529b5c36": {
+   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF (model)",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "r0039b0956a": {
+   "url": "https://adam.am/saysans/",
+   "title": "Show HN: Say Sans – see how English sounds",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "rd2d3b7129b": {
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "ra2265397ae": {
+   "url": "https://github.com/malhotradarya/chatdev",
+   "title": "malhotradarya/chatdev: Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "re1315ca715": {
+   "url": "https://arxiv.org/abs/2612.41397v1",
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses (paper)",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "rbb9f69ed0f": {
+   "url": "https://tellviolet.com/",
+   "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "r8d83c6f157": {
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "title": "zai-org/GLM-5.4 (model)",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "rf6a442d7bc": {
+   "url": "https://arxiv.org/abs/2612.41454v1",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison (paper)",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "r58ceba77ed": {
+   "url": "https://arxiv.org/abs/2612.41280v1",
+   "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era (paper)",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "r531e17f779": {
+   "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "rb3d64ec55e": {
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "title": "FermionResearch/Neutrino-2 (model)",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "r74c751117a": {
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "rda26f317f9": {
+   "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
+  },
+  "r74f244655f": {
+   "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+   "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF (model)",
+   "first_seen": "2026-12-27",
+   "report": "2026-12-27"
   }
  },
  "reports": [
@@ -1359,6 +1479,13 @@
    "items": 24,
    "ideas": 7,
    "top_idea": "Open-Weight Coding Agent Harness",
+   "complete": true
+  },
+  {
+   "date": "2026-12-27",
+   "items": 20,
+   "ideas": 6,
+   "top_idea": "MCP Server Security Auditor",
    "complete": true
   }
  ]
