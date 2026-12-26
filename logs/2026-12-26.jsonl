@@ -51,3 +51,8 @@
 {"ts": "2026-12-26T04:08:28+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-26: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-26T04:25:42+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-26T09:55:42.402106+05:30 IST: 1 due slot(s): bizdev_am:2026-12-26", "data": null}
 {"ts": "2026-12-26T04:25:42+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-26: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-26T04:42:59+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-26T10:12:59.159159+05:30 IST: 2 due slot(s): bizdev_am:2026-12-26, localweb_am:2026-12-26", "data": null}
+{"ts": "2026-12-26T04:42:59+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-26: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-26T04:42:59+00:00", "job": "ee05123f3c9c", "level": "INFO", "msg": "START localweb_am slot=2026-12-26T10:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-26T04:48:52+00:00", "job": "ee05123f3c9c", "level": "INFO", "msg": "discovery searches=4 candidates_with_public_email=0", "data": null}
+{"ts": "2026-12-26T04:49:07+00:00", "job": "ee05123f3c9c", "level": "INFO", "msg": "END localweb_am status=COMPLETED provider=groq :: 0 discovered, 0 verified, 3 demos built, 5 emails attempted, 5 accepted by provider.", "data": null}

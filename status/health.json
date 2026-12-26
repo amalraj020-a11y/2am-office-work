@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-26T04:25:42+00:00",
-  "checked_at_ist": "2026-12-26T09:55:42.402106+05:30",
+  "checked_at": "2026-12-26T04:42:59+00:00",
+  "checked_at_ist": "2026-12-26T10:12:59.159159+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -12,16 +12,16 @@
     },
     {
       "severity": "warning",
-      "type": "AI_PROVIDER_TIMEOUT",
+      "type": "AI_PROVIDER_QUOTA",
       "job": null,
-      "detail": "gemini:gemini-3.8-flash blocked until 2026-12-26T04:37:26+00:00: model timed out twice"
+      "detail": "gemini blocked until 2026-12-26T10:48:52+00:00: quota/credit exhausted (HTTP 429)"
     }
   ],
-  "jobs_last_26h": 15,
+  "jobs_last_26h": 16,
   "next_slots": [
-    "localweb_am 2026-12-26T10:00:00+05:30",
     "app_dev 2026-12-26T11:00:00+05:30",
     "cyber_day 2026-12-26T12:00:00+05:30",
-    "leetcode 2026-12-26T13:00:00+05:30"
+    "leetcode 2026-12-26T13:00:00+05:30",
+    "report_pm 2026-12-26T14:00:00+05:30"
   ]
 }
