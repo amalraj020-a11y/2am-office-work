@@ -63,10 +63,10 @@
    "Raj-max-pixal/Maxie": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/MazIndi": "2026-12-25T18:40:28.834750+00:00",
    "Raj-max-pixal/MultiStore": "2026-12-18T18:41:47.509150+00:00",
-   "Raj-max-pixal/Nanjil": "2026-12-17T20:40:04.493812+00:00",
+   "Raj-max-pixal/Nanjil": "2026-12-26T18:46:24.065579+00:00",
    "Raj-max-pixal/Premium-calculator": "2026-12-24T18:34:06.062985+00:00",
    "Raj-max-pixal/PromiseOs": "2026-12-18T20:07:46.438954+00:00",
-   "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-17T20:40:04.493812+00:00",
+   "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-26T18:46:24.065579+00:00",
    "Raj-max-pixal/Raj-portfolio": "2026-12-21T18:45:08.950985+00:00",
    "Raj-max-pixal/Rajasaranya-3d-portfolio": "2026-12-18T20:07:46.438954+00:00",
    "Raj-max-pixal/Rebound": "2026-12-19T18:32:31.926703+00:00",
@@ -97,7 +97,10 @@
    "amalraj020-a11y/2am-office-work": "2026-12-24T18:34:06.062985+00:00",
    "amalraj020-a11y/3am-office-work": "2026-12-24T18:34:06.062985+00:00",
    "amalraj020-a11y/9am-office-work": "2026-12-25T18:40:28.834750+00:00",
-   "amalraj020-a11y/automated-YT-operations": "2026-12-24T18:34:06.062985+00:00"
+   "amalraj020-a11y/Automatic-whatsapp-caller": "2026-12-26T18:46:24.065579+00:00",
+   "amalraj020-a11y/amalraj020-a11y": "2026-12-26T18:46:24.065579+00:00",
+   "amalraj020-a11y/automated-YT-operations": "2026-12-24T18:34:06.062985+00:00",
+   "amalraj020-a11y/free-internship-for-boss": "2026-12-26T18:46:24.065579+00:00"
   }
  },
  "open": {
@@ -119,7 +122,7 @@
   },
   "f0247a0a62c": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "high",
    "shift": "night",
@@ -183,7 +186,7 @@
   },
   "f0970ed1519": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "high",
    "shift": "night",
@@ -223,7 +226,7 @@
   },
   "f0a7c192c94": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Nanjil",
    "severity": "low",
    "shift": "night",
@@ -292,6 +295,14 @@
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f1145a80b89": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/amalraj020-a11y",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
   },
   "f1203b27fa1": {
    "first_seen": "2026-12-22",
@@ -383,7 +394,7 @@
   },
   "f1a3aae94d6": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "high",
    "shift": "night",
@@ -469,6 +480,14 @@
    "shift": "night",
    "title": "Vulnerable dependency mongodb==6.8.0 (npm): GHSA-c5cf-gf4q-92vj, GHSA-qmhq-mh7j-xr7c"
   },
+  "f24509e0d61": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "low",
+   "shift": "night",
+   "title": "3 third-party action(s) not pinned to a commit SHA"
+  },
   "f25075eac11": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -540,6 +559,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency vite==7.3.1 (npm): GHSA-4w7w-66w2-5vf9, GHSA-587h-7wmj-h5pm, GHSA-698v-4r3x-3vcv, GHSA-9jrq-w75r-8gcw ..."
+  },
+  "f2ba16245ac": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "low",
+   "shift": "night",
+   "title": "1 third-party action(s) not pinned to a commit SHA"
   },
   "f2c8f4e3188": {
    "first_seen": "2026-12-22",
@@ -671,7 +698,7 @@
   },
   "f3771aebc8e": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "high",
    "shift": "night",
@@ -703,7 +730,7 @@
   },
   "f39e1ed31f6": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "high",
    "shift": "night",
@@ -775,7 +802,7 @@
   },
   "f40713ffa22": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Nanjil",
    "severity": "low",
    "shift": "night",
@@ -847,7 +874,7 @@
   },
   "f492e678ea5": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Nanjil",
    "severity": "low",
    "shift": "night",
@@ -1071,7 +1098,7 @@
   },
   "f6332317a7b": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "high",
    "shift": "night",
@@ -1255,7 +1282,7 @@
   },
   "f6fb3eb6f6f": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "low",
    "shift": "night",
@@ -1373,6 +1400,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f7ba7a6e35e": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "high",
+   "shift": "night",
+   "title": "(withheld)"
+  },
   "f7c1b0b04ae": {
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
@@ -1469,6 +1504,14 @@
    "shift": "night",
    "title": "Workflow does not declare permissions"
   },
+  "f8e0939a2da": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/free-internship-for-boss",
+   "severity": "low",
+   "shift": "night",
+   "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
   "f8ed0908e17": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -1487,7 +1530,7 @@
   },
   "f8f944ab53c": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "high",
    "shift": "night",
@@ -1615,7 +1658,7 @@
   },
   "f9e596fa1fa": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "shift": "night",
@@ -1636,6 +1679,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "fa122df3d50": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "low",
+   "shift": "night",
+   "title": "Workflow does not declare permissions"
   },
   "fa3a5b0c516": {
    "first_seen": "2026-12-20",
@@ -1671,7 +1722,7 @@
   },
   "faaf7d4d2f8": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "high",
    "shift": "night",
@@ -1684,6 +1735,14 @@
    "severity": "high",
    "shift": "day",
    "title": "Recent critical advisory/KEV GHSA-p4f5-76q4-ffq7 affects vite"
+  },
+  "fabb55c4be5": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "low",
+   "shift": "night",
+   "title": "Workflow does not declare permissions"
   },
   "fac1777fd0b": {
    "first_seen": "2026-12-20",
@@ -1893,6 +1952,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "fc3495e8cc7": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "Raj-max-pixal/Nanjil",
+   "severity": "low",
+   "shift": "night",
+   "title": "1 third-party action(s) not pinned to a commit SHA"
+  },
   "fc6f10891de": {
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
@@ -1999,7 +2066,7 @@
   },
   "fd0bf2db452": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "shift": "night",
@@ -2063,7 +2130,7 @@
   },
   "fdaa2a0161f": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "low",
    "shift": "night",
@@ -2351,7 +2418,7 @@
   },
   "ffb6d68f8a9": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "shift": "night",
