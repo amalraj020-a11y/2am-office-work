@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-26T10:27:52+00:00",
-  "checked_at_ist": "2026-12-26T15:57:52.101202+05:30",
+  "checked_at": "2026-12-26T10:44:46+00:00",
+  "checked_at_ist": "2026-12-26T16:14:46.585613+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -24,7 +24,7 @@
       "detail": "gemini blocked until 2026-12-26T10:48:52+00:00: quota/credit exhausted (HTTP 429)"
     }
   ],
-  "jobs_last_26h": 16,
+  "jobs_last_26h": 15,
   "next_slots": [
     "bizdev_pm 2026-12-26T21:00:00+05:30",
     "localweb_pm 2026-12-26T22:00:00+05:30",
