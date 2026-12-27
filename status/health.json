@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-27T20:18:56+00:00",
-  "checked_at_ist": "2026-12-28T01:48:56.456186+05:30",
+  "checked_at": "2026-12-27T20:36:05+00:00",
+  "checked_at_ist": "2026-12-28T02:06:05.265695+05:30",
   "status": "HEALTHY",
   "issues": [],
-  "jobs_last_26h": 17,
+  "jobs_last_26h": 16,
   "next_slots": [
     "ai_research 2026-12-28T03:00:00+05:30",
     "bizdev_am 2026-12-28T09:00:00+05:30",
