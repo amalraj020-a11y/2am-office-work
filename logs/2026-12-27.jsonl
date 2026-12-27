@@ -285,3 +285,14 @@
 {"ts": "2026-12-27T18:18:06+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-27: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-27T18:18:06+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-27: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-27T18:18:06+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-27: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-27T18:35:32+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-28T00:05:32.789139+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-27, localweb_pm:2026-12-27, web_dev:2026-12-27, cyber_night:2026-12-28", "data": null}
+{"ts": "2026-12-27T18:35:32+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-27: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-27T18:35:32+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-27: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-27T18:35:32+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-27: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-27T18:35:32+00:00", "job": "c42699a16296", "level": "INFO", "msg": "START cyber_night slot=2026-12-28T00:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-27T18:35:33+00:00", "job": "c42699a16296", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/night-shift-burndown-crew", "data": null}
+{"ts": "2026-12-27T18:35:35+00:00", "job": "c42699a16296", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/multimax-ai-hub", "data": null}
+{"ts": "2026-12-27T18:35:36+00:00", "job": "c42699a16296", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Grayveyard", "data": null}
+{"ts": "2026-12-27T18:35:39+00:00", "job": "c42699a16296", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/MultiStore", "data": null}
+{"ts": "2026-12-27T18:35:40+00:00", "job": "c42699a16296", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Lumi", "data": null}
+{"ts": "2026-12-27T18:35:49+00:00", "job": "c42699a16296", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 11H/10M/17L findings (3 new, 2 resolved)", "data": null}
