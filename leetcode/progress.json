@@ -170,6 +170,25 @@
       "question_path": "leetcode-solution/day9-if-else/question.md",
       "answer_path": "leetcode-solution/day9-if-else/answer.py",
       "job_key": "leetcode:2026-12-26"
+    },
+    {
+      "slug": "power-of-two",
+      "title": "Power of Two",
+      "url": "https://leetcode.com/problems/power-of-two/",
+      "difficulty": "easy",
+      "date_ist": "2026-12-27",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 5,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "solution_path": "solutions/python/leetcode-power-of-two.py",
+      "day_number": 10,
+      "question_path": "leetcode-solution/day10-if-else/question.md",
+      "answer_path": "leetcode-solution/day10-if-else/answer.py",
+      "job_key": "leetcode:2026-12-27"
     }
   ]
 }
