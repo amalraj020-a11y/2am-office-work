@@ -1415,6 +1415,120 @@
    "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF (model)",
    "first_seen": "2026-12-27",
    "report": "2026-12-27"
+  },
+  "rd58d9b6fc2": {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+   "title": "crewAIInc/crewAI 1.15.55",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "r27cc86e273": {
+   "url": "https://commontraces.org/",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "rd5eda6d329": {
+   "url": "https://arxiv.org/abs/2612.41260v1",
+   "title": "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration (paper)",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "r4172adb01a": {
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.1",
+   "title": "fastapi/fastapi 0.169.1",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "rcba9a4f4f7": {
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "raccfebce9b": {
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "r41ab3a822b": {
+   "url": "https://github.com/yushu-ing/MacOverseas",
+   "title": "yushu-ing/MacOverseas: 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / ",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "r3b758437e1": {
+   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "ra766aacbb7": {
+   "url": "https://arxiv.org/abs/2612.41450v1",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses? (paper)",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "r0ddf3b96fc": {
+   "url": "https://arxiv.org/abs/2612.41225v1",
+   "title": "Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote r",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "r6b0d52b74f": {
+   "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "ra165e9e9cd": {
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "title": "TelegramMessenger/TinyASR (model)",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "rf5eb9c710f": {
+   "url": "https://arxiv.org/abs/2612.41447v1",
+   "title": "Strongly Language-Centric Causal World Models (paper)",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "r7838044629": {
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "r69e5f10003": {
+   "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "rf5d6aab6aa": {
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "title": "tencent/Hy4.1-flash (model)",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "r4668cf3b64": {
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "re77574ea1f": {
+   "url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
+  },
+  "rde4fc503b1": {
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF (model)",
+   "first_seen": "2026-12-28",
+   "report": "2026-12-28"
   }
  },
  "reports": [
@@ -1486,6 +1600,13 @@
    "items": 20,
    "ideas": 6,
    "top_idea": "MCP Server Security Auditor",
+   "complete": true
+  },
+  {
+   "date": "2026-12-28",
+   "items": 19,
+   "ideas": 7,
+   "top_idea": "CrewExcel Agent Hub",
    "complete": true
   }
  ]

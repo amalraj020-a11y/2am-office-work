@@ -2,6 +2,7 @@
 
 | Date (IST) | Items | Ideas | Top idea | Report |
 |---|---|---|---|---|
+| 2026-12-28 | 19 | 7 | CrewExcel Agent Hub | [2026-12-28](reports/2026-12-28.md) |
 | 2026-12-27 | 20 | 6 | MCP Server Security Auditor | [2026-12-27](reports/2026-12-27.md) |
 | 2026-12-26 | 24 | 7 | Open-Weight Coding Agent Harness | [2026-12-26](reports/2026-12-26.md) |
 | 2026-12-25 | 24 | 7 | ClaudeCode Screen Sync | [2026-12-25](reports/2026-12-25.md) |
