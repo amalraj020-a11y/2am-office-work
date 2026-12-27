@@ -159,6 +159,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "mcp-server-security-auditor-8e4d22",
+   "name": "MCP Server Security Auditor",
+   "tagline": "Scan MCP server configs & manifests for data leakage vulnerabilities locally.",
+   "idea_key": "MCP Server Security Auditor|Model Context Protocol servers lack automated exposure checks, risking unauthori",
+   "idea_title": "MCP Server Security Auditor",
+   "built_on": "2026-12-27",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
