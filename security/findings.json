@@ -60,14 +60,14 @@
    "Raj-max-pixal/Cybersecurity-Fundamentals": "2026-12-18T18:41:47.509150+00:00",
    "Raj-max-pixal/Drainage-PPT": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/Farmer-App": "2026-12-20T18:41:29.916945+00:00",
-   "Raj-max-pixal/Grayveyard": "2026-12-17T20:40:04.493812+00:00",
+   "Raj-max-pixal/Grayveyard": "2026-12-27T18:35:32.789139+00:00",
    "Raj-max-pixal/Indiaverse": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/Instagram-phishing": "2026-12-20T18:41:29.916945+00:00",
    "Raj-max-pixal/Kaval": "2026-12-24T18:34:06.062985+00:00",
-   "Raj-max-pixal/Lumi": "2026-12-18T18:41:47.509150+00:00",
+   "Raj-max-pixal/Lumi": "2026-12-27T18:35:32.789139+00:00",
    "Raj-max-pixal/Maxie": "2026-12-19T18:32:31.926703+00:00",
    "Raj-max-pixal/MazIndi": "2026-12-25T18:40:28.834750+00:00",
-   "Raj-max-pixal/MultiStore": "2026-12-18T18:41:47.509150+00:00",
+   "Raj-max-pixal/MultiStore": "2026-12-27T18:35:32.789139+00:00",
    "Raj-max-pixal/Nanjil": "2026-12-26T18:46:24.065579+00:00",
    "Raj-max-pixal/Premium-calculator": "2026-12-24T18:34:06.062985+00:00",
    "Raj-max-pixal/PromiseOs": "2026-12-18T20:07:46.438954+00:00",
@@ -88,9 +88,9 @@
    "Raj-max-pixal/janvoice-ai": "2026-12-21T18:45:08.950985+00:00",
    "Raj-max-pixal/multiflix": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/multimax": "2026-12-19T18:32:31.926703+00:00",
-   "Raj-max-pixal/multimax-ai-hub": "2026-12-17T20:40:04.493812+00:00",
+   "Raj-max-pixal/multimax-ai-hub": "2026-12-27T18:35:32.789139+00:00",
    "Raj-max-pixal/multimax.food": "2026-12-22T18:37:36.473468+00:00",
-   "Raj-max-pixal/night-shift-burndown-crew": "2026-12-17T20:40:04.493812+00:00",
+   "Raj-max-pixal/night-shift-burndown-crew": "2026-12-27T18:35:32.789139+00:00",
    "Raj-max-pixal/skills-introduction": "2026-12-20T18:41:29.916945+00:00",
    "Raj-max-pixal/studybuddy-ai-qwen": "2026-12-21T18:45:08.950985+00:00",
    "Raj-max-pixal/taraazu-agent": "2026-12-22T18:37:36.473468+00:00",
@@ -253,17 +253,9 @@
    "shift": "night",
    "title": "Vulnerable dependency semver==5.7.2 (npm): GHSA-rfgr-cjwv-66j6"
   },
-  "f09bdb7d764": {
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "repo": "Raj-max-pixal/Lumi",
-   "severity": "medium",
-   "shift": "night",
-   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
-  },
   "f09da1d53ac": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/night-shift-burndown-crew",
    "severity": "low",
    "shift": "night",
@@ -319,7 +311,7 @@
   },
   "f0e1bb26cc0": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "high",
    "shift": "night",
@@ -415,7 +407,7 @@
   },
   "f1419a0e58f": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "high",
    "shift": "night",
@@ -439,7 +431,7 @@
   },
   "f15a1fb53f9": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "high",
    "shift": "night",
@@ -695,7 +687,7 @@
   },
   "f2834c5a265": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "medium",
    "shift": "night",
@@ -791,7 +783,7 @@
   },
   "f2e28a648de": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
    "shift": "night",
@@ -855,7 +847,7 @@
   },
   "f329fae2ae9": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "high",
    "shift": "night",
@@ -895,7 +887,7 @@
   },
   "f35bee37b08": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "high",
    "shift": "night",
@@ -959,7 +951,7 @@
   },
   "f3b6e2baddd": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
    "shift": "night",
@@ -1013,9 +1005,17 @@
    "shift": "night",
    "title": "Vulnerable dependency Flask==3.1.1 (PyPI): GHSA-68rp-wp8r-4726, PYSEC-2026-2151"
   },
+  "f3e5a0df371": {
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "repo": "Raj-max-pixal/Lumi",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4"
+  },
   "f3e7fe9b225": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "high",
    "shift": "night",
@@ -1031,7 +1031,7 @@
   },
   "f40084c635f": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "low",
    "shift": "night",
@@ -1079,7 +1079,7 @@
   },
   "f44bdffb8bf": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "high",
    "shift": "night",
@@ -1127,7 +1127,7 @@
   },
   "f4cd4872706": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "high",
    "shift": "night",
@@ -1191,7 +1191,7 @@
   },
   "f50636ca4b6": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
    "shift": "night",
@@ -1223,7 +1223,7 @@
   },
   "f52d9728e9d": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/night-shift-burndown-crew",
    "severity": "medium",
    "shift": "night",
@@ -1471,7 +1471,7 @@
   },
   "f67214734aa": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "low",
    "shift": "night",
@@ -1527,7 +1527,7 @@
   },
   "f6b97c536c2": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
    "shift": "night",
@@ -1655,7 +1655,7 @@
   },
   "f7050dc0225": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "low",
    "shift": "night",
@@ -1663,7 +1663,7 @@
   },
   "f70ac9764c9": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "low",
    "shift": "night",
@@ -1687,7 +1687,7 @@
   },
   "f725631b143": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
    "shift": "night",
@@ -1903,7 +1903,7 @@
   },
   "f84ff8bd28d": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "low",
    "shift": "night",
@@ -2095,7 +2095,7 @@
   },
   "f969fdab8cf": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/night-shift-burndown-crew",
    "severity": "low",
    "shift": "night",
@@ -2111,7 +2111,7 @@
   },
   "f97c0c28223": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/night-shift-burndown-crew",
    "severity": "low",
    "shift": "night",
@@ -2124,6 +2124,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency electron==44.5.1 (npm): GHSA-jr5w-w6x2-84p9"
+  },
+  "f997b4218aa": {
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "repo": "Raj-max-pixal/night-shift-burndown-crew",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4"
   },
   "f99b83f2f44": {
    "first_seen": "2026-12-18",
@@ -2207,7 +2215,7 @@
   },
   "fa0c1b492f6": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/night-shift-burndown-crew",
    "severity": "medium",
    "shift": "night",
@@ -2327,7 +2335,7 @@
   },
   "fadbb63eea5": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "low",
    "shift": "night",
@@ -2423,11 +2431,19 @@
   },
   "fb6599377e8": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency body-parser==1.20.8 (npm): GHSA-27r3-jxmh-p828"
+  },
+  "fb6dc7d0898": {
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "repo": "Raj-max-pixal/MultiStore",
+   "severity": "low",
+   "shift": "night",
+   "title": "Dependabot (automatic dependency updates) is not configured"
   },
   "fb7088b8ca9": {
    "first_seen": "2026-12-20",
@@ -2479,7 +2495,7 @@
   },
   "fbb74f123a6": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/MultiStore",
    "severity": "low",
    "shift": "night",
@@ -2543,7 +2559,7 @@
   },
   "fbfff855aca": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "high",
    "shift": "night",
@@ -2567,7 +2583,7 @@
   },
   "fc23abae8b7": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
    "shift": "night",
@@ -2703,7 +2719,7 @@
   },
   "fca4515669c": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
    "shift": "night",
@@ -2767,7 +2783,7 @@
   },
   "fd2179f8aa0": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
    "shift": "night",
@@ -2775,7 +2791,7 @@
   },
   "fd260052882": {
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
    "shift": "night",
@@ -2879,7 +2895,7 @@
   },
   "fdc7e298a19": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "low",
    "shift": "night",
@@ -2975,7 +2991,7 @@
   },
   "fe11af677a7": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/night-shift-burndown-crew",
    "severity": "low",
    "shift": "night",
@@ -3079,7 +3095,7 @@
   },
   "fecc2408e86": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "high",
    "shift": "night",
@@ -3124,14 +3140,6 @@
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
-  },
-  "ff0bedbb348": {
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "repo": "Raj-max-pixal/night-shift-burndown-crew",
-   "severity": "medium",
-   "shift": "night",
-   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
   },
   "ff17069b0d1": {
    "first_seen": "2026-12-26",
@@ -3286,5 +3294,26 @@
    "title": "Vulnerable dependency extract-zip==2.0.1 (npm): GHSA-7pqw-9j4j-h8q3, GHSA-jmr9-qjv8-65gv"
   }
  },
- "resolved": []
+ "resolved": [
+  {
+   "fingerprint": "ff0bedbb348",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "repo": "Raj-max-pixal/night-shift-burndown-crew",
+   "resolved": "2026-12-28",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
+  },
+  {
+   "fingerprint": "f09bdb7d764",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "repo": "Raj-max-pixal/Lumi",
+   "resolved": "2026-12-28",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
+  }
+ ]
 }
