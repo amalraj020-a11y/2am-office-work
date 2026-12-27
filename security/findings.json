@@ -45,7 +45,12 @@
    "Raj-max-pixal/taraazu-home": "2026-12-22T06:32:48.644498+00:00",
    "Raj-max-pixal/virtual-retail-database-design": "2026-12-20T06:36:24.527129+00:00",
    "Raj-max-pixal/votemate-ai": "2026-12-25T06:36:25.403337+00:00",
-   "amalraj020-a11y/2am-office-work": "2026-12-26T06:43:33.081325+00:00"
+   "amalraj020-a11y/11am-office-work": "2026-12-27T07:06:28.401915+00:00",
+   "amalraj020-a11y/12am-office-work": "2026-12-27T07:06:28.401915+00:00",
+   "amalraj020-a11y/2am-office-work": "2026-12-26T06:43:33.081325+00:00",
+   "amalraj020-a11y/3am-office-work": "2026-12-27T07:06:28.401915+00:00",
+   "amalraj020-a11y/9am-office-work": "2026-12-27T07:06:28.401915+00:00",
+   "amalraj020-a11y/automated-YT-operations": "2026-12-27T07:06:28.401915+00:00"
   },
   "night": {
    "Raj-max-pixal/AnimeVerse-": "2026-12-23T18:44:31.085209+00:00",
@@ -112,10 +117,34 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "f008c18b692": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f0109eada84": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f01a0f57789": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f01c789fa98": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
@@ -144,6 +173,22 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f051dfe7315": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f054f3ab1f1": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f07565d6c35": {
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -159,6 +204,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency fast-uri==3.1.8 (npm): GHSA-333x-w4r6-6crp, GHSA-w74x-v6f9-j3xg, GHSA-wjr9-j795-jxcr, GHSA-xhq7-xmqj-769h"
+  },
+  "f07b7a9ac2e": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f08d891fadb": {
    "first_seen": "2026-12-23",
@@ -216,6 +269,14 @@
    "shift": "night",
    "title": "2 third-party action(s) not pinned to a commit SHA"
   },
+  "f0a2f9d0460": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f0a4585febc": {
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
@@ -231,6 +292,14 @@
    "severity": "low",
    "shift": "night",
    "title": "1 third-party action(s) not pinned to a commit SHA"
+  },
+  "f0b15a1e5a7": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f0b33a73719": {
    "first_seen": "2026-12-24",
@@ -272,6 +341,14 @@
    "shift": "night",
    "title": "Vulnerable dependency minimatch==9.0.9 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
   },
+  "f0f9f1e5f6b": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f1071431d3d": {
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
@@ -292,6 +369,22 @@
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f1128e9eff7": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f112cb67e10": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
@@ -328,6 +421,14 @@
    "shift": "night",
    "title": "Vulnerable dependency browserslist==4.28.2 (npm): GHSA-73wf-gq98-2v4g, GHSA-c83g-rgw3-j3cx"
   },
+  "f15760210c8": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f1579acb9ff": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -351,6 +452,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency websocket-driver==0.7.5 (npm): GHSA-7487-9gcw-9w8w, GHSA-9g4r-f5gq-qjrr, GHSA-c4gv-fww2-jp3r, GHSA-j7r2-xppq-m353 ..."
+  },
+  "f16c0913ab1": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f17562bc774": {
    "first_seen": "2026-12-24",
@@ -400,6 +509,14 @@
    "shift": "night",
    "title": "Vulnerable dependency postcss==8.4.31 (npm): GHSA-6g55-p6wh-862q, GHSA-fxqj-rqcc-2cmp, GHSA-qx2v-qp2m-jg93, GHSA-r28c-9q8g-f849"
   },
+  "f1af5d67b0a": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f1b00dab5df": {
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
@@ -408,6 +525,14 @@
    "shift": "night",
    "title": "Vulnerable dependency nanoid==3.3.15 (npm): GHSA-28wg-ghj8-5hjv, GHSA-2v37-7h3g-55p8"
   },
+  "f1b054da30b": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f1bb996aeff": {
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
@@ -415,6 +540,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
+  },
+  "f1c38bc84df": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f1c5b457379": {
    "first_seen": "2026-12-18",
@@ -463,6 +596,22 @@
    "severity": "high",
    "shift": "day",
    "title": "SQL statement built with string formatting"
+  },
+  "f2391da995d": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f2393b25c49": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f241caa2363": {
    "first_seen": "2026-12-22",
@@ -536,6 +685,14 @@
    "shift": "night",
    "title": "Vulnerable dependency @babel/core==7.28.5 (npm): GHSA-4x5r-pxfx-6jf8"
   },
+  "f274a92f255": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f2834c5a265": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -543,6 +700,22 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency semver==6.3.1 (npm): GHSA-rfgr-cjwv-66j6"
+  },
+  "f285f086ce9": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f28751b33ef": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f29792d74f8": {
    "first_seen": "2026-12-21",
@@ -560,6 +733,22 @@
    "shift": "night",
    "title": "Vulnerable dependency vite==7.3.1 (npm): GHSA-4w7w-66w2-5vf9, GHSA-587h-7wmj-h5pm, GHSA-698v-4r3x-3vcv, GHSA-9jrq-w75r-8gcw ..."
   },
+  "f2a1e931134": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f2ab67870d8": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f2ba16245ac": {
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-27",
@@ -568,6 +757,22 @@
    "shift": "night",
    "title": "1 third-party action(s) not pinned to a commit SHA"
   },
+  "f2ba7ee8378": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f2c4425de99": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f2c8f4e3188": {
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
@@ -575,6 +780,14 @@
    "severity": "low",
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
+  },
+  "f2cac63e865": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f2e28a648de": {
    "first_seen": "2026-12-19",
@@ -599,6 +812,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency postcss==8.5.16 (npm): GHSA-fxqj-rqcc-2cmp, GHSA-r28c-9q8g-f849"
+  },
+  "f2f782b5be9": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f3020adc3e6": {
    "first_seen": "2026-12-24",
@@ -744,6 +965,22 @@
    "shift": "night",
    "title": "Vulnerable dependency baseline-browser-mapping==2.10.17 (npm): GHSA-w5vr-8v7q-w6rv"
   },
+  "f3bdba4a86c": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f3be969c7fb": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f3c186f516c": {
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
@@ -864,6 +1101,14 @@
    "shift": "day",
    "title": "Recent critical advisory/KEV GHSA-p4f5-76q4-ffq7 affects vite"
   },
+  "f45d5d342c5": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f45e87cd239": {
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
@@ -904,6 +1149,14 @@
    "shift": "night",
    "title": "Vulnerable dependency source-map-js==1.2.1 (npm): GHSA-68fv-2mgg-jv7q"
   },
+  "f4daa89e7aa": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f4e3ce0edb2": {
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
@@ -911,6 +1164,14 @@
    "severity": "low",
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
+  },
+  "f4ee1e5eba3": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f4efcbac4d5": {
    "first_seen": "2026-12-24",
@@ -943,6 +1204,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency brace-expansion==1.1.16 (npm): GHSA-6j4f-fj2g-mc7p, GHSA-mh99-v99m-4gvg, GHSA-q2hr-2g5m-vwhr, GHSA-qhr7-859c-m2p7 ..."
+  },
+  "f517595111d": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f51e30f5cad": {
    "first_seen": "2026-12-20",
@@ -1032,6 +1301,14 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "f5bb2d4f1e9": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f5d4250ad5c": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -1056,6 +1333,14 @@
    "shift": "night",
    "title": "Vulnerable dependency minimatch==9.0.9 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
   },
+  "f5dca1057a6": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f5e072744da": {
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26",
@@ -1063,6 +1348,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f5e9c214eda": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f5f7b12bd44": {
    "first_seen": "2026-12-24",
@@ -1144,6 +1437,14 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "f65f87d3d61": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f66547f956d": {
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
@@ -1184,6 +1485,14 @@
    "shift": "night",
    "title": "Vulnerable dependency minimatch==10.2.6 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
   },
+  "f6797658a30": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f687b7cad75": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -1208,6 +1517,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f6ae56b3011": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f6b97c536c2": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -1224,6 +1541,14 @@
    "shift": "night",
    "title": "Vulnerable dependency source-map-js==1.2.1 (npm): GHSA-68fv-2mgg-jv7q"
   },
+  "f6c390b58d3": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f6c5cd1e9ac": {
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
@@ -1231,6 +1556,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency minimatch==3.1.2 (npm): GHSA-23c5-xmqv-rm74, GHSA-3ppc-4f35-3m26, GHSA-7r86-cg39-jmmj"
+  },
+  "f6c97f0c37e": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f6ce1687bbf": {
    "first_seen": "2026-12-22",
@@ -1248,6 +1581,14 @@
    "shift": "night",
    "title": "3 third-party action(s) not pinned to a commit SHA"
   },
+  "f6d41ba0d88": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f6dd16f022f": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -1255,6 +1596,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f6e9ca174b8": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f6f6a055824": {
    "first_seen": "2026-12-19",
@@ -1287,6 +1636,14 @@
    "severity": "low",
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
+  },
+  "f6fddcfc42f": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f6fe9f45dec": {
    "first_seen": "2026-12-20",
@@ -1344,6 +1701,22 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "f75d182aec5": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f771c93c862": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f77946cc0ee": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -1376,6 +1749,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f796ccc6d60": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f7a85f92c5d": {
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -1383,6 +1764,14 @@
    "severity": "low",
    "shift": "night",
    "title": "4 third-party action(s) not pinned to a commit SHA"
+  },
+  "f7b1e1ee2ba": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f7b2d3ceed7": {
    "first_seen": "2026-12-18",
@@ -1424,6 +1813,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f7d1b5f7c14": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f7e251059b7": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -1432,10 +1829,42 @@
    "shift": "day",
    "title": "Recent high advisory/KEV CVE-2025-29927 may relate to next"
   },
+  "f7ed2e87613": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f7f2ff5dc4f": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f80423484a4": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f830ddf6c1c": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f83f0efa934": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
@@ -1456,6 +1885,22 @@
    "shift": "night",
    "title": "Vulnerable dependency react-router==7.18.1 (npm): GHSA-2rq8-3rm6-2w8f, GHSA-7m2v-44vx-v55w, GHSA-8wpx-2pj4-ggvx, GHSA-mjj8-rxh9-q8f5 ..."
   },
+  "f84a6572123": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f84f64cc3e7": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f84ff8bd28d": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -1471,6 +1916,14 @@
    "severity": "low",
    "shift": "day",
    "title": "Weak hash sha1"
+  },
+  "f856af4a1c2": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f85cf97580c": {
    "first_seen": "2026-12-23",
@@ -1488,6 +1941,14 @@
    "shift": "night",
    "title": "(withheld)"
   },
+  "f86fe4e79f3": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f8856dc17f8": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -1496,6 +1957,22 @@
    "shift": "day",
    "title": "Weak hash sha1"
   },
+  "f8861332f4a": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f8a21df454a": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f8b9d13c5ab": {
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
@@ -1503,6 +1980,14 @@
    "severity": "low",
    "shift": "night",
    "title": "Workflow does not declare permissions"
+  },
+  "f8c9848b3a1": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f8e0939a2da": {
    "first_seen": "2026-12-27",
@@ -1519,6 +2004,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f8f2400775d": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f8f4b0d05cc": {
    "first_seen": "2026-12-24",
@@ -1552,6 +2045,14 @@
    "shift": "night",
    "title": "Vulnerable dependency js-yaml==4.3.1 (npm): GHSA-2883-xcg3-v3hh"
   },
+  "f92623f0618": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f940e96e786": {
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
@@ -1559,6 +2060,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency brace-expansion==1.1.15 (npm): GHSA-3jxr-9vmj-r5cp, GHSA-6j4f-fj2g-mc7p, GHSA-mh99-v99m-4gvg, GHSA-q2hr-2g5m-vwhr ..."
+  },
+  "f94698efb32": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f9541c39e51": {
    "first_seen": "2026-12-20",
@@ -1632,6 +2141,14 @@
    "shift": "night",
    "title": "Vulnerable dependency minimatch==10.2.6 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
   },
+  "f99de6fb018": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f9a05396d9b": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -1648,6 +2165,14 @@
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
   },
+  "f9b3704f627": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f9b56f92dfc": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -1655,6 +2180,22 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency tar==7.5.22 (npm): GHSA-25mm-r35j-6hgm, GHSA-343g-5v7x-x325, GHSA-3wwj-8j6r-q339, GHSA-4pf9-5fpx-xmr6 ..."
+  },
+  "f9c3cffdfeb": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "f9cd1d557c2": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f9e596fa1fa": {
    "first_seen": "2026-12-18",
@@ -1712,6 +2253,14 @@
    "shift": "day",
    "title": "Recent critical advisory/KEV GHSA-p4f5-76q4-ffq7 affects vite"
   },
+  "fa5dfcf3eff": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fa62e988c1c": {
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
@@ -1719,6 +2268,22 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
+  },
+  "fa71981e590": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fa8abf0f464": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "faaf7d4d2f8": {
    "first_seen": "2026-12-18",
@@ -1744,6 +2309,14 @@
    "shift": "night",
    "title": "Workflow does not declare permissions"
   },
+  "fac00c2ece2": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fac1777fd0b": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -1760,6 +2333,14 @@
    "shift": "night",
    "title": "Workflow does not declare permissions"
   },
+  "faeaa53328e": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fafc8698d8a": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -1768,10 +2349,34 @@
    "shift": "day",
    "title": "Missing Permissions-Policy"
   },
+  "fb18bf67cbc": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fb2429a4947": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fb328201051": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
    "repo": "Raj-max-pixal/PromiseOs",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fb50803ad98": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
@@ -1784,6 +2389,14 @@
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
   },
+  "fb542355faf": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fb5639a79cb": {
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
@@ -1791,6 +2404,22 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency websocket-driver==0.7.5 (npm): GHSA-7487-9gcw-9w8w, GHSA-9g4r-f5gq-qjrr, GHSA-c4gv-fww2-jp3r, GHSA-j7r2-xppq-m353 ..."
+  },
+  "fb593f37edd": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fb5d6877282": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fb6599377e8": {
    "first_seen": "2026-12-19",
@@ -1855,6 +2484,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "fbbc5182bc7": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fbc0594c7d1": {
    "first_seen": "2026-12-22",
@@ -1960,6 +2597,38 @@
    "shift": "night",
    "title": "1 third-party action(s) not pinned to a commit SHA"
   },
+  "fc41d61823f": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fc430dbe165": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fc54477aeb8": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fc57d6d9b3c": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fc6f10891de": {
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
@@ -2016,6 +2685,14 @@
    "shift": "night",
    "title": "Vulnerable dependency postcss==8.5.6 (npm): GHSA-6g55-p6wh-862q, GHSA-fxqj-rqcc-2cmp, GHSA-qx2v-qp2m-jg93, GHSA-r28c-9q8g-f849"
   },
+  "fc95670510d": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fca04bf9ff9": {
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
@@ -2031,6 +2708,14 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency fast-uri==3.1.8 (npm): GHSA-333x-w4r6-6crp, GHSA-w74x-v6f9-j3xg, GHSA-wjr9-j795-jxcr, GHSA-xhq7-xmqj-769h"
+  },
+  "fcc55ca7a64": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fcd6e486553": {
    "first_seen": "2026-12-26",
@@ -2063,6 +2748,14 @@
    "severity": "low",
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
+  },
+  "fcfedfed640": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fd0bf2db452": {
    "first_seen": "2026-12-18",
@@ -2112,6 +2805,22 @@
    "shift": "night",
    "title": "Vulnerable dependency dompurify==3.4.11 (npm): GHSA-55q2-fjhq-7xh7, GHSA-6688-9rhm-gjv2, GHSA-c2j3-45gr-mqc4, GHSA-c6gr-qvv4-5v3f ..."
   },
+  "fd50ad5b723": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fd55ff1f744": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fd7bc2e85c5": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -2160,6 +2869,14 @@
    "shift": "day",
    "title": "Recent critical advisory/KEV GHSA-p4f5-76q4-ffq7 affects vite"
   },
+  "fdc37290dc8": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fdc7e298a19": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -2167,6 +2884,14 @@
    "severity": "low",
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
+  },
+  "fdc7ecfb584": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fdcec1597cd": {
    "first_seen": "2026-12-25",
@@ -2176,6 +2901,22 @@
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
   },
+  "fdd1526cdb5": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fdd281ff93f": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fdd92a8396e": {
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -2183,6 +2924,14 @@
    "severity": "low",
    "shift": "night",
    "title": "4 third-party action(s) not pinned to a commit SHA"
+  },
+  "fdd95e748f4": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fde30df2d1c": {
    "first_seen": "2026-12-21",
@@ -2232,6 +2981,22 @@
    "shift": "night",
    "title": "Workflow does not declare permissions"
   },
+  "fe1b3c426f7": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fe2e04deb69": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "fe36c877286": {
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -2239,6 +3004,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "fe3f52fac15": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fe4d1fc15ef": {
    "first_seen": "2026-12-23",
@@ -2255,6 +3028,22 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency picomatch==4.0.3 (npm): GHSA-3v7f-55p6-f55p, GHSA-c2c7-rcm5-vvqj"
+  },
+  "fe5dc9be72e": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fe62beafa87": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fe6d8fe33d1": {
    "first_seen": "2026-12-20",
@@ -2352,6 +3141,14 @@
    "shift": "night",
    "title": "(withheld)"
   },
+  "ff1bbfadfab": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "ff229cde072": {
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
@@ -2368,6 +3165,22 @@
    "shift": "night",
    "title": "Vulnerable dependency @grpc/grpc-js==1.9.16 (npm): GHSA-f596-whhp-79r4, GHSA-m9gg-hp2v-232j"
   },
+  "ff28cc59901": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "ff2e2ab7469": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "ff4dfa328f6": {
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -2383,6 +3196,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency postcss==8.4.38 (npm): GHSA-6g55-p6wh-862q, GHSA-fxqj-rqcc-2cmp, GHSA-qx2v-qp2m-jg93, GHSA-r28c-9q8g-f849"
+  },
+  "ff63521d0b7": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "ff709d9dd9e": {
    "first_seen": "2026-12-21",
@@ -2412,6 +3233,22 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "repo": "Raj-max-pixal/Maxie",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "ff9e596f458": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "ffa45593f04": {
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "repo": "amalraj020-a11y/11am-office-work",
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
