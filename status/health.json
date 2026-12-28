@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-28T04:22:10+00:00",
-  "checked_at_ist": "2026-12-28T09:52:10.023397+05:30",
+  "checked_at": "2026-12-28T04:39:07+00:00",
+  "checked_at_ist": "2026-12-28T10:09:07.367557+05:30",
   "status": "DEGRADED",
   "issues": [
     {
       "severity": "warning",
       "type": "AI_PROVIDER_TIMEOUT",
       "job": null,
-      "detail": "gemini:gemini-3.8-flash blocked until 2026-12-28T04:32:44+00:00: model timed out twice"
+      "detail": "gemini:gemini-3.8-flash blocked until 2026-12-28T05:41:03+00:00: model timed out twice"
     }
   ],
-  "jobs_last_26h": 15,
+  "jobs_last_26h": 16,
   "next_slots": [
-    "localweb_am 2026-12-28T10:00:00+05:30",
     "app_dev 2026-12-28T11:00:00+05:30",
     "cyber_day 2026-12-28T12:00:00+05:30",
-    "leetcode 2026-12-28T13:00:00+05:30"
+    "leetcode 2026-12-28T13:00:00+05:30",
+    "report_pm 2026-12-28T14:00:00+05:30"
   ]
 }
