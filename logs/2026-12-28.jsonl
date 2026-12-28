@@ -311,3 +311,14 @@
 {"ts": "2026-12-28T18:26:30+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-28: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-28T18:26:30+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-28: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-28T18:26:30+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-28: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-28T18:43:41+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-29T00:13:41.927169+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-28, localweb_pm:2026-12-28, web_dev:2026-12-28, cyber_night:2026-12-29", "data": null}
+{"ts": "2026-12-28T18:43:41+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-28: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-28T18:43:41+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-28: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-28T18:43:41+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-28: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-28T18:43:41+00:00", "job": "33d78a373840", "level": "INFO", "msg": "START cyber_night slot=2026-12-29T00:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-28T18:43:42+00:00", "job": "33d78a373840", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Cleanweather", "data": null}
+{"ts": "2026-12-28T18:43:43+00:00", "job": "33d78a373840", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Cybersecurity-Fundamentals", "data": null}
+{"ts": "2026-12-28T18:43:43+00:00", "job": "33d78a373840", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/firewatch-ai-nasa", "data": null}
+{"ts": "2026-12-28T18:43:44+00:00", "job": "33d78a373840", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Saarthi-Voice", "data": null}
+{"ts": "2026-12-28T18:43:44+00:00", "job": "33d78a373840", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/daily-leetcode", "data": null}
+{"ts": "2026-12-28T18:43:45+00:00", "job": "33d78a373840", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 0H/0M/7L findings (0 new, 0 resolved)", "data": null}
