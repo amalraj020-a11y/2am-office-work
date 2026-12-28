@@ -1529,6 +1529,132 @@
    "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF (model)",
    "first_seen": "2026-12-28",
    "report": "2026-12-28"
+  },
+  "rd6b64eee9f": {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56",
+   "title": "crewAIInc/crewAI 1.15.56",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r1710eb37c6": {
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "rfe58b6acde": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "title": "CVE-2026-152654: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Pa",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r4713c06b6f": {
+   "url": "https://github.com/clipy-recorder/codex-screen-recorder",
+   "title": "clipy-recorder/codex-screen-recorder: Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or l",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "rbaa9e1df49": {
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.1",
+   "title": "fastapi/fastapi 0.170.1",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r5837efec41": {
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "ra43f31c48a": {
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r17ffca57cd": {
+   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+   "title": "neuphonic/neutts-mini-1 (model)",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "rfd53a814b1": {
+   "url": "https://github.com/day50-dev/unrefuse",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "red787b9694": {
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r98f16b9132": {
+   "url": "https://arxiv.org/abs/2612.41437v1",
+   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents (paper)",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r51a3dc8899": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "title": "CVE-2026-139968: Six Apart Movable Type - Six Apart Movable Type Code Injection Vulnerability",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "rfd9c32f416": {
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r1b33d96179": {
+   "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r559dfe99a6": {
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "title": "inclusionAI/Ling-3.3-flash (model)",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "re290a2b72f": {
+   "url": "https://arxiv.org/abs/2612.41435v1",
+   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure (paper)",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r4401f27b0d": {
+   "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r1cda820f7e": {
+   "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+   "title": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF (model)",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r4826c9553b": {
+   "url": "https://arxiv.org/abs/2612.41432v1",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (paper)",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "ree6700219f": {
+   "url": "https://arxiv.org/abs/2612.41217v1",
+   "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents (paper)",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
+  },
+  "r930ad36c1a": {
+   "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+   "first_seen": "2026-12-29",
+   "report": "2026-12-29"
   }
  },
  "reports": [
@@ -1607,6 +1733,13 @@
    "items": 19,
    "ideas": 7,
    "top_idea": "CrewExcel Agent Hub",
+   "complete": true
+  },
+  {
+   "date": "2026-12-29",
+   "items": 21,
+   "ideas": 7,
+   "top_idea": "CI/CD Ephemeral Code Security Auditor",
    "complete": true
   }
  ]
