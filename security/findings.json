@@ -16,7 +16,7 @@
    "Raj-max-pixal/Maxie": "2026-12-21T06:38:52.172628+00:00",
    "Raj-max-pixal/MazIndi": "2026-12-25T06:36:25.403337+00:00",
    "Raj-max-pixal/MultiStore": "2026-12-19T06:45:06.468772+00:00",
-   "Raj-max-pixal/Nanjil": "2026-12-17T20:41:05.754259+00:00",
+   "Raj-max-pixal/Nanjil": "2026-12-28T06:39:46.279564+00:00",
    "Raj-max-pixal/Premium-calculator": "2026-12-26T06:43:33.081325+00:00",
    "Raj-max-pixal/PromiseOs": "2026-12-20T06:36:24.527129+00:00",
    "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-17T20:41:05.754259+00:00",
@@ -45,12 +45,16 @@
    "Raj-max-pixal/taraazu-home": "2026-12-22T06:32:48.644498+00:00",
    "Raj-max-pixal/virtual-retail-database-design": "2026-12-20T06:36:24.527129+00:00",
    "Raj-max-pixal/votemate-ai": "2026-12-25T06:36:25.403337+00:00",
+   "amalraj020-a11y/10am-office-work": "2026-12-28T06:39:46.279564+00:00",
    "amalraj020-a11y/11am-office-work": "2026-12-27T07:06:28.401915+00:00",
    "amalraj020-a11y/12am-office-work": "2026-12-27T07:06:28.401915+00:00",
    "amalraj020-a11y/2am-office-work": "2026-12-26T06:43:33.081325+00:00",
    "amalraj020-a11y/3am-office-work": "2026-12-27T07:06:28.401915+00:00",
    "amalraj020-a11y/9am-office-work": "2026-12-27T07:06:28.401915+00:00",
-   "amalraj020-a11y/automated-YT-operations": "2026-12-27T07:06:28.401915+00:00"
+   "amalraj020-a11y/Automatic-whatsapp-caller": "2026-12-28T06:39:46.279564+00:00",
+   "amalraj020-a11y/amalraj020-a11y": "2026-12-28T06:39:46.279564+00:00",
+   "amalraj020-a11y/automated-YT-operations": "2026-12-27T07:06:28.401915+00:00",
+   "amalraj020-a11y/free-internship-for-boss": "2026-12-28T06:39:46.279564+00:00"
   },
   "night": {
    "Raj-max-pixal/AnimeVerse-": "2026-12-23T18:44:31.085209+00:00",
@@ -156,6 +160,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency sharp==0.34.5 (npm): GHSA-f88m-g3jw-g9cj, GHSA-rgj7-g3m4-5g8c, GHSA-wq5f-xc86-pv6w"
+  },
+  "f03a3fd295e": {
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "repo": "amalraj020-a11y/10am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f03d5d50fb1": {
    "first_seen": "2026-12-22",
@@ -549,6 +561,14 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "f1cc0e7bcd8": {
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "repo": "amalraj020-a11y/10am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f1de1b2f19c": {
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
@@ -863,7 +883,7 @@
   },
   "f343f5e4e28": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Nanjil",
    "severity": "medium",
    "shift": "day",
@@ -1132,6 +1152,14 @@
    "severity": "high",
    "shift": "night",
    "title": "Vulnerable dependency re2js==2.8.6 (npm): GHSA-gg6h-894w-4m9c"
+  },
+  "f4d04fa6314": {
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "repo": "amalraj020-a11y/10am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "f4d12217bcb": {
    "first_seen": "2026-12-20",
@@ -1757,6 +1785,14 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "f7a2b14450f": {
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "repo": "amalraj020-a11y/10am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
   "f7a85f92c5d": {
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -2103,7 +2139,7 @@
   },
   "f973ae84a59": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "repo": "Raj-max-pixal/Nanjil",
    "severity": "medium",
    "shift": "day",
@@ -2748,6 +2784,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "fcf6be7bb88": {
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "repo": "amalraj020-a11y/10am-office-work",
+   "severity": "medium",
+   "shift": "day",
+   "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
   "fcfa1dde06a": {
    "first_seen": "2026-12-23",
