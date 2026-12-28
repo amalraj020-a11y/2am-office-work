@@ -189,6 +189,25 @@
       "question_path": "leetcode-solution/day10-if-else/question.md",
       "answer_path": "leetcode-solution/day10-if-else/answer.py",
       "job_key": "leetcode:2026-12-27"
+    },
+    {
+      "slug": "day-of-the-year",
+      "title": "Day of the Year",
+      "url": "https://leetcode.com/problems/day-of-the-year/",
+      "difficulty": "easy",
+      "date_ist": "2026-12-28",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 4,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "solution_path": "solutions/python/leetcode-day-of-the-year.py",
+      "day_number": 11,
+      "question_path": "leetcode-solution/day11-if-else/question.md",
+      "answer_path": "leetcode-solution/day11-if-else/answer.py",
+      "job_key": "leetcode:2026-12-28"
     }
   ]
 }
