@@ -75,3 +75,9 @@
 {"ts": "2026-12-28T05:48:05+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-28: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-28T05:48:05+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-28: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-28T05:48:05+00:00", "job": null, "level": "INFO", "msg": "skip app_dev:2026-12-28: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-28T06:05:05+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-28T11:35:05.914798+05:30 IST: 3 due slot(s): bizdev_am:2026-12-28, localweb_am:2026-12-28, app_dev:2026-12-28", "data": null}
+{"ts": "2026-12-28T06:05:05+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-28: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-28T06:05:05+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-28: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-28T06:05:06+00:00", "job": "1652bbcda9d9", "level": "INFO", "msg": "START app_dev slot=2026-12-28T11:00:00+05:30 attempt=2 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-28T06:07:21+00:00", "job": "1652bbcda9d9", "level": "WARN", "msg": "app build failed checks: ['doctype_lang']", "data": null}
+{"ts": "2026-12-28T06:07:21+00:00", "job": "1652bbcda9d9", "level": "INFO", "msg": "END app_dev status=FAILED provider=gemini :: Prototype did not pass its checks (doctype_lang); nothing published.", "data": null}
