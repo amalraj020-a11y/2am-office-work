@@ -98,3 +98,8 @@
 {"ts": "2026-12-28T06:40:00+00:00", "job": "cb45dfd51b19", "level": "INFO", "msg": "[day] inspecting amalraj020-a11y/Automatic-whatsapp-caller", "data": null}
 {"ts": "2026-12-28T06:40:01+00:00", "job": "cb45dfd51b19", "level": "INFO", "msg": "[day] inspecting Raj-max-pixal/Nanjil", "data": null}
 {"ts": "2026-12-28T06:40:03+00:00", "job": "cb45dfd51b19", "level": "INFO", "msg": "END cyber_day status=COMPLETED provider=None :: Day shift: 5/5 repos inspected, 0H/12M/0L findings (5 new, 0 resolved)", "data": null}
+{"ts": "2026-12-28T06:57:00+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-28T12:27:00.537731+05:30 IST: 4 due slot(s): bizdev_am:2026-12-28, localweb_am:2026-12-28, app_dev:2026-12-28, cyber_day:2026-12-28", "data": null}
+{"ts": "2026-12-28T06:57:00+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-28: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-28T06:57:00+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-28: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-28T06:57:00+00:00", "job": null, "level": "INFO", "msg": "skip app_dev:2026-12-28: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-28T06:57:00+00:00", "job": null, "level": "INFO", "msg": "skip cyber_day:2026-12-28: already done, locked or retry not yet due", "data": null}
