@@ -1,21 +1,13 @@
 {
-  "checked_at": "2026-12-29T07:21:41+00:00",
-  "checked_at_ist": "2026-12-29T12:51:41.190699+05:30",
-  "status": "CRITICAL",
-  "issues": [
-    {
-      "severity": "critical",
-      "type": "JOB_FAILED",
-      "job": "app_dev:2026-12-28",
-      "detail": null,
-      "attempts": 3
-    }
-  ],
+  "checked_at": "2026-12-29T07:38:52+00:00",
+  "checked_at_ist": "2026-12-29T13:08:52.795496+05:30",
+  "status": "HEALTHY",
+  "issues": [],
   "jobs_last_26h": 16,
   "next_slots": [
-    "leetcode 2026-12-29T13:00:00+05:30",
     "report_pm 2026-12-29T14:00:00+05:30",
     "qa_maintenance 2026-12-29T15:00:00+05:30",
-    "bizdev_pm 2026-12-29T21:00:00+05:30"
+    "bizdev_pm 2026-12-29T21:00:00+05:30",
+    "localweb_pm 2026-12-29T22:00:00+05:30"
   ]
 }
