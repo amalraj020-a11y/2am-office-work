@@ -260,3 +260,8 @@
 {"ts": "2026-12-29T15:07:13+00:00", "job": null, "level": "INFO", "msg": "skip qa_maintenance:2026-12-29: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-29T15:24:41+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-29T20:54:40.993107+05:30 IST: 1 due slot(s): qa_maintenance:2026-12-29", "data": null}
 {"ts": "2026-12-29T15:24:41+00:00", "job": null, "level": "INFO", "msg": "skip qa_maintenance:2026-12-29: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-29T15:41:55+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-29T21:11:55.185310+05:30 IST: 1 due slot(s): bizdev_pm:2026-12-29", "data": null}
+{"ts": "2026-12-29T15:41:55+00:00", "job": "24ef22df8df5", "level": "INFO", "msg": "START bizdev_pm slot=2026-12-29T21:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-29T15:43:07+00:00", "job": "24ef22df8df5", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=1", "data": null}
+{"ts": "2026-12-29T15:43:25+00:00", "job": "24ef22df8df5", "level": "WARN", "msg": "demo failed checks: ['no_invented_claims']", "data": null}
+{"ts": "2026-12-29T15:43:27+00:00", "job": "24ef22df8df5", "level": "INFO", "msg": "END bizdev_pm status=COMPLETED provider=gemini :: 1 discovered, 1 verified, 0 demos built, 2 emails attempted, 2 accepted by provider.", "data": null}
