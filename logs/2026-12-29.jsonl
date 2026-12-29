@@ -104,3 +104,9 @@
 {"ts": "2026-12-29T07:38:52+00:00", "job": "3222ed85a3ab", "level": "INFO", "msg": "START leetcode slot=2026-12-29T13:00:00+05:30 attempt=1 account=Raj-max-pixal", "data": null}
 {"ts": "2026-12-29T07:38:52+00:00", "job": "3222ed85a3ab", "level": "INFO", "msg": "selected number-of-steps-to-reduce-a-number-to-zero (https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/)", "data": null}
 {"ts": "2026-12-29T07:39:43+00:00", "job": "3222ed85a3ab", "level": "INFO", "msg": "END leetcode status=COMPLETED provider=gemini :: Solved and locally verified 'Number of Steps to Reduce a Number to Zero' (4/4 tests). Saved to repo (day 12: leetcode-solution/day12-if-else/answer.py). LeetCode submission NOT performed; acceptance UNVERIFIED.", "data": null}
+{"ts": "2026-12-29T07:56:02+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-29T13:26:02.725973+05:30 IST: 5 due slot(s): bizdev_am:2026-12-29, localweb_am:2026-12-29, app_dev:2026-12-29, cyber_day:2026-12-29, leetcode:2026-12-29", "data": null}
+{"ts": "2026-12-29T07:56:02+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-29: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-29T07:56:02+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2026-12-29: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-29T07:56:02+00:00", "job": null, "level": "INFO", "msg": "skip app_dev:2026-12-29: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-29T07:56:02+00:00", "job": null, "level": "INFO", "msg": "skip cyber_day:2026-12-29: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-29T07:56:02+00:00", "job": null, "level": "INFO", "msg": "skip leetcode:2026-12-29: already done, locked or retry not yet due", "data": null}
