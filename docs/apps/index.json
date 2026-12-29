@@ -179,6 +179,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "voice-guided-screen-recorder-for-codex-3580ee",
+   "name": "CodexCam Prototype",
+   "tagline": "Simulated voice-guided screen recorder optimized for Codex context.",
+   "idea_key": "Voice-Guided Screen Recorder for Codex|Providing visual context and verbal explanations to OpenAI Codex requires cumber",
+   "idea_title": "Voice-Guided Screen Recorder for Codex",
+   "built_on": "2026-12-29",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
