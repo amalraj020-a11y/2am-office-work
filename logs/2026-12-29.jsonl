@@ -40,3 +40,5 @@
 {"ts": "2026-12-29T03:37:56+00:00", "job": "ba744f721553", "level": "INFO", "msg": "START bizdev_am slot=2026-12-29T09:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
 {"ts": "2026-12-29T03:39:15+00:00", "job": "ba744f721553", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=1", "data": null}
 {"ts": "2026-12-29T03:39:20+00:00", "job": "ba744f721553", "level": "INFO", "msg": "END bizdev_am status=COMPLETED provider=None :: 0 discovered, 0 verified, 0 demos built, 3 emails attempted, 3 accepted by provider.", "data": null}
+{"ts": "2026-12-29T03:55:06+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-29T09:25:06.925304+05:30 IST: 1 due slot(s): bizdev_am:2026-12-29", "data": null}
+{"ts": "2026-12-29T03:55:06+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2026-12-29: already done, locked or retry not yet due", "data": null}
