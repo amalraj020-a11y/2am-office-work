@@ -300,3 +300,14 @@
 {"ts": "2026-12-29T18:16:48+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-29: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-29T18:16:48+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-29: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-29T18:16:48+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-29: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-29T18:34:01+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-30T00:04:01.456172+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-29, localweb_pm:2026-12-29, web_dev:2026-12-29, cyber_night:2026-12-30", "data": null}
+{"ts": "2026-12-29T18:34:01+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-29: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-29T18:34:01+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-29: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-29T18:34:01+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-29: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-29T18:34:01+00:00", "job": "ffb44b999c8d", "level": "INFO", "msg": "START cyber_night slot=2026-12-30T00:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-29T18:34:02+00:00", "job": "ffb44b999c8d", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/virtual-retail-database-design", "data": null}
+{"ts": "2026-12-29T18:34:03+00:00", "job": "ffb44b999c8d", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/PromiseOs", "data": null}
+{"ts": "2026-12-29T18:34:03+00:00", "job": "ffb44b999c8d", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Rajasaranya-3d-portfolio", "data": null}
+{"ts": "2026-12-29T18:34:05+00:00", "job": "ffb44b999c8d", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/multimax", "data": null}
+{"ts": "2026-12-29T18:34:06+00:00", "job": "ffb44b999c8d", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Rebound", "data": null}
+{"ts": "2026-12-29T18:34:11+00:00", "job": "ffb44b999c8d", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 5H/9M/9L findings (3 new, 2 resolved)", "data": null}
