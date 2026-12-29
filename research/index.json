@@ -1655,6 +1655,138 @@
    "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
    "first_seen": "2026-12-29",
    "report": "2026-12-29"
+  },
+  "r4d00409c33": {
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "title": "context-dot-dev/blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "rcc9c86a87b": {
+   "url": "https://github.com/daniel-ngo82/qdrant",
+   "title": "daniel-ngo82/qdrant: Stores, indexes and searches high-dimensional vectors with filtering and payload support in Qdrant.",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "rbb326ead79": {
+   "url": "https://github.com/UNKNOWNkile/hunt-showdown-menu",
+   "title": "UNKNOWNkile/hunt-showdown-menu: Mark enemies, monsters, loot, and extracts through walls—tune aim assist and RageBot sna",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "r9077f78836": {
+   "url": "https://news.ycombinator.com/item?id=51089986",
+   "title": "Doomerism is more exhausting than AI",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "rb850cc1a2e": {
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.3",
+   "title": "fastapi/fastapi 0.170.3",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "rd026d5f2b1": {
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "title": "I'm Exhausted",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "r838dd5a35c": {
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "title": "thom-heinrich/piratecontextprotocol: New Release: Freebotter - give your free Chatbot features other pay for: Terminal, ",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "rf35a1a65b1": {
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "title": "sand-ai/MAGI-2 (model)",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "r1d9714cc59": {
+   "url": "https://wikimile.com/",
+   "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "rbfff5e45f2": {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+   "title": "langchain-ai/langgraph langgraph-checkpoint-postgres==3.3.1",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "r0a64d9598d": {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "title": "60 of our biggest announcements in 2026",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "r143d119f83": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "title": "CVE-2026-161211: Validator Nu.Validator - Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "rd6cac1181b": {
+   "url": "https://news.ycombinator.com/item?id=51103021",
+   "title": "Ask HN: Why Build a Software Factory?",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "ra8a9ab7794": {
+   "url": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.1",
+   "title": "sveltejs/svelte svelte@5.63.1",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "r13192ffacd": {
+   "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "QCon AI New York 2026: The Future of the Engineering Org",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "ree14ffaaca": {
+   "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+   "title": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF (model)",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "r5b47fd9501": {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "title": "The latest AI news we announced in December 2026",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "rc04dea6c3f": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "title": "CVE-2026-52728: pluginsGLPI GenericObject - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerabili",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "rda51d87934": {
+   "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "rc742e00880": {
+   "url": "https://arxiv.org/abs/2612.45391v1",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents (paper)",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "r958ed86e79": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "title": "CVE-2020-15175: GLPI Project / Teclib GLPI - Teclib GLPI Files or Directories Accessible to External Parties Vulnerabili",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
+  },
+  "r41fc12d059": {
+   "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+   "first_seen": "2026-12-30",
+   "report": "2026-12-30"
   }
  },
  "reports": [
@@ -1741,6 +1873,13 @@
    "ideas": 7,
    "top_idea": "CI/CD Ephemeral Code Security Auditor",
    "complete": true
+  },
+  {
+   "date": "2026-12-30",
+   "items": 22,
+   "ideas": 0,
+   "top_idea": "",
+   "complete": false
   }
  ]
 }
