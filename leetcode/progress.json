@@ -208,6 +208,25 @@
       "question_path": "leetcode-solution/day11-if-else/question.md",
       "answer_path": "leetcode-solution/day11-if-else/answer.py",
       "job_key": "leetcode:2026-12-28"
+    },
+    {
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+      "difficulty": "easy",
+      "date_ist": "2026-12-29",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 4,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "solution_path": "solutions/python/leetcode-number-of-steps-to-reduce-a-number-to-zero.py",
+      "day_number": 12,
+      "question_path": "leetcode-solution/day12-if-else/question.md",
+      "answer_path": "leetcode-solution/day12-if-else/answer.py",
+      "job_key": "leetcode:2026-12-29"
     }
   ]
 }
