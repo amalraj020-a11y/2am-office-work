@@ -48,7 +48,7 @@
   "f0542e29fef": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "",
    "repo": "Raj-max-pixal/felicityblueish",
    "severity": "low",
@@ -84,7 +84,7 @@
   "f08d891fadb": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:cross-spawn",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -165,7 +165,7 @@
   "f0e4612f0ee": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:@opentelemetry/core",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -192,7 +192,7 @@
   "f1071431d3d": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:@opentelemetry/core",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -219,7 +219,7 @@
   "f1203b27fa1": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:xlsx",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -242,6 +242,15 @@
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
    "title": "Vulnerable dependency next==15.3.4 (npm): GHSA-2464-fhr4-w9xw, GHSA-267c-6grr-h53f, GHSA-26hh-7cqf-hhc6, GHSA-2xp9-vwfh-vxw4, GHSA-36qx-fr4f-26g5"
+  },
+  "f13e633bcc9": {
+   "first_seen": "2026-12-29",
+   "issue": null,
+   "last_seen": "2026-12-29",
+   "path": "npm:axios",
+   "repo": "Raj-max-pixal/ecomind-ai",
+   "severity": "medium",
+   "title": "Vulnerable dependency axios==1.17.0 (npm): GHSA-26pv-57r2-4g6r, GHSA-3pq3-5fj3-cg6v, GHSA-42h9-826w-cgv3, GHSA-44g4-m2mj-wpvx, GHSA-4hqw-qxg8-jxx2"
   },
   "f13f7cee08f": {
    "first_seen": "2026-12-28",
@@ -282,7 +291,7 @@
   "f17741b0a5e": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:browserslist",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -336,7 +345,7 @@
   "f1b00dab5df": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:nanoid",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -408,7 +417,7 @@
   "f1fc0d1d45a": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "",
    "repo": "Raj-max-pixal/multimax.food",
    "severity": "low",
@@ -462,7 +471,7 @@
   "f243358a300": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:mongodb",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -570,7 +579,7 @@
   "f2f6ac23f6f": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:postcss",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -588,7 +597,7 @@
   "f3344c5c78e": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:dompurify",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -597,7 +606,7 @@
   "f3436483718": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "",
    "repo": "Raj-max-pixal/taraazu-agent",
    "severity": "low",
@@ -696,7 +705,7 @@
   "f3c186f516c": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:@hono/node-server",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -723,7 +732,7 @@
   "f3e44699dad": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:react-router",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -813,7 +822,7 @@
   "f4d6d90b393": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "",
    "repo": "Raj-max-pixal/studybuddy-ai-qwen",
    "severity": "low",
@@ -1092,7 +1101,7 @@
   "f6439963c7a": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:baseline-browser-mapping",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -1137,7 +1146,7 @@
   "f669b172498": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:@ai-sdk/provider-utils",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -1191,7 +1200,7 @@
   "f6ca2dfd79a": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "",
    "repo": "Raj-max-pixal/taraazu-agent",
    "severity": "low",
@@ -1200,7 +1209,7 @@
   "f6ce1687bbf": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:protobufjs",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -1236,7 +1245,7 @@
   "f6fcd4791a1": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:vite",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -1344,7 +1353,7 @@
   "f7818613864": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "low",
@@ -1353,7 +1362,7 @@
   "f78bee6aa44": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:browserslist",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -1371,7 +1380,7 @@
   "f7c5675284a": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:@modelcontextprotocol/sdk",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -1422,6 +1431,15 @@
    "severity": "high",
    "title": "Vulnerable dependency glob==10.5.0 (npm)"
   },
+  "f82c5a5f048": {
+   "first_seen": "2026-12-29",
+   "issue": null,
+   "last_seen": "2026-12-29",
+   "path": "npm:postcss-selector-parser",
+   "repo": "Raj-max-pixal/janvoice-ai",
+   "severity": "medium",
+   "title": "Vulnerable dependency postcss-selector-parser==6.1.4 (npm): GHSA-67xj-gfww-g738, GHSA-rj75-hqrm-r3gf"
+  },
   "f832cd3f36d": {
    "first_seen": "2026-12-19",
    "issue": null,
@@ -1443,7 +1461,7 @@
   "f85fc53288e": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:brace-expansion",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -1515,7 +1533,7 @@
   "f8c2d5d129d": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:brace-expansion",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -1713,7 +1731,7 @@
   "fa0a86a3057": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "low",
@@ -1857,7 +1875,7 @@
   "fad195e272c": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "",
    "repo": "Raj-max-pixal/multimax.food",
    "severity": "low",
@@ -1947,7 +1965,7 @@
   "fbacbb58942": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:@simple-git/argv-parser",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -1970,6 +1988,15 @@
    "repo": "Raj-max-pixal/Maxie",
    "severity": "medium",
    "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
+  },
+  "fbf2a5f57f9": {
+   "first_seen": "2026-12-29",
+   "issue": null,
+   "last_seen": "2026-12-29",
+   "path": "npm:es-toolkit",
+   "repo": "Raj-max-pixal/janvoice-ai",
+   "severity": "medium",
+   "title": "Vulnerable dependency es-toolkit==1.49.0 (npm): GHSA-mc5p-3gj7-h877"
   },
   "fbf782cd64b": {
    "first_seen": "2026-12-20",
@@ -2154,7 +2181,7 @@
   "fccc2f594ff": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "",
    "repo": "Raj-max-pixal/felicityblueish",
    "severity": "low",
@@ -2172,7 +2199,7 @@
   "fcfa1dde06a": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:@ai-sdk/provider-utils",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -2226,7 +2253,7 @@
   "fd9b25e6597": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:body-parser",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -2253,7 +2280,7 @@
   "fddba42a356": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "",
    "repo": "Raj-max-pixal/studybuddy-ai-qwen",
    "severity": "low",
@@ -2280,7 +2307,7 @@
   "fdfa8980583": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "path": "npm:baseline-browser-mapping",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
@@ -2325,7 +2352,7 @@
   "fe73a8cfa0d": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:websocket-driver",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -2361,7 +2388,7 @@
   "fed5a99389f": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:source-map-js",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -2397,7 +2424,7 @@
   "ff25da4b6d9": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:@grpc/grpc-js",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -2442,7 +2469,7 @@
   "ff62e788bd4": {
    "first_seen": "2026-12-21",
    "issue": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-29",
    "path": "npm:postcss",
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
@@ -2532,19 +2559,19 @@
   "Raj-max-pixal/Tempimax": "2026-12-23",
   "Raj-max-pixal/cybernetic-horizon": "2026-12-28",
   "Raj-max-pixal/daily-leetcode": "2026-12-26",
-  "Raj-max-pixal/ecomind-ai": "2026-12-22",
-  "Raj-max-pixal/felicityblueish": "2026-12-21",
+  "Raj-max-pixal/ecomind-ai": "2026-12-29",
+  "Raj-max-pixal/felicityblueish": "2026-12-29",
   "Raj-max-pixal/firewatch-ai-nasa": "2026-12-26",
   "Raj-max-pixal/hackerrank-solutions": "2026-12-28",
-  "Raj-max-pixal/janvoice-ai": "2026-12-21",
+  "Raj-max-pixal/janvoice-ai": "2026-12-29",
   "Raj-max-pixal/multiflix": "2026-12-23",
   "Raj-max-pixal/multimax": "2026-12-27",
   "Raj-max-pixal/multimax-ai-hub": "2026-12-24",
-  "Raj-max-pixal/multimax.food": "2026-12-22",
+  "Raj-max-pixal/multimax.food": "2026-12-29",
   "Raj-max-pixal/night-shift-burndown-crew": "2026-12-24",
   "Raj-max-pixal/skills-introduction": "2026-12-28",
-  "Raj-max-pixal/studybuddy-ai-qwen": "2026-12-22",
-  "Raj-max-pixal/taraazu-agent": "2026-12-22",
+  "Raj-max-pixal/studybuddy-ai-qwen": "2026-12-29",
+  "Raj-max-pixal/taraazu-agent": "2026-12-29",
   "Raj-max-pixal/virtual-retail-database-design": "2026-12-26",
   "Raj-max-pixal/votemate-ai": "2026-12-22",
   "amalraj020-a11y/2am-office-work": "2026-12-23"
