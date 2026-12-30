@@ -322,3 +322,8 @@
 {"ts": "2026-12-30T18:38:35+00:00", "job": "25fde5f31b37", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/cybernetic-horizon", "data": null}
 {"ts": "2026-12-30T18:38:37+00:00", "job": "25fde5f31b37", "level": "INFO", "msg": "[night] inspecting Raj-max-pixal/Farmer-App", "data": null}
 {"ts": "2026-12-30T18:38:43+00:00", "job": "25fde5f31b37", "level": "INFO", "msg": "END cyber_night status=COMPLETED provider=None :: Night shift: 5/5 repos inspected, 24H/11M/8L findings (8 new, 7 resolved)", "data": null}
+{"ts": "2026-12-30T18:39:30+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-31T00:09:30.352878+05:30 IST: 4 due slot(s): bizdev_pm:2026-12-30, localweb_pm:2026-12-30, web_dev:2026-12-30, cyber_night:2026-12-31", "data": null}
+{"ts": "2026-12-30T18:39:30+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-30: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T18:39:30+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-30: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T18:39:30+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-30: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T18:39:30+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-31: already done, locked or retry not yet due", "data": null}
