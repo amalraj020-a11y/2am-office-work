@@ -60,16 +60,16 @@
    "Raj-max-pixal/AnimeVerse-": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/CareerForge-AI": "2026-12-22T18:37:36.473468+00:00",
    "Raj-max-pixal/Cleanweather": "2026-12-28T18:43:41.927169+00:00",
-   "Raj-max-pixal/CyberTrace-AI": "2026-12-19T18:32:31.926703+00:00",
+   "Raj-max-pixal/CyberTrace-AI": "2026-12-30T18:38:15.292187+00:00",
    "Raj-max-pixal/Cybersecurity-Fundamentals": "2026-12-28T18:43:41.927169+00:00",
-   "Raj-max-pixal/Drainage-PPT": "2026-12-19T18:32:31.926703+00:00",
-   "Raj-max-pixal/Farmer-App": "2026-12-20T18:41:29.916945+00:00",
+   "Raj-max-pixal/Drainage-PPT": "2026-12-30T18:38:15.292187+00:00",
+   "Raj-max-pixal/Farmer-App": "2026-12-30T18:38:15.292187+00:00",
    "Raj-max-pixal/Grayveyard": "2026-12-27T18:35:32.789139+00:00",
    "Raj-max-pixal/Indiaverse": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/Instagram-phishing": "2026-12-20T18:41:29.916945+00:00",
    "Raj-max-pixal/Kaval": "2026-12-24T18:34:06.062985+00:00",
    "Raj-max-pixal/Lumi": "2026-12-27T18:35:32.789139+00:00",
-   "Raj-max-pixal/Maxie": "2026-12-19T18:32:31.926703+00:00",
+   "Raj-max-pixal/Maxie": "2026-12-30T18:38:15.292187+00:00",
    "Raj-max-pixal/MazIndi": "2026-12-25T18:40:28.834750+00:00",
    "Raj-max-pixal/MultiStore": "2026-12-27T18:35:32.789139+00:00",
    "Raj-max-pixal/Nanjil": "2026-12-26T18:46:24.065579+00:00",
@@ -83,7 +83,7 @@
    "Raj-max-pixal/Stadiummind-AI": "2026-12-21T18:45:08.950985+00:00",
    "Raj-max-pixal/TIC-TAC-TOE": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/Tempimax": "2026-12-23T18:44:31.085209+00:00",
-   "Raj-max-pixal/cybernetic-horizon": "2026-12-20T18:41:29.916945+00:00",
+   "Raj-max-pixal/cybernetic-horizon": "2026-12-30T18:38:15.292187+00:00",
    "Raj-max-pixal/daily-leetcode": "2026-12-28T18:43:41.927169+00:00",
    "Raj-max-pixal/ecomind-ai": "2026-12-22T18:37:36.473468+00:00",
    "Raj-max-pixal/felicityblueish": "2026-12-21T18:45:08.950985+00:00",
@@ -153,6 +153,14 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "f0224f8031c": {
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency tar==7.5.20 (npm): GHSA-2h56-6pjq-xv8m, GHSA-343g-5v7x-x325, GHSA-3wwj-8j6r-q339, GHSA-4pf9-5fpx-xmr6 ..."
+  },
   "f0247a0a62c": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-27",
@@ -203,7 +211,7 @@
   },
   "f07565d6c35": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "medium",
    "shift": "night",
@@ -339,7 +347,7 @@
   },
   "f0eca7c6f57": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "medium",
    "shift": "night",
@@ -451,7 +459,7 @@
   },
   "f15edfacb53": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "high",
    "shift": "night",
@@ -587,7 +595,7 @@
   },
   "f1f3dc6881c": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "high",
    "shift": "night",
@@ -649,17 +657,9 @@
    "shift": "night",
    "title": "3 third-party action(s) not pinned to a commit SHA"
   },
-  "f25075eac11": {
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "repo": "Raj-max-pixal/Maxie",
-   "severity": "high",
-   "shift": "night",
-   "title": "Vulnerable dependency tar==7.5.20 (npm): GHSA-343g-5v7x-x325, GHSA-3wwj-8j6r-q339, GHSA-4pf9-5fpx-xmr6, GHSA-5qxq-cgm8-6j7r ..."
-  },
   "f255ff76d8c": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "low",
    "shift": "night",
@@ -675,7 +675,7 @@
   },
   "f262483fd90": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -731,7 +731,7 @@
   },
   "f29792d74f8": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "medium",
    "shift": "night",
@@ -867,7 +867,7 @@
   },
   "f3173f9b7b0": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -899,7 +899,7 @@
   },
   "f35805b4324": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "medium",
    "shift": "night",
@@ -907,11 +907,19 @@
   },
   "f35a7208882": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency minimatch==10.2.6 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
+  },
+  "f35bbaaae7c": {
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency tar==7.5.22 (npm): GHSA-25mm-r35j-6hgm, GHSA-2h56-6pjq-xv8m, GHSA-343g-5v7x-x325, GHSA-3wwj-8j6r-q339 ..."
   },
   "f35bee37b08": {
    "first_seen": "2026-12-19",
@@ -931,7 +939,7 @@
   },
   "f36f45e710e": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "high",
    "shift": "night",
@@ -1016,14 +1024,6 @@
    "severity": "medium",
    "shift": "night",
    "title": "Vulnerable dependency postcss-selector-parser==6.1.4 (npm): GHSA-rj75-hqrm-r3gf"
-  },
-  "f3e1929c690": {
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "repo": "Raj-max-pixal/Farmer-App",
-   "severity": "high",
-   "shift": "night",
-   "title": "Vulnerable dependency tar==7.5.22 (npm): GHSA-25mm-r35j-6hgm, GHSA-343g-5v7x-x325, GHSA-3wwj-8j6r-q339, GHSA-4pf9-5fpx-xmr6 ..."
   },
   "f3e3c081f76": {
    "first_seen": "2026-12-21",
@@ -1145,6 +1145,14 @@
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
   },
+  "f463710c6ad": {
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==13.0.6 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-qxr8-q827-836c"
+  },
   "f492e678ea5": {
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-27",
@@ -1152,6 +1160,14 @@
    "severity": "low",
    "shift": "night",
    "title": "Workflow does not declare permissions"
+  },
+  "f4cba42881f": {
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4"
   },
   "f4cd4872706": {
    "first_seen": "2026-12-18",
@@ -1235,7 +1251,7 @@
   },
   "f5147ac884f": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -1283,7 +1299,7 @@
   },
   "f562752b1e1": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/CyberTrace-AI",
    "severity": "medium",
    "shift": "night",
@@ -1307,7 +1323,7 @@
   },
   "f5774e3490d": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "medium",
    "shift": "night",
@@ -1323,7 +1339,7 @@
   },
   "f5a5461b6f6": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/CyberTrace-AI",
    "severity": "low",
    "shift": "night",
@@ -1347,7 +1363,7 @@
   },
   "f5d4250ad5c": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -1627,7 +1643,7 @@
   },
   "f6dd16f022f": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Drainage-PPT",
    "severity": "low",
    "shift": "night",
@@ -1699,7 +1715,7 @@
   },
   "f7194c1cece": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "high",
    "shift": "night",
@@ -1747,7 +1763,7 @@
   },
   "f77946cc0ee": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -1963,7 +1979,7 @@
   },
   "f8669e7ee17": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "high",
    "shift": "night",
@@ -2105,17 +2121,17 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
-  "f9541c39e51": {
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "repo": "Raj-max-pixal/Maxie",
-   "severity": "medium",
+  "f94852d6cbf": {
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "repo": "Raj-max-pixal/cybernetic-horizon",
+   "severity": "low",
    "shift": "night",
-   "title": "Vulnerable dependency glob==7.2.3 (npm): GHSA-c6wh-w8c3-cv3g"
+   "title": "Dependabot (automatic dependency updates) is not configured"
   },
   "f961908e35c": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -2195,7 +2211,7 @@
   },
   "f9a05396d9b": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "low",
    "shift": "night",
@@ -2409,6 +2425,14 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "fb24bff1d2c": {
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency http-cache-semantics==4.2.0 (npm): GHSA-f27v-pv5m-c5g6"
+  },
   "fb328201051": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -2416,6 +2440,14 @@
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
+  },
+  "fb3a6b2387f": {
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==13.0.6 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-qxr8-q827-836c"
   },
   "fb50803ad98": {
    "first_seen": "2026-12-27",
@@ -2515,7 +2547,7 @@
   },
   "fbaafa4f76d": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -2553,14 +2585,6 @@
    "shift": "night",
    "title": "Vulnerable dependency semver==6.3.1 (npm): GHSA-rfgr-cjwv-66j6"
   },
-  "fbc601696c6": {
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "repo": "Raj-max-pixal/Maxie",
-   "severity": "medium",
-   "shift": "night",
-   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
-  },
   "fbcb238b90a": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-30",
@@ -2569,17 +2593,9 @@
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
   },
-  "fbe017ff240": {
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "repo": "Raj-max-pixal/Maxie",
-   "severity": "high",
-   "shift": "night",
-   "title": "Vulnerable dependency tar==6.2.1 (npm): GHSA-23hp-3jrh-7fpw, GHSA-343g-5v7x-x325, GHSA-34x7-hfp2-rc4v, GHSA-5qxq-cgm8-6j7r ..."
-  },
   "fbe6dcda173": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -2587,7 +2603,7 @@
   },
   "fbeb4ecd340": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -2635,7 +2651,7 @@
   },
   "fc2ce5e7a65": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/CyberTrace-AI",
    "severity": "low",
    "shift": "night",
@@ -2696,14 +2712,6 @@
    "severity": "low",
    "shift": "day",
    "title": "Weak hash sha1"
-  },
-  "fc7daf0ebdf": {
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "repo": "Raj-max-pixal/Maxie",
-   "severity": "medium",
-   "shift": "night",
-   "title": "Vulnerable dependency glob==13.0.6 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g, GHSA-qxr8-q827-836c"
   },
   "fc7dbc19eb3": {
    "first_seen": "2026-12-21",
@@ -2787,7 +2795,7 @@
   },
   "fce78c364d2": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/cybernetic-horizon",
    "severity": "low",
    "shift": "night",
@@ -2833,6 +2841,14 @@
    "shift": "night",
    "title": "Vulnerable dependency minimatch==10.2.6 (npm): GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249"
   },
+  "fd1d1d02898": {
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "repo": "Raj-max-pixal/Maxie",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency tar==6.2.1 (npm): GHSA-23hp-3jrh-7fpw, GHSA-2h56-6pjq-xv8m, GHSA-343g-5v7x-x325, GHSA-34x7-hfp2-rc4v ..."
+  },
   "fd2179f8aa0": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-28",
@@ -2851,7 +2867,7 @@
   },
   "fd2b2066f31": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -2915,7 +2931,7 @@
   },
   "fdacad3faea": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -3001,17 +3017,9 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
-  "fde30df2d1c": {
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "repo": "Raj-max-pixal/Farmer-App",
-   "severity": "medium",
-   "shift": "night",
-   "title": "Vulnerable dependency glob==13.0.6 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g, GHSA-qxr8-q827-836c"
-  },
   "fdef13d1f6d": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "high",
    "shift": "night",
@@ -3035,7 +3043,7 @@
   },
   "fe08b868bce": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "low",
    "shift": "night",
@@ -3115,7 +3123,7 @@
   },
   "fe6d8fe33d1": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "medium",
    "shift": "night",
@@ -3179,7 +3187,7 @@
   },
   "fefb030e6e2": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "high",
    "shift": "night",
@@ -3323,7 +3331,7 @@
   },
   "ffb77a6c46a": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Farmer-App",
    "severity": "high",
    "shift": "night",
@@ -3339,7 +3347,7 @@
   },
   "ffd7ffc4e06": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-31",
    "repo": "Raj-max-pixal/Maxie",
    "severity": "high",
    "shift": "night",
@@ -3347,6 +3355,76 @@
   }
  },
  "resolved": [
+  {
+   "fingerprint": "fde30df2d1c",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "resolved": "2026-12-31",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==13.0.6 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g, GHSA-qxr8-q827-836c"
+  },
+  {
+   "fingerprint": "fc7daf0ebdf",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "resolved": "2026-12-31",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==13.0.6 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g, GHSA-qxr8-q827-836c"
+  },
+  {
+   "fingerprint": "fbe017ff240",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "resolved": "2026-12-31",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency tar==6.2.1 (npm): GHSA-23hp-3jrh-7fpw, GHSA-343g-5v7x-x325, GHSA-34x7-hfp2-rc4v, GHSA-5qxq-cgm8-6j7r ..."
+  },
+  {
+   "fingerprint": "fbc601696c6",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "resolved": "2026-12-31",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g"
+  },
+  {
+   "fingerprint": "f9541c39e51",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "resolved": "2026-12-31",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency glob==7.2.3 (npm): GHSA-c6wh-w8c3-cv3g"
+  },
+  {
+   "fingerprint": "f3e1929c690",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "repo": "Raj-max-pixal/Farmer-App",
+   "resolved": "2026-12-31",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency tar==7.5.22 (npm): GHSA-25mm-r35j-6hgm, GHSA-343g-5v7x-x325, GHSA-3wwj-8j6r-q339, GHSA-4pf9-5fpx-xmr6 ..."
+  },
+  {
+   "fingerprint": "f25075eac11",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "repo": "Raj-max-pixal/Maxie",
+   "resolved": "2026-12-31",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency tar==7.5.20 (npm): GHSA-343g-5v7x-x325, GHSA-3wwj-8j6r-q339, GHSA-4pf9-5fpx-xmr6, GHSA-5qxq-cgm8-6j7r ..."
+  },
   {
    "fingerprint": "fa3a5b0c516",
    "first_seen": "2026-12-20",
