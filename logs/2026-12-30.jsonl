@@ -406,3 +406,10 @@
 {"ts": "2026-12-30T21:34:07+00:00", "job": "01e49c2369c6", "level": "INFO", "msg": "links: Counter({'OK': 23}); dropped 0 dead", "data": null}
 {"ts": "2026-12-30T21:34:11+00:00", "job": "01e49c2369c6", "level": "WARN", "msg": "idea generation unparseable: Extra data: line 1 column 5552 (char 5551)", "data": null}
 {"ts": "2026-12-30T21:34:11+00:00", "job": "01e49c2369c6", "level": "INFO", "msg": "END ai_research status=PARTIALLY_COMPLETED provider=gemini :: Research report 2026-12-31: 23 verified items from 12 sources, 0 ranked ideas, 0 dead links dropped. Gaps: only 0 evidence-based ideas (need 3)", "data": null}
+{"ts": "2026-12-30T21:48:40+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-31T03:18:40.905262+05:30 IST: 6 due slot(s): localweb_pm:2026-12-30, web_dev:2026-12-30, cyber_night:2026-12-31, hackerrank:2026-12-31, report_am:2026-12-31, ai_research:2026-12-31", "data": null}
+{"ts": "2026-12-30T21:48:40+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-30: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T21:48:40+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-30: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T21:48:40+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-31: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T21:48:40+00:00", "job": null, "level": "INFO", "msg": "skip hackerrank:2026-12-31: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T21:48:40+00:00", "job": null, "level": "INFO", "msg": "skip report_am:2026-12-31: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T21:48:40+00:00", "job": null, "level": "INFO", "msg": "skip ai_research:2026-12-31: already done, locked or retry not yet due", "data": null}
