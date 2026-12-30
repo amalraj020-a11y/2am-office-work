@@ -1787,6 +1787,144 @@
    "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
    "first_seen": "2026-12-30",
    "report": "2026-12-30"
+  },
+  "r29fab4f810": {
+   "url": "https://github.com/colombo-77/trapman",
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r756e6a341a": {
+   "url": "https://github.com/jacquelineflores1998/cherry-audio-synth-stack-4",
+   "title": "jacquelineflores1998/cherry-audio-synth-stack-4: Stacks and layers modular synthesizer emulations with preset browsing a",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r867c5d5b42": {
+   "url": "https://github.com/BillMcneil7/PulseCheck-CLI",
+   "title": "BillMcneil7/PulseCheck-CLI: Fast CLI tool to monitor website uptime, response latency, and SSL certificate expiration.",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r21c39f5830": {
+   "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.8",
+   "title": "n8n-io/n8n n8n@3.7.8",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "rabf09fdc60": {
+   "url": "https://github.com/colombo-77/Trapman",
+   "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "redee93f30c": {
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "rb83e856be6": {
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.8",
+   "title": "fastapi/fastapi 0.170.8",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r267d9a2daf": {
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r616dace46c": {
+   "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "re855b228c7": {
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "title": "openbmb/MiniCPM-o-5_5 (model)",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r7b54f449db": {
+   "url": "https://john-leitch.github.io/win31.html",
+   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r48e89a992c": {
+   "url": "https://arxiv.org/abs/2612.47187v1",
+   "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment (paper)",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "rf3aa1a5c32": {
+   "url": "https://github.com/BillMcneil7/PortSentry",
+   "title": "BillMcneil7/PortSentry: Fast local port scanner and process inspector. Identify who owns any port and free blocked socke",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r3fa24f10dc": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+   "title": "CVE-2026-107105: Trellix Trellix HX Console - Trellix HX Console Authentication Bypass Using an Alternate Path or Channe",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r516a53a271": {
+   "url": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.64.0",
+   "title": "sveltejs/svelte svelte@5.64.0",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "rfb59fe1fb4": {
+   "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r7e50351c26": {
+   "url": "https://arxiv.org/abs/2612.47176v1",
+   "title": "Toner: Improving Muon and AdamW with Input Geometry (paper)",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "re0b3986510": {
+   "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+   "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r8d9ce7abdb": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "title": "CVE-2026-149566: Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r1ccc50796b": {
+   "url": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r44da0d6d57": {
+   "url": "https://arxiv.org/abs/2612.47173v1",
+   "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching (paper)",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "rfd6f3d5d7a": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+   "title": "CVE-2026-13403: Trellix Trellix HX Console - Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
+  },
+  "r9fe0089e66": {
+   "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+   "first_seen": "2026-12-31",
+   "report": "2026-12-31"
   }
  },
  "reports": [
@@ -1877,6 +2015,13 @@
   {
    "date": "2026-12-30",
    "items": 22,
+   "ideas": 0,
+   "top_idea": "",
+   "complete": false
+  },
+  {
+   "date": "2026-12-31",
+   "items": 23,
    "ideas": 0,
    "top_idea": "",
    "complete": false
