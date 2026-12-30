@@ -147,7 +147,7 @@
   "f0b33a73719": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:flatted",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -318,7 +318,7 @@
   "f18c625c7c0": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "low",
@@ -363,7 +363,7 @@
   "f1bb996aeff": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:cross-spawn",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -381,7 +381,7 @@
   "f1de1b2f19c": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:browserslist",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -480,7 +480,7 @@
   "f256ca5a745": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "",
    "repo": "Raj-max-pixal/TIC-TAC-TOE",
    "severity": "low",
@@ -498,7 +498,7 @@
   "f26b6079c43": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:@babel/core",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -507,7 +507,7 @@
   "f271274dd87": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-30",
    "path": "",
    "repo": "Raj-max-pixal/votemate-ai",
    "severity": "low",
@@ -813,7 +813,7 @@
   "f4d3ca0e5dd": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:source-map-js",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -840,7 +840,7 @@
   "f4efcbac4d5": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:@humanfs/node",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -921,7 +921,7 @@
   "f56a3182dd3": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:baseline-browser-mapping",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -975,7 +975,7 @@
   "f5c184f6f58": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "docs/demos/_canary/index.html",
    "repo": "amalraj020-a11y/2am-office-work",
    "severity": "medium",
@@ -1074,7 +1074,7 @@
   "f621d940c1f": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:semver",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -1110,7 +1110,7 @@
   "f6471411a82": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:rollup",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -1191,7 +1191,7 @@
   "f6c5cd1e9ac": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:minimatch",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -1497,7 +1497,7 @@
   "f88a877c5d9": {
    "first_seen": "2026-12-22",
    "issue": null,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-30",
    "path": "",
    "repo": "Raj-max-pixal/CareerForge-AI",
    "severity": "low",
@@ -1785,7 +1785,7 @@
   "fa40273b3be": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:zod",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -2037,7 +2037,7 @@
   "fc3145dc71e": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:vite",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -2100,7 +2100,7 @@
   "fc83f087afc": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:nanoid",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -2109,7 +2109,7 @@
   "fc8c497c5c8": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:postcss",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -2118,7 +2118,7 @@
   "fca04bf9ff9": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:ajv",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -2262,7 +2262,7 @@
   "fdac29fa129": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:brace-expansion",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -2316,7 +2316,7 @@
   "fe52c97a014": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:picomatch",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -2514,7 +2514,7 @@
   "ffd165524de": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "path": "npm:js-yaml",
    "repo": "Raj-max-pixal/multiflix",
    "severity": "medium",
@@ -2531,8 +2531,8 @@
   }
  },
  "last_inspected": {
-  "Raj-max-pixal/AnimeVerse-": "2026-12-23",
-  "Raj-max-pixal/CareerForge-AI": "2026-12-22",
+  "Raj-max-pixal/AnimeVerse-": "2026-12-30",
+  "Raj-max-pixal/CareerForge-AI": "2026-12-30",
   "Raj-max-pixal/Cleanweather": "2026-12-25",
   "Raj-max-pixal/CyberTrace-AI": "2026-12-27",
   "Raj-max-pixal/Cybersecurity-Fundamentals": "2026-12-25",
@@ -2555,7 +2555,7 @@
   "Raj-max-pixal/Rebound": "2026-12-27",
   "Raj-max-pixal/Saarthi-Voice": "2026-12-26",
   "Raj-max-pixal/Stadiummind-AI": "2026-12-28",
-  "Raj-max-pixal/TIC-TAC-TOE": "2026-12-23",
+  "Raj-max-pixal/TIC-TAC-TOE": "2026-12-30",
   "Raj-max-pixal/Tempimax": "2026-12-23",
   "Raj-max-pixal/cybernetic-horizon": "2026-12-28",
   "Raj-max-pixal/daily-leetcode": "2026-12-26",
@@ -2564,7 +2564,7 @@
   "Raj-max-pixal/firewatch-ai-nasa": "2026-12-26",
   "Raj-max-pixal/hackerrank-solutions": "2026-12-28",
   "Raj-max-pixal/janvoice-ai": "2026-12-29",
-  "Raj-max-pixal/multiflix": "2026-12-23",
+  "Raj-max-pixal/multiflix": "2026-12-30",
   "Raj-max-pixal/multimax": "2026-12-27",
   "Raj-max-pixal/multimax-ai-hub": "2026-12-24",
   "Raj-max-pixal/multimax.food": "2026-12-29",
@@ -2573,7 +2573,7 @@
   "Raj-max-pixal/studybuddy-ai-qwen": "2026-12-29",
   "Raj-max-pixal/taraazu-agent": "2026-12-29",
   "Raj-max-pixal/virtual-retail-database-design": "2026-12-26",
-  "Raj-max-pixal/votemate-ai": "2026-12-22",
-  "amalraj020-a11y/2am-office-work": "2026-12-23"
+  "Raj-max-pixal/votemate-ai": "2026-12-30",
+  "amalraj020-a11y/2am-office-work": "2026-12-30"
  }
 }
