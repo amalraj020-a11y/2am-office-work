@@ -227,6 +227,25 @@
       "question_path": "leetcode-solution/day12-if-else/question.md",
       "answer_path": "leetcode-solution/day12-if-else/answer.py",
       "job_key": "leetcode:2026-12-29"
+    },
+    {
+      "slug": "add-two-integers",
+      "title": "Add Two Integers",
+      "url": "https://leetcode.com/problems/add-two-integers/",
+      "difficulty": "easy",
+      "date_ist": "2026-12-30",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 4,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "solution_path": "solutions/python/leetcode-add-two-integers.py",
+      "day_number": 13,
+      "question_path": "leetcode-solution/day13-math/question.md",
+      "answer_path": "leetcode-solution/day13-math/answer.py",
+      "job_key": "leetcode:2026-12-30"
     }
   ]
 }
