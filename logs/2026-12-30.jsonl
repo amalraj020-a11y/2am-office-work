@@ -349,3 +349,10 @@
 {"ts": "2026-12-30T19:31:05+00:00", "job": "10b24b63627b", "level": "INFO", "msg": "whatsapp: NOT_CONFIGURED (missing secrets: WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TO)", "data": null}
 {"ts": "2026-12-30T19:31:11+00:00", "job": "10b24b63627b", "level": "INFO", "msg": "daily email: ACCEPTED_BY_SMTP (server accepted the message; inbox delivery is not confirmed)", "data": null}
 {"ts": "2026-12-30T19:31:11+00:00", "job": "10b24b63627b", "level": "INFO", "msg": "END report_am status=COMPLETED provider=None :: Daily email accepted by the mail server; WhatsApp NOT_CONFIGURED.", "data": null}
+{"ts": "2026-12-30T19:48:14+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-31T01:18:14.182971+05:30 IST: 6 due slot(s): bizdev_pm:2026-12-30, localweb_pm:2026-12-30, web_dev:2026-12-30, cyber_night:2026-12-31, hackerrank:2026-12-31, report_am:2026-12-31", "data": null}
+{"ts": "2026-12-30T19:48:14+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_pm:2026-12-30: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T19:48:14+00:00", "job": null, "level": "INFO", "msg": "skip localweb_pm:2026-12-30: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T19:48:14+00:00", "job": null, "level": "INFO", "msg": "skip web_dev:2026-12-30: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T19:48:14+00:00", "job": null, "level": "INFO", "msg": "skip cyber_night:2026-12-31: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T19:48:14+00:00", "job": null, "level": "INFO", "msg": "skip hackerrank:2026-12-31: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-30T19:48:14+00:00", "job": null, "level": "INFO", "msg": "skip report_am:2026-12-31: already done, locked or retry not yet due", "data": null}
