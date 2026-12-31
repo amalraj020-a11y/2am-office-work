@@ -12,7 +12,7 @@
   "f0247a0a62c": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:sharp",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -21,7 +21,7 @@
   "f0295b2f359": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "low",
@@ -111,7 +111,7 @@
   "f0970ed1519": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:brace-expansion",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -237,7 +237,7 @@
   "f130b25ff2c": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:next",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -336,7 +336,7 @@
   "f1a3aae94d6": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:postcss",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -885,7 +885,7 @@
   "f52d9728e9d": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:minimatch",
    "repo": "Raj-max-pixal/night-shift-burndown-crew",
    "severity": "medium",
@@ -899,6 +899,15 @@
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "medium",
    "title": "Broken local reference: /vite.svg"
+  },
+  "f554a7c5f34": {
+   "first_seen": "2026-12-31",
+   "issue": null,
+   "last_seen": "2026-12-31",
+   "path": "npm:glob",
+   "repo": "Raj-max-pixal/night-shift-burndown-crew",
+   "severity": "medium",
+   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-ph72-6qx5-m2gq, GHSA-w4g8-mp59-hhc3"
   },
   "f55956bd690": {
    "first_seen": "2026-12-19",
@@ -1011,7 +1020,7 @@
   "f5ce4f0f17c": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "",
    "repo": "Raj-max-pixal/night-shift-burndown-crew",
    "severity": "low",
@@ -1092,7 +1101,7 @@
   "f6332317a7b": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:brace-expansion",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -1236,7 +1245,7 @@
   "f6f957cfee9": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "low",
@@ -1272,7 +1281,7 @@
   "f7063267786": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-31",
    "path": "",
    "repo": "Raj-max-pixal/Tempimax",
    "severity": "low",
@@ -1389,7 +1398,7 @@
   "f7dcf5570d5": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-31",
    "path": "Temperature-Converter-main/temperature converter/index.html",
    "repo": "Raj-max-pixal/Tempimax",
    "severity": "medium",
@@ -1557,10 +1566,19 @@
    "severity": "medium",
    "title": "Broken local reference: /_next/static/chunks/app/not-found-eb4d12c8bd8efd12.js"
   },
+  "f8e135e2773": {
+   "first_seen": "2026-12-31",
+   "issue": null,
+   "last_seen": "2026-12-31",
+   "path": "npm:js-yaml",
+   "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
+   "severity": "medium",
+   "title": "Vulnerable dependency js-yaml==4.3.1 (npm): GHSA-2883-xcg3-v3hh, GHSA-2xrw-5p2q-h55j"
+  },
   "f8f944ab53c": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:cross-spawn",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -1641,7 +1659,7 @@
   "f9872838902": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "public/404-error.json",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -1704,7 +1722,7 @@
   "f9e596fa1fa": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:semver",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -1740,7 +1758,7 @@
   "fa0c1b492f6": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:minimatch",
    "repo": "Raj-max-pixal/night-shift-burndown-crew",
    "severity": "medium",
@@ -1749,7 +1767,7 @@
   "fa1a06d7159": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-31",
    "path": "",
    "repo": "Raj-max-pixal/Premium-calculator",
    "severity": "low",
@@ -1776,7 +1794,7 @@
   "fa3ec103612": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-31",
    "path": "Temperature-Converter-main/temperature converter/index.html",
    "repo": "Raj-max-pixal/Tempimax",
    "severity": "medium",
@@ -1857,7 +1875,7 @@
   "faaf7d4d2f8": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:source-map-js",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -2145,7 +2163,7 @@
   "fca8275afc9": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "",
    "repo": "Raj-max-pixal/MultiStore",
    "severity": "low",
@@ -2208,7 +2226,7 @@
   "fd0bf2db452": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:minimatch",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -2235,7 +2253,7 @@
   "fd7beb6dac7": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "",
    "repo": "Raj-max-pixal/Nanjil",
    "severity": "low",
@@ -2361,7 +2379,7 @@
   "fe80a1f422b": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-31",
    "path": "",
    "repo": "Raj-max-pixal/Premium-calculator",
    "severity": "low",
@@ -2487,7 +2505,7 @@
   "ffb6d68f8a9": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "path": "npm:semver",
    "repo": "Raj-max-pixal/Raj-max-pixal.github.io",
    "severity": "medium",
@@ -2505,7 +2523,7 @@
   "ffc435617e5": {
    "first_seen": "2026-12-23",
    "issue": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-31",
    "path": "",
    "repo": "Raj-max-pixal/Tempimax",
    "severity": "low",
@@ -2545,18 +2563,18 @@
   "Raj-max-pixal/Lumi": "2026-12-25",
   "Raj-max-pixal/Maxie": "2026-12-27",
   "Raj-max-pixal/MazIndi": "2026-12-25",
-  "Raj-max-pixal/MultiStore": "2026-12-24",
-  "Raj-max-pixal/Nanjil": "2026-12-24",
-  "Raj-max-pixal/Premium-calculator": "2026-12-23",
+  "Raj-max-pixal/MultiStore": "2026-12-31",
+  "Raj-max-pixal/Nanjil": "2026-12-31",
+  "Raj-max-pixal/Premium-calculator": "2026-12-31",
   "Raj-max-pixal/PromiseOs": "2026-12-26",
-  "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-24",
+  "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-31",
   "Raj-max-pixal/Raj-portfolio": "2026-12-28",
   "Raj-max-pixal/Rajasaranya-3d-portfolio": "2026-12-26",
   "Raj-max-pixal/Rebound": "2026-12-27",
   "Raj-max-pixal/Saarthi-Voice": "2026-12-26",
   "Raj-max-pixal/Stadiummind-AI": "2026-12-28",
   "Raj-max-pixal/TIC-TAC-TOE": "2026-12-30",
-  "Raj-max-pixal/Tempimax": "2026-12-23",
+  "Raj-max-pixal/Tempimax": "2026-12-31",
   "Raj-max-pixal/cybernetic-horizon": "2026-12-28",
   "Raj-max-pixal/daily-leetcode": "2026-12-26",
   "Raj-max-pixal/ecomind-ai": "2026-12-29",
@@ -2568,7 +2586,7 @@
   "Raj-max-pixal/multimax": "2026-12-27",
   "Raj-max-pixal/multimax-ai-hub": "2026-12-24",
   "Raj-max-pixal/multimax.food": "2026-12-29",
-  "Raj-max-pixal/night-shift-burndown-crew": "2026-12-24",
+  "Raj-max-pixal/night-shift-burndown-crew": "2026-12-31",
   "Raj-max-pixal/skills-introduction": "2026-12-28",
   "Raj-max-pixal/studybuddy-ai-qwen": "2026-12-29",
   "Raj-max-pixal/taraazu-agent": "2026-12-29",
