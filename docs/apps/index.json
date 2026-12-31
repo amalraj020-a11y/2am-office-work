@@ -199,6 +199,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "lightweight-tts-voice-notification-servi-e9080b",
+   "name": "neutts-mini-1 Web Playground",
+   "tagline": "Lightweight, low-latency browser TTS simulator powered by neutts-mini-1 engine architectur",
+   "idea_key": "Lightweight TTS Voice Notification Service|Text-to-speech tools for mobile apps are often bloated, costly, or require heavy",
+   "idea_title": "Lightweight TTS Voice Notification Service",
+   "built_on": "2026-12-31",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
