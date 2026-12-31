@@ -1925,6 +1925,132 @@
    "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
    "first_seen": "2026-12-31",
    "report": "2026-12-31"
+  },
+  "r073bf38c55": {
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any g",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r5ad9c8e16b": {
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r1c0d6f3388": {
+   "url": "https://github.com/pusherka999/devops",
+   "title": "pusherka999/devops: Интерактивный курс DevOps и SRE для Ubuntu. 24 недели, лабораторные Bash, задачи Python и подготовка",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "rc327b76c35": {
+   "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.9",
+   "title": "n8n-io/n8n n8n@3.7.9",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r7c4eb3f874": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "title": "CVE-2026-160777: Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternat",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r51dbf1fedb": {
+   "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.9",
+   "title": "fastapi/fastapi 0.170.9",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r30ad3e9051": {
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "title": "Claude Sift Beacon Evidence",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "re1eae8fb4b": {
+   "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r783b914882": {
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+   "title": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF (model)",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "rbadcad045c": {
+   "url": "https://github.com/sunmodza/picgrep",
+   "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r0202f72958": {
+   "url": "https://imgur.com/a/3YQon9a",
+   "title": "Claude 5.6 now bans genealogical research?",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "ref033978f8": {
+   "url": "https://arxiv.org/abs/2612.49157v1",
+   "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence (paper)",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r2446769797": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+   "title": "CVE-2026-107101: Trellix Trellix HX Console - Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r76c190bbbf": {
+   "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "rc23014ebce": {
+   "url": "https://huggingface.co/facebook/stem-fission",
+   "title": "facebook/stem-fission (model)",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r1b9c7bf1d8": {
+   "url": "https://arxiv.org/abs/2612.49156v1",
+   "title": "In-context calibration enables universal motor decoding across individuals, tasks and species (paper)",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r6718629d9a": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+   "title": "CVE-2026-94182: PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r2cc7e7a0e9": {
+   "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r916cd66d0d": {
+   "url": "https://arxiv.org/abs/2612.49152v1",
+   "title": "Threat Protection Configuration for AI-Assisted Programming (paper)",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r53e4e63e91": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+   "title": "CVE-2026-160616: PaperCut PaperCut NG/MF - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
+  },
+  "r1aa630c944": {
+   "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+   "first_seen": "2027-01-01",
+   "report": "2027-01-01"
   }
  },
  "reports": [
@@ -2022,6 +2148,13 @@
   {
    "date": "2026-12-31",
    "items": 23,
+   "ideas": 0,
+   "top_idea": "",
+   "complete": false
+  },
+  {
+   "date": "2027-01-01",
+   "items": 21,
    "ideas": 0,
    "top_idea": "",
    "complete": false
