@@ -1,15 +1,8 @@
 {
-  "checked_at": "2026-12-31T13:18:31+00:00",
-  "checked_at_ist": "2026-12-31T18:48:31.914987+05:30",
-  "status": "DEGRADED",
-  "issues": [
-    {
-      "severity": "warning",
-      "type": "AI_PROVIDER_QUOTA",
-      "job": null,
-      "detail": "gemini blocked until 2026-12-31T13:34:08+00:00: quota/credit exhausted (HTTP 429)"
-    }
-  ],
+  "checked_at": "2026-12-31T13:35:38+00:00",
+  "checked_at_ist": "2026-12-31T19:05:38.157204+05:30",
+  "status": "HEALTHY",
+  "issues": [],
   "jobs_last_26h": 14,
   "next_slots": [
     "bizdev_pm 2026-12-31T21:00:00+05:30",
