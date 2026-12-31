@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-31T18:28:28+00:00",
-  "checked_at_ist": "2026-12-31T23:58:28.170237+05:30",
+  "checked_at": "2026-12-31T18:45:47+00:00",
+  "checked_at_ist": "2027-01-01T00:15:47.010360+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -8,14 +8,14 @@
       "type": "JOB_FAILED",
       "job": "web_dev:2026-12-31",
       "detail": null,
-      "attempts": 2
+      "attempts": 3
     }
   ],
   "jobs_last_26h": 16,
   "next_slots": [
-    "cyber_night 2027-01-01T00:00:00+05:30",
     "hackerrank 2027-01-01T01:00:00+05:30",
     "report_am 2027-01-01T01:00:00+05:30",
-    "ai_research 2027-01-01T03:00:00+05:30"
+    "ai_research 2027-01-01T03:00:00+05:30",
+    "bizdev_am 2027-01-01T09:00:00+05:30"
   ]
 }
