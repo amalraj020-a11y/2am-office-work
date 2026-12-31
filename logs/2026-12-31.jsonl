@@ -41,3 +41,8 @@
 {"ts": "2026-12-31T02:58:52+00:00", "job": null, "level": "INFO", "msg": "skip ai_research:2026-12-31: already done, locked or retry not yet due", "data": null}
 {"ts": "2026-12-31T03:16:03+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-31T08:46:03.017541+05:30 IST: 1 due slot(s): ai_research:2026-12-31", "data": null}
 {"ts": "2026-12-31T03:16:03+00:00", "job": null, "level": "INFO", "msg": "skip ai_research:2026-12-31: already done, locked or retry not yet due", "data": null}
+{"ts": "2026-12-31T03:33:23+00:00", "job": null, "level": "INFO", "msg": "tick at 2026-12-31T09:03:23.163468+05:30 IST: 1 due slot(s): bizdev_am:2026-12-31", "data": null}
+{"ts": "2026-12-31T03:33:23+00:00", "job": "4ee15e5d1c1c", "level": "INFO", "msg": "START bizdev_am slot=2026-12-31T09:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2026-12-31T03:34:09+00:00", "job": "4ee15e5d1c1c", "level": "WARN", "msg": "discovery query failed: overpass unavailable: overpass-api.de:URLError, overpass.kumi.systems:HTTP504, maps.mail.ru:HTTP504", "data": null}
+{"ts": "2026-12-31T03:34:09+00:00", "job": "4ee15e5d1c1c", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=0", "data": null}
+{"ts": "2026-12-31T03:34:09+00:00", "job": "4ee15e5d1c1c", "level": "INFO", "msg": "END bizdev_am status=COMPLETED provider=gemini :: 0 discovered, 0 verified, 0 demos built, 4 emails attempted, 4 accepted by provider.", "data": null}
