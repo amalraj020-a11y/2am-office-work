@@ -246,6 +246,25 @@
       "question_path": "leetcode-solution/day13-math/question.md",
       "answer_path": "leetcode-solution/day13-math/answer.py",
       "job_key": "leetcode:2026-12-30"
+    },
+    {
+      "slug": "add-digits",
+      "title": "Add Digits",
+      "url": "https://leetcode.com/problems/add-digits/",
+      "difficulty": "easy",
+      "date_ist": "2026-12-31",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 4,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "solution_path": "solutions/python/leetcode-add-digits.py",
+      "day_number": 14,
+      "question_path": "leetcode-solution/day14-loops/question.md",
+      "answer_path": "leetcode-solution/day14-loops/answer.py",
+      "job_key": "leetcode:2026-12-31"
     }
   ]
 }
