@@ -66,7 +66,7 @@
    "Raj-max-pixal/Farmer-App": "2026-12-30T18:38:15.292187+00:00",
    "Raj-max-pixal/Grayveyard": "2026-12-27T18:35:32.789139+00:00",
    "Raj-max-pixal/Indiaverse": "2026-12-23T18:44:31.085209+00:00",
-   "Raj-max-pixal/Instagram-phishing": "2026-12-20T18:41:29.916945+00:00",
+   "Raj-max-pixal/Instagram-phishing": "2026-12-31T18:45:47.010360+00:00",
    "Raj-max-pixal/Kaval": "2026-12-24T18:34:06.062985+00:00",
    "Raj-max-pixal/Lumi": "2026-12-27T18:35:32.789139+00:00",
    "Raj-max-pixal/Maxie": "2026-12-30T18:38:15.292187+00:00",
@@ -76,11 +76,11 @@
    "Raj-max-pixal/Premium-calculator": "2026-12-24T18:34:06.062985+00:00",
    "Raj-max-pixal/PromiseOs": "2026-12-29T18:34:01.456172+00:00",
    "Raj-max-pixal/Raj-max-pixal.github.io": "2026-12-26T18:46:24.065579+00:00",
-   "Raj-max-pixal/Raj-portfolio": "2026-12-21T18:45:08.950985+00:00",
+   "Raj-max-pixal/Raj-portfolio": "2026-12-31T18:45:47.010360+00:00",
    "Raj-max-pixal/Rajasaranya-3d-portfolio": "2026-12-29T18:34:01.456172+00:00",
    "Raj-max-pixal/Rebound": "2026-12-29T18:34:01.456172+00:00",
    "Raj-max-pixal/Saarthi-Voice": "2026-12-28T18:43:41.927169+00:00",
-   "Raj-max-pixal/Stadiummind-AI": "2026-12-21T18:45:08.950985+00:00",
+   "Raj-max-pixal/Stadiummind-AI": "2026-12-31T18:45:47.010360+00:00",
    "Raj-max-pixal/TIC-TAC-TOE": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/Tempimax": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/cybernetic-horizon": "2026-12-30T18:38:15.292187+00:00",
@@ -88,14 +88,14 @@
    "Raj-max-pixal/ecomind-ai": "2026-12-22T18:37:36.473468+00:00",
    "Raj-max-pixal/felicityblueish": "2026-12-21T18:45:08.950985+00:00",
    "Raj-max-pixal/firewatch-ai-nasa": "2026-12-28T18:43:41.927169+00:00",
-   "Raj-max-pixal/hackerrank-solutions": "2026-12-20T18:41:29.916945+00:00",
+   "Raj-max-pixal/hackerrank-solutions": "2026-12-31T18:45:47.010360+00:00",
    "Raj-max-pixal/janvoice-ai": "2026-12-21T18:45:08.950985+00:00",
    "Raj-max-pixal/multiflix": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/multimax": "2026-12-29T18:34:01.456172+00:00",
    "Raj-max-pixal/multimax-ai-hub": "2026-12-27T18:35:32.789139+00:00",
    "Raj-max-pixal/multimax.food": "2026-12-22T18:37:36.473468+00:00",
    "Raj-max-pixal/night-shift-burndown-crew": "2026-12-27T18:35:32.789139+00:00",
-   "Raj-max-pixal/skills-introduction": "2026-12-20T18:41:29.916945+00:00",
+   "Raj-max-pixal/skills-introduction": "2026-12-31T18:45:47.010360+00:00",
    "Raj-max-pixal/studybuddy-ai-qwen": "2026-12-21T18:45:08.950985+00:00",
    "Raj-max-pixal/taraazu-agent": "2026-12-22T18:37:36.473468+00:00",
    "Raj-max-pixal/virtual-retail-database-design": "2026-12-29T18:34:01.456172+00:00",
@@ -179,7 +179,7 @@
   },
   "f03d5d50fb1": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "high",
    "shift": "night",
@@ -187,7 +187,7 @@
   },
   "f03ff9e6914": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Stadiummind-AI",
    "severity": "low",
    "shift": "night",
@@ -243,7 +243,7 @@
   },
   "f09585747f9": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "medium",
    "shift": "night",
@@ -328,6 +328,14 @@
    "severity": "low",
    "shift": "night",
    "title": "No SECURITY.md (vulnerability reporting policy)"
+  },
+  "f0cb3096f0d": {
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "repo": "Raj-max-pixal/Raj-portfolio",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency js-yaml==4.3.1 (npm): GHSA-2883-xcg3-v3hh, GHSA-2xrw-5p2q-h55j"
   },
   "f0e1bb26cc0": {
    "first_seen": "2026-12-19",
@@ -425,6 +433,14 @@
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
   },
+  "f13f7cee08f": {
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "repo": "Raj-max-pixal/Raj-portfolio",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency postcss-selector-parser==6.1.4 (npm): GHSA-67xj-gfww-g738, GHSA-rj75-hqrm-r3gf"
+  },
   "f1419a0e58f": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-28",
@@ -499,7 +515,7 @@
   },
   "f18919ad320": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/skills-introduction",
    "severity": "low",
    "shift": "night",
@@ -819,7 +835,7 @@
   },
   "f2e96fcd3b4": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/skills-introduction",
    "severity": "low",
    "shift": "night",
@@ -971,7 +987,7 @@
   },
   "f38cff3129b": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "low",
    "shift": "night",
@@ -1027,7 +1043,7 @@
   },
   "f3e3c081f76": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Instagram-phishing",
    "severity": "medium",
    "shift": "night",
@@ -1283,7 +1299,7 @@
   },
   "f553636f252": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/skills-introduction",
    "severity": "low",
    "shift": "night",
@@ -1531,7 +1547,7 @@
   },
   "f674b69d7a0": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "medium",
    "shift": "night",
@@ -1587,7 +1603,7 @@
   },
   "f6bc4c528ae": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "high",
    "shift": "night",
@@ -1627,7 +1643,7 @@
   },
   "f6ce62d3ab0": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/skills-introduction",
    "severity": "low",
    "shift": "night",
@@ -1721,14 +1737,6 @@
    "shift": "night",
    "title": "Vulnerable dependency cross-spawn==7.0.6 (npm): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f"
   },
-  "f719f409e7a": {
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "repo": "Raj-max-pixal/Raj-portfolio",
-   "severity": "medium",
-   "shift": "night",
-   "title": "Vulnerable dependency postcss-selector-parser==6.1.4 (npm): GHSA-rj75-hqrm-r3gf"
-  },
   "f725631b143": {
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-28",
@@ -1811,7 +1819,7 @@
   },
   "f7a85f92c5d": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/skills-introduction",
    "severity": "low",
    "shift": "night",
@@ -2075,7 +2083,7 @@
   },
   "f8fc0410786": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "low",
    "shift": "night",
@@ -2088,14 +2096,6 @@
    "severity": "low",
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
-  },
-  "f910e9a6fd1": {
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "repo": "Raj-max-pixal/Raj-portfolio",
-   "severity": "high",
-   "shift": "night",
-   "title": "Vulnerable dependency js-yaml==4.3.1 (npm): GHSA-2883-xcg3-v3hh"
   },
   "f92623f0618": {
    "first_seen": "2026-12-27",
@@ -2315,7 +2315,7 @@
   },
   "fa62e988c1c": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "high",
    "shift": "night",
@@ -2531,7 +2531,7 @@
   },
   "fb7f0f6cf3f": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Stadiummind-AI",
    "severity": "low",
    "shift": "night",
@@ -2579,7 +2579,7 @@
   },
   "fbc0594c7d1": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "medium",
    "shift": "night",
@@ -2819,7 +2819,7 @@
   },
   "fcfbd7eaac1": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Instagram-phishing",
    "severity": "low",
    "shift": "night",
@@ -2939,7 +2939,7 @@
   },
   "fdacb0bba43": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "high",
    "shift": "night",
@@ -3003,7 +3003,7 @@
   },
   "fdd92a8396e": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/skills-introduction",
    "severity": "low",
    "shift": "night",
@@ -3075,7 +3075,7 @@
   },
   "fe36c877286": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Instagram-phishing",
    "severity": "low",
    "shift": "night",
@@ -3171,7 +3171,7 @@
   },
   "fee7fd47bf8": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "high",
    "shift": "night",
@@ -3179,7 +3179,7 @@
   },
   "fef2a54f572": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/Raj-portfolio",
    "severity": "high",
    "shift": "night",
@@ -3283,7 +3283,7 @@
   },
   "ff709d9dd9e": {
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-01",
    "repo": "Raj-max-pixal/hackerrank-solutions",
    "severity": "low",
    "shift": "night",
@@ -3363,6 +3363,26 @@
   }
  },
  "resolved": [
+  {
+   "fingerprint": "f910e9a6fd1",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "repo": "Raj-max-pixal/Raj-portfolio",
+   "resolved": "2027-01-01",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency js-yaml==4.3.1 (npm): GHSA-2883-xcg3-v3hh"
+  },
+  {
+   "fingerprint": "f719f409e7a",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "repo": "Raj-max-pixal/Raj-portfolio",
+   "resolved": "2027-01-01",
+   "severity": "medium",
+   "shift": "night",
+   "title": "Vulnerable dependency postcss-selector-parser==6.1.4 (npm): GHSA-rj75-hqrm-r3gf"
+  },
   {
    "fingerprint": "fde30df2d1c",
    "first_seen": "2026-12-21",
