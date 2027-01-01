@@ -1,15 +1,8 @@
 {
-  "checked_at": "2027-01-01T19:21:40+00:00",
-  "checked_at_ist": "2027-01-02T00:51:40.546612+05:30",
+  "checked_at": "2027-01-01T19:38:53+00:00",
+  "checked_at_ist": "2027-01-02T01:08:53.492750+05:30",
   "status": "CRITICAL",
   "issues": [
-    {
-      "severity": "critical",
-      "type": "JOB_FAILED",
-      "job": "web_dev:2026-12-31",
-      "detail": null,
-      "attempts": 3
-    },
     {
       "severity": "critical",
       "type": "JOB_FAILED",
@@ -18,11 +11,11 @@
       "attempts": 3
     }
   ],
-  "jobs_last_26h": 16,
+  "jobs_last_26h": 17,
   "next_slots": [
-    "hackerrank 2027-01-02T01:00:00+05:30",
-    "report_am 2027-01-02T01:00:00+05:30",
     "ai_research 2027-01-02T03:00:00+05:30",
-    "bizdev_am 2027-01-02T09:00:00+05:30"
+    "bizdev_am 2027-01-02T09:00:00+05:30",
+    "localweb_am 2027-01-02T10:00:00+05:30",
+    "app_dev 2027-01-02T11:00:00+05:30"
   ]
 }
