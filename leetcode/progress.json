@@ -265,6 +265,25 @@
       "question_path": "leetcode-solution/day14-loops/question.md",
       "answer_path": "leetcode-solution/day14-loops/answer.py",
       "job_key": "leetcode:2026-12-31"
+    },
+    {
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "difficulty": "easy",
+      "date_ist": "2027-01-01",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 4,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "gemini",
+      "model": "gemini-3.8-flash",
+      "solution_path": "solutions/python/leetcode-subtract-the-product-and-sum-of-digits-of-an-integer.py",
+      "day_number": 15,
+      "question_path": "leetcode-solution/day15-loops/question.md",
+      "answer_path": "leetcode-solution/day15-loops/answer.py",
+      "job_key": "leetcode:2027-01-01"
     }
   ]
 }
