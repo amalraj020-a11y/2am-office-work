@@ -2051,6 +2051,150 @@
    "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
    "first_seen": "2027-01-01",
    "report": "2027-01-01"
+  },
+  "rfd14e5b0bd": {
+   "url": "https://github.com/nexu-io/opentv",
+   "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-cl",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r2621724d6d": {
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r4efc5e0087": {
+   "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+   "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r37795d6c8c": {
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.1",
+   "title": "All-Hands-AI/OpenHands v1.60.1",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "rc6d6f608d8": {
+   "url": "https://github.com/manifold-security/chicane",
+   "title": "manifold-security/chicane: Deception proxy & honeypot for AI attackers. Trap autonomous agents in infinite labyrinths, c",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "rcbd75600f6": {
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "title": "farrashaykar/not-just-x: Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Jap",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r9031be69d1": {
+   "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+   "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r4ec1379169": {
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r2a48b3e683": {
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "title": "Show HN: Stem Fission, a new music source separation model",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r368feff4c4": {
+   "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+   "title": "black-forest-labs/flux-3-image-klein-comfy (model)",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "re7d5ce161f": {
+   "url": "https://melb.now/",
+   "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r59cdaaf9e1": {
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0",
+   "title": "modelcontextprotocol/servers v2.11.0",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r1d6137d035": {
+   "url": "https://arxiv.org/abs/2612.51184v1",
+   "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior (paper)",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r8b6ca9a090": {
+   "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
+   "title": "CI/CD is underrated",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r94cb0aa7d7": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+   "title": "CVE-2026-160618: PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r5fc3314bf4": {
+   "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+   "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "racfafd3e0b": {
+   "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r5249928fe8": {
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "title": "riverai-org/River-1-Base (model)",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "re7d256d3e8": {
+   "url": "https://arxiv.org/abs/2612.51164v1",
+   "title": "High-dimensional Bayesian Inversion with Black-box Simulators (paper)",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "rbe683117ad": {
+   "url": "https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf",
+   "title": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r24b75653f9": {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+   "title": "CVE-2026-160619: PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "r3ce04dc8a9": {
+   "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "ra1eb48b0f7": {
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+   "title": "Agnes-AI/Agnes-3.1-Flash (model)",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
+  },
+  "rf445e63710": {
+   "url": "https://arxiv.org/abs/2612.51148v1",
+   "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks (paper)",
+   "first_seen": "2027-01-02",
+   "report": "2027-01-02"
   }
  },
  "reports": [
@@ -2158,6 +2302,13 @@
    "ideas": 0,
    "top_idea": "",
    "complete": false
+  },
+  {
+   "date": "2027-01-02",
+   "items": 24,
+   "ideas": 6,
+   "top_idea": "Chicane MCP Deception Shield",
+   "complete": true
   }
  ]
 }
