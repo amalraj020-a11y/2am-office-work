@@ -50,3 +50,8 @@
 {"ts": "2027-01-01T04:12:33+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2027-01-01: already done, locked or retry not yet due", "data": null}
 {"ts": "2027-01-01T04:29:29+00:00", "job": null, "level": "INFO", "msg": "tick at 2027-01-01T09:59:29.767432+05:30 IST: 1 due slot(s): bizdev_am:2027-01-01", "data": null}
 {"ts": "2027-01-01T04:29:30+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2027-01-01: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-01T04:46:33+00:00", "job": null, "level": "INFO", "msg": "tick at 2027-01-01T10:16:33.621070+05:30 IST: 2 due slot(s): bizdev_am:2027-01-01, localweb_am:2027-01-01", "data": null}
+{"ts": "2027-01-01T04:46:33+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2027-01-01: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-01T04:46:33+00:00", "job": "0cd52972ce94", "level": "INFO", "msg": "START localweb_am slot=2027-01-01T10:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2027-01-01T04:49:57+00:00", "job": "0cd52972ce94", "level": "INFO", "msg": "discovery searches=1 candidates_with_public_email=16", "data": null}
+{"ts": "2027-01-01T04:50:53+00:00", "job": "0cd52972ce94", "level": "INFO", "msg": "END localweb_am status=COMPLETED provider=gemini :: 15 discovered, 1 verified, 1 demos built, 5 emails attempted, 5 accepted by provider.", "data": null}
