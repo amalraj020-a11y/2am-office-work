@@ -1,6 +1,6 @@
 {
-  "checked_at": "2027-01-01T18:30:17+00:00",
-  "checked_at_ist": "2027-01-02T00:00:17.033769+05:30",
+  "checked_at": "2027-01-01T18:47:24+00:00",
+  "checked_at_ist": "2027-01-02T00:17:24.742338+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -15,7 +15,7 @@
       "type": "JOB_FAILED",
       "job": "web_dev:2027-01-01",
       "detail": null,
-      "attempts": 2
+      "attempts": 3
     }
   ],
   "jobs_last_26h": 16,
