@@ -1,6 +1,6 @@
 {
-  "checked_at": "2027-01-01T20:13:03+00:00",
-  "checked_at_ist": "2027-01-02T01:43:03.293354+05:30",
+  "checked_at": "2027-01-01T20:30:24+00:00",
+  "checked_at_ist": "2027-01-02T02:00:24.170691+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -11,7 +11,7 @@
       "attempts": 3
     }
   ],
-  "jobs_last_26h": 17,
+  "jobs_last_26h": 16,
   "next_slots": [
     "ai_research 2027-01-02T03:00:00+05:30",
     "bizdev_am 2027-01-02T09:00:00+05:30",
