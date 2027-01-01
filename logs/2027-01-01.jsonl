@@ -89,3 +89,8 @@
 {"ts": "2027-01-01T06:46:42+00:00", "job": "eaaec995a0c7", "level": "INFO", "msg": "[day] inspecting Raj-max-pixal/Drainage-PPT", "data": null}
 {"ts": "2027-01-01T06:46:43+00:00", "job": "eaaec995a0c7", "level": "INFO", "msg": "[day] inspecting Raj-max-pixal/multimax", "data": null}
 {"ts": "2027-01-01T06:46:45+00:00", "job": "eaaec995a0c7", "level": "INFO", "msg": "END cyber_day status=COMPLETED provider=None :: Day shift: 5/5 repos inspected, 4H/32M/0L findings (7 new, 0 resolved)", "data": null}
+{"ts": "2027-01-01T07:03:52+00:00", "job": null, "level": "INFO", "msg": "tick at 2027-01-01T12:33:52.298792+05:30 IST: 4 due slot(s): bizdev_am:2027-01-01, localweb_am:2027-01-01, app_dev:2027-01-01, cyber_day:2027-01-01", "data": null}
+{"ts": "2027-01-01T07:03:52+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2027-01-01: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-01T07:03:52+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2027-01-01: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-01T07:03:52+00:00", "job": null, "level": "INFO", "msg": "skip app_dev:2027-01-01: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-01T07:03:52+00:00", "job": null, "level": "INFO", "msg": "skip cyber_day:2027-01-01: already done, locked or retry not yet due", "data": null}
