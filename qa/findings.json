@@ -210,7 +210,7 @@
   "f116e76cac8": {
    "first_seen": "2026-12-25",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:hono",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -264,7 +264,7 @@
   "f1419a0e58f": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:browserslist",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -282,7 +282,7 @@
   "f15a1fb53f9": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:body-parser",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -408,7 +408,7 @@
   "f1f8bd2a15e": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
@@ -426,7 +426,7 @@
   "f212ae6b6f8": {
    "first_seen": "2026-12-24",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2027-01-01",
    "path": "",
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "medium",
@@ -435,7 +435,7 @@
   "f221eba3fb1": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "mobile/preview.html",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
@@ -534,7 +534,7 @@
   "f2834c5a265": {
    "first_seen": "2026-12-25",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:semver",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "medium",
@@ -570,7 +570,7 @@
   "f2f29aeb758": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "low",
@@ -642,7 +642,7 @@
   "f35bee37b08": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:cross-spawn",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -687,7 +687,7 @@
   "f3b6e2baddd": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:baseline-browser-mapping",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -804,7 +804,7 @@
   "f4cd4872706": {
    "first_seen": "2026-12-25",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:re2js",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "medium",
@@ -831,7 +831,7 @@
   "f4dc7b6a075": {
    "first_seen": "2026-12-25",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:websocket-driver",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "medium",
@@ -1128,7 +1128,7 @@
   "f64c6fb3970": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2027-01-01",
    "path": "backend/test_debug3.py",
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "high",
@@ -1182,7 +1182,7 @@
   "f6b97c536c2": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:@opentelemetry/core",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -1308,7 +1308,7 @@
   "f725631b143": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:@hono/node-server",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -1326,7 +1326,7 @@
   "f737b17d495": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "",
    "repo": "Raj-max-pixal/Cleanweather",
    "severity": "low",
@@ -1587,7 +1587,7 @@
   "f90d5302b53": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -1911,7 +1911,7 @@
   "fb14b98c60e": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2027-01-01",
    "path": "backend/test_simple.py",
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "high",
@@ -1947,7 +1947,7 @@
   "fb6599377e8": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:body-parser",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -2028,7 +2028,7 @@
   "fbfff855aca": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:@grpc/grpc-js",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -2100,7 +2100,7 @@
   "fc82be15f12": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "low",
@@ -2145,7 +2145,7 @@
   "fca4515669c": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:fast-uri",
    "repo": "Raj-max-pixal/Lumi",
    "severity": "medium",
@@ -2154,7 +2154,7 @@
   "fca76de1eb6": {
    "first_seen": "2026-12-18",
    "issue": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2027-01-01",
    "path": "",
    "repo": "Raj-max-pixal/multimax-ai-hub",
    "severity": "medium",
@@ -2397,7 +2397,7 @@
   "fecc2408e86": {
    "first_seen": "2026-12-25",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "npm:vite",
    "repo": "Raj-max-pixal/Grayveyard",
    "severity": "medium",
@@ -2469,7 +2469,7 @@
   "ff343c2d4c0": {
    "first_seen": "2026-12-25",
    "issue": null,
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-01",
    "path": "",
    "repo": "Raj-max-pixal/Kaval",
    "severity": "low",
@@ -2492,6 +2492,15 @@
    "repo": "Raj-max-pixal/janvoice-ai",
    "severity": "medium",
    "title": "Vulnerable dependency postcss==8.4.38 (npm): GHSA-6g55-p6wh-862q, GHSA-fxqj-rqcc-2cmp, GHSA-qx2v-qp2m-jg93, GHSA-r28c-9q8g-f849"
+  },
+  "ff892e7fbbb": {
+   "first_seen": "2027-01-01",
+   "issue": null,
+   "last_seen": "2027-01-01",
+   "path": "npm:glob",
+   "repo": "Raj-max-pixal/Lumi",
+   "severity": "medium",
+   "title": "Vulnerable dependency glob==10.5.0 (npm): GHSA-3g3m-2fjr-6pw4, GHSA-ph72-6qx5-m2gq, GHSA-w4g8-mp59-hhc3"
   },
   "ff8f9391e06": {
    "first_seen": "2026-12-21",
@@ -2551,18 +2560,18 @@
  "last_inspected": {
   "Raj-max-pixal/AnimeVerse-": "2026-12-30",
   "Raj-max-pixal/CareerForge-AI": "2026-12-30",
-  "Raj-max-pixal/Cleanweather": "2026-12-25",
+  "Raj-max-pixal/Cleanweather": "2027-01-01",
   "Raj-max-pixal/CyberTrace-AI": "2026-12-27",
   "Raj-max-pixal/Cybersecurity-Fundamentals": "2026-12-25",
   "Raj-max-pixal/Drainage-PPT": "2026-12-27",
   "Raj-max-pixal/Farmer-App": "2026-12-27",
-  "Raj-max-pixal/Grayveyard": "2026-12-25",
+  "Raj-max-pixal/Grayveyard": "2027-01-01",
   "Raj-max-pixal/Indiaverse": "2026-12-24",
   "Raj-max-pixal/Instagram-phishing": "2026-12-28",
-  "Raj-max-pixal/Kaval": "2026-12-25",
-  "Raj-max-pixal/Lumi": "2026-12-25",
+  "Raj-max-pixal/Kaval": "2027-01-01",
+  "Raj-max-pixal/Lumi": "2027-01-01",
   "Raj-max-pixal/Maxie": "2026-12-27",
-  "Raj-max-pixal/MazIndi": "2026-12-25",
+  "Raj-max-pixal/MazIndi": "2027-01-01",
   "Raj-max-pixal/MultiStore": "2026-12-31",
   "Raj-max-pixal/Nanjil": "2026-12-31",
   "Raj-max-pixal/Premium-calculator": "2026-12-31",
@@ -2584,7 +2593,7 @@
   "Raj-max-pixal/janvoice-ai": "2026-12-29",
   "Raj-max-pixal/multiflix": "2026-12-30",
   "Raj-max-pixal/multimax": "2026-12-27",
-  "Raj-max-pixal/multimax-ai-hub": "2026-12-24",
+  "Raj-max-pixal/multimax-ai-hub": "2027-01-01",
   "Raj-max-pixal/multimax.food": "2026-12-29",
   "Raj-max-pixal/night-shift-burndown-crew": "2026-12-31",
   "Raj-max-pixal/skills-introduction": "2026-12-28",
