@@ -219,6 +219,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "fastapi-agent-skill-generator-35c1e8",
+   "name": "FastAPI Agent Skill Gen",
+   "tagline": "Rapidly generate Pydantic-validated FastAPI endpoints for AI agent workflows",
+   "idea_key": "FastAPI Agent Skill Generator|Developers struggle to rapidly bootstrap Pydantic-validated FastAPI endpoints co",
+   "idea_title": "FastAPI Agent Skill Generator",
+   "built_on": "2027-01-01",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
