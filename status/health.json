@@ -1,6 +1,6 @@
 {
-  "checked_at": "2027-01-02T04:14:11+00:00",
-  "checked_at_ist": "2027-01-02T09:44:11.266093+05:30",
+  "checked_at": "2027-01-02T04:30:54+00:00",
+  "checked_at_ist": "2027-01-02T10:00:54.063994+05:30",
   "status": "CRITICAL",
   "issues": [
     {
@@ -17,11 +17,11 @@
       "detail": "gemini:gemini-3.8-flash blocked until 2027-01-02T04:41:24+00:00: model timed out twice"
     }
   ],
-  "jobs_last_26h": 15,
+  "jobs_last_26h": 16,
   "next_slots": [
-    "localweb_am 2027-01-02T10:00:00+05:30",
     "app_dev 2027-01-02T11:00:00+05:30",
     "cyber_day 2027-01-02T12:00:00+05:30",
-    "leetcode 2027-01-02T13:00:00+05:30"
+    "leetcode 2027-01-02T13:00:00+05:30",
+    "report_pm 2027-01-02T14:00:00+05:30"
   ]
 }
