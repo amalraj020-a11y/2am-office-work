@@ -284,6 +284,25 @@
       "question_path": "leetcode-solution/day15-loops/question.md",
       "answer_path": "leetcode-solution/day15-loops/answer.py",
       "job_key": "leetcode:2027-01-01"
+    },
+    {
+      "slug": "happy-number",
+      "title": "Happy Number",
+      "url": "https://leetcode.com/problems/happy-number/",
+      "difficulty": "easy",
+      "date_ist": "2027-01-02",
+      "language": "python3",
+      "verified_locally": true,
+      "tests_passed": 5,
+      "submission_status": "NOT_SUBMITTED",
+      "leetcode_acceptance": "UNVERIFIED",
+      "provider": "gemini",
+      "model": "gemini-3.8-flash",
+      "solution_path": "solutions/python/leetcode-happy-number.py",
+      "day_number": 16,
+      "question_path": "leetcode-solution/day16-loops/question.md",
+      "answer_path": "leetcode-solution/day16-loops/answer.py",
+      "job_key": "leetcode:2027-01-02"
     }
   ]
 }
