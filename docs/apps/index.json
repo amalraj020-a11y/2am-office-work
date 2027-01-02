@@ -239,6 +239,26 @@
     "node_syntax": true,
     "load_smoke": true
    }
+  },
+  {
+   "slug": "antislop-web-content-humanizer-ae02b8",
+   "name": "AntiSlop Humanizer",
+   "tagline": "Detect repetitive AI phrasing habits and restore authentic human voice instantly.",
+   "idea_key": "AntiSlop Web Content Humanizer|AI-generated web content and documentation suffer from repetitive machine habits",
+   "idea_title": "AntiSlop Web Content Humanizer",
+   "built_on": "2027-01-02",
+   "tests": {
+    "size_ok": true,
+    "doctype_lang": true,
+    "title_viewport": true,
+    "single_h1": true,
+    "images_have_alt": true,
+    "no_external_resources": true,
+    "script_policy": true,
+    "has_script": true,
+    "node_syntax": true,
+    "load_smoke": true
+   }
   }
  ]
 }
