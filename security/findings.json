@@ -57,8 +57,8 @@
    "amalraj020-a11y/free-internship-for-boss": "2026-12-28T06:39:46.279564+00:00"
   },
   "night": {
-   "Raj-max-pixal/AnimeVerse-": "2026-12-23T18:44:31.085209+00:00",
-   "Raj-max-pixal/CareerForge-AI": "2026-12-22T18:37:36.473468+00:00",
+   "Raj-max-pixal/AnimeVerse-": "2027-01-02T18:32:18.511037+00:00",
+   "Raj-max-pixal/CareerForge-AI": "2027-01-02T18:32:18.511037+00:00",
    "Raj-max-pixal/Cleanweather": "2026-12-28T18:43:41.927169+00:00",
    "Raj-max-pixal/CyberTrace-AI": "2026-12-30T18:38:15.292187+00:00",
    "Raj-max-pixal/Cybersecurity-Fundamentals": "2026-12-28T18:43:41.927169+00:00",
@@ -81,11 +81,11 @@
    "Raj-max-pixal/Rebound": "2026-12-29T18:34:01.456172+00:00",
    "Raj-max-pixal/Saarthi-Voice": "2026-12-28T18:43:41.927169+00:00",
    "Raj-max-pixal/Stadiummind-AI": "2026-12-31T18:45:47.010360+00:00",
-   "Raj-max-pixal/TIC-TAC-TOE": "2026-12-23T18:44:31.085209+00:00",
+   "Raj-max-pixal/TIC-TAC-TOE": "2027-01-02T18:32:18.511037+00:00",
    "Raj-max-pixal/Tempimax": "2026-12-23T18:44:31.085209+00:00",
    "Raj-max-pixal/cybernetic-horizon": "2026-12-30T18:38:15.292187+00:00",
    "Raj-max-pixal/daily-leetcode": "2026-12-28T18:43:41.927169+00:00",
-   "Raj-max-pixal/ecomind-ai": "2026-12-22T18:37:36.473468+00:00",
+   "Raj-max-pixal/ecomind-ai": "2027-01-02T18:32:18.511037+00:00",
    "Raj-max-pixal/felicityblueish": "2027-01-01T18:30:17.033769+00:00",
    "Raj-max-pixal/firewatch-ai-nasa": "2026-12-28T18:43:41.927169+00:00",
    "Raj-max-pixal/hackerrank-solutions": "2026-12-31T18:45:47.010360+00:00",
@@ -99,7 +99,7 @@
    "Raj-max-pixal/studybuddy-ai-qwen": "2027-01-01T18:30:17.033769+00:00",
    "Raj-max-pixal/taraazu-agent": "2027-01-01T18:30:17.033769+00:00",
    "Raj-max-pixal/virtual-retail-database-design": "2026-12-29T18:34:01.456172+00:00",
-   "Raj-max-pixal/votemate-ai": "2026-12-22T18:37:36.473468+00:00",
+   "Raj-max-pixal/votemate-ai": "2027-01-02T18:32:18.511037+00:00",
    "amalraj020-a11y/10am-office-work": "2026-12-25T18:40:28.834750+00:00",
    "amalraj020-a11y/11am-office-work": "2026-12-25T18:40:28.834750+00:00",
    "amalraj020-a11y/12am-office-work": "2026-12-25T18:40:28.834750+00:00",
@@ -235,7 +235,7 @@
   },
   "f08d891fadb": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "high",
    "shift": "night",
@@ -347,7 +347,7 @@
   },
   "f0e4612f0ee": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
    "shift": "night",
@@ -371,7 +371,7 @@
   },
   "f1071431d3d": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
    "shift": "night",
@@ -619,7 +619,7 @@
   },
   "f1f9132fce0": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/CareerForge-AI",
    "severity": "low",
    "shift": "night",
@@ -691,7 +691,7 @@
   },
   "f25caae83e8": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/votemate-ai",
    "severity": "low",
    "shift": "night",
@@ -1035,7 +1035,7 @@
   },
   "f3c186f516c": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
    "shift": "night",
@@ -1099,7 +1099,7 @@
   },
   "f418f108f5e": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "high",
    "shift": "night",
@@ -1131,7 +1131,7 @@
   },
   "f44c4199bb4": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "low",
    "shift": "night",
@@ -1347,7 +1347,7 @@
   },
   "f57cb2f337b": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "high",
    "shift": "night",
@@ -1531,7 +1531,7 @@
   },
   "f669b172498": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "low",
    "shift": "night",
@@ -1779,7 +1779,7 @@
   },
   "f78bee6aa44": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "high",
    "shift": "night",
@@ -1787,7 +1787,7 @@
   },
   "f792c3ab41e": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "low",
    "shift": "night",
@@ -1867,7 +1867,7 @@
   },
   "f7c1b0d7740": {
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/TIC-TAC-TOE",
    "severity": "low",
    "shift": "night",
@@ -1984,14 +1984,6 @@
    "severity": "medium",
    "shift": "day",
    "title": "HTML injection sink (innerHTML / document.write / dangerouslySetInnerHTML)"
-  },
-  "f85cf97580c": {
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "repo": "Raj-max-pixal/ecomind-ai",
-   "severity": "high",
-   "shift": "night",
-   "title": "Vulnerable dependency axios==1.17.0 (npm): GHSA-3pq3-5fj3-cg6v, GHSA-42h9-826w-cgv3, GHSA-44g4-m2mj-wpvx, GHSA-4hqw-qxg8-jxx2 ..."
   },
   "f8669e7ee17": {
    "first_seen": "2026-12-21",
@@ -2123,7 +2115,7 @@
   },
   "f940e96e786": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "high",
    "shift": "night",
@@ -2571,7 +2563,7 @@
   },
   "fbacbb58942": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "high",
    "shift": "night",
@@ -2643,7 +2635,7 @@
   },
   "fc09734767b": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "high",
    "shift": "night",
@@ -2763,7 +2755,7 @@
   },
   "fc8526c730a": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/CareerForge-AI",
    "severity": "high",
    "shift": "night",
@@ -2843,7 +2835,7 @@
   },
   "fcfa1dde06a": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "low",
    "shift": "night",
@@ -2897,6 +2889,14 @@
    "shift": "night",
    "title": "Dependabot (automatic dependency updates) is not configured"
   },
+  "fd2a0e2e4d6": {
+   "first_seen": "2027-01-03",
+   "last_seen": "2027-01-03",
+   "repo": "Raj-max-pixal/ecomind-ai",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency axios==1.17.0 (npm): GHSA-26pv-57r2-4g6r, GHSA-3pq3-5fj3-cg6v, GHSA-42h9-826w-cgv3, GHSA-44g4-m2mj-wpvx ..."
+  },
   "fd2b2066f31": {
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-31",
@@ -2947,7 +2947,7 @@
   },
   "fd9b25e6597": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "high",
    "shift": "night",
@@ -3051,7 +3051,7 @@
   },
   "fdfa8980583": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/ecomind-ai",
    "severity": "medium",
    "shift": "night",
@@ -3059,7 +3059,7 @@
   },
   "fe00ab3e0c9": {
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/AnimeVerse-",
    "severity": "low",
    "shift": "night",
@@ -3171,7 +3171,7 @@
   },
   "fe74e2fee9e": {
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-03",
    "repo": "Raj-max-pixal/votemate-ai",
    "severity": "high",
    "shift": "night",
@@ -3395,6 +3395,16 @@
   }
  },
  "resolved": [
+  {
+   "fingerprint": "f85cf97580c",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "repo": "Raj-max-pixal/ecomind-ai",
+   "resolved": "2027-01-03",
+   "severity": "high",
+   "shift": "night",
+   "title": "Vulnerable dependency axios==1.17.0 (npm): GHSA-3pq3-5fj3-cg6v, GHSA-42h9-826w-cgv3, GHSA-44g4-m2mj-wpvx, GHSA-4hqw-qxg8-jxx2 ..."
+  },
   {
    "fingerprint": "fdc0d1f049d",
    "first_seen": "2026-12-22",
