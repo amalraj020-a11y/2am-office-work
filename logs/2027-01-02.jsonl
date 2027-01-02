@@ -122,3 +122,13 @@
 {"ts": "2027-01-02T08:13:53+00:00", "job": null, "level": "INFO", "msg": "skip app_dev:2027-01-02: already done, locked or retry not yet due", "data": null}
 {"ts": "2027-01-02T08:13:53+00:00", "job": null, "level": "INFO", "msg": "skip cyber_day:2027-01-02: already done, locked or retry not yet due", "data": null}
 {"ts": "2027-01-02T08:13:53+00:00", "job": null, "level": "INFO", "msg": "skip leetcode:2027-01-02: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-02T08:31:17+00:00", "job": null, "level": "INFO", "msg": "tick at 2027-01-02T14:01:17.425047+05:30 IST: 6 due slot(s): bizdev_am:2027-01-02, localweb_am:2027-01-02, app_dev:2027-01-02, cyber_day:2027-01-02, leetcode:2027-01-02, report_pm:2027-01-02", "data": null}
+{"ts": "2027-01-02T08:31:17+00:00", "job": null, "level": "INFO", "msg": "skip bizdev_am:2027-01-02: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-02T08:31:17+00:00", "job": null, "level": "INFO", "msg": "skip localweb_am:2027-01-02: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-02T08:31:17+00:00", "job": null, "level": "INFO", "msg": "skip app_dev:2027-01-02: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-02T08:31:17+00:00", "job": null, "level": "INFO", "msg": "skip cyber_day:2027-01-02: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-02T08:31:17+00:00", "job": null, "level": "INFO", "msg": "skip leetcode:2027-01-02: already done, locked or retry not yet due", "data": null}
+{"ts": "2027-01-02T08:31:17+00:00", "job": "14b0c11ce080", "level": "INFO", "msg": "START report_pm slot=2027-01-02T14:00:00+05:30 attempt=1 account=amalraj020-a11y", "data": null}
+{"ts": "2027-01-02T08:31:17+00:00", "job": "14b0c11ce080", "level": "INFO", "msg": "daily report built", "data": {"path": "/home/runner/work/2am-office-work/2am-office-work/.amala-run/reports/2027-01-02-PM.txt"}}
+{"ts": "2027-01-02T08:31:17+00:00", "job": "14b0c11ce080", "level": "INFO", "msg": "whatsapp: NOT_CONFIGURED (missing secrets: WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TO)", "data": null}
+{"ts": "2027-01-02T08:31:17+00:00", "job": "14b0c11ce080", "level": "INFO", "msg": "END report_pm status=PARTIALLY_COMPLETED provider=None :: Report built; WhatsApp NOT_CONFIGURED: missing secrets: WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TO. Not delivered.", "data": null}
